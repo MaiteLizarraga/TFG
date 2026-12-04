@@ -226,3 +226,37 @@ En consecuencia, la primera evalúa la corrección del diagnóstico y la segunda
 - [[Evaluación]]
 - [[Estrategia de datos de prueba]]
 - [[Escenarios de evaluación - cinco niveles de complejidad]]
+
+
+## 12. Tipo de problema de optimización y tratamiento de la incertidumbre
+
+El problema se encuadra en la **planificación de la cadena de suministro (*Supply Chain Planning*)**, ya que integra decisiones de aprovisionamiento, producción, inventario y cumplimiento de pedidos a lo largo de varios periodos.
+
+En concreto, la formulación inicial sería un modelo de **programación lineal entera mixta (MILP) multiperiodo**:
+
+- **Programación lineal**, porque las relaciones entre consumos, inventarios, compras, producción y entregas pueden expresarse mediante ecuaciones y restricciones lineales.
+- **Entera mixta**, porque algunas decisiones representan unidades discretas —por ejemplo, bandejas fabricadas o entregadas—, mientras que otras cantidades, como los kilogramos de salmón, pueden modelarse como variables continuas.
+- **Multiperiodo**, porque las decisiones se toman para varios periodos consecutivos y están relacionadas mediante balances de inventario y plazos de aprovisionamiento.
+
+Aunque el modelo contempla la distribución de producto terminado a los cinco clientes, no se trata inicialmente de un problema de optimización de rutas de transporte (*Vehicle Routing Problem*, VRP). No se están decidiendo recorridos de vehículos, secuencias de visitas ni asignaciones de flota. La dimensión de distribución se limita a determinar qué cantidades se entregan a cada cliente y en qué periodo, respetando las cantidades solicitadas y las fechas comprometidas.
+
+### 12.1. Modelo determinista como primera aproximación
+
+En la primera versión se propone un **MILP determinista**. Esto significa que los parámetros de entrada —demanda, existencias, plazos de entrega, capacidad de producción y costes— se consideran conocidos y fijados para cada ejecución del modelo.
+
+Por ejemplo, si se conocen las existencias disponibles de salmón, la cantidad que puede suministrar cada proveedor, sus plazos de aprovisionamiento y los pedidos de los clientes, el optimizador calcula la combinación de compras, producción e entregas que mejor satisface los objetivos establecidos.
+
+En este enfoque no se presupone que las variables sigan una distribución estadística de probabilidad. El modelo no estima probabilidades: optimiza decisiones bajo un conjunto definido de datos y condiciones.
+
+### 12.2. Posible ampliación para representar incertidumbre
+
+En una evolución posterior se podría estudiar la incorporación de incertidumbre en parámetros como los plazos reales de suministro, la disponibilidad de materias primas o la demanda de los clientes.
+
+En ese caso podrían considerarse enfoques como:
+
+- **Optimización estocástica:** representa la incertidumbre mediante escenarios y probabilidades asociadas, y permite evaluar decisiones teniendo en cuenta distintos resultados posibles.
+- **Optimización robusta:** busca soluciones que mantengan su viabilidad o un nivel de rendimiento aceptable dentro de un conjunto definido de variaciones posibles, sin necesitar necesariamente asignar probabilidades a cada escenario.
+
+Estas extensiones aumentarían la complejidad del modelo y requerirían datos o hipótesis adicionales para caracterizar la incertidumbre. Por ello, no se consideran necesarias para la primera versión de la prueba de concepto.
+
+La recomendación inicial es mantener un **MILP determinista multiperiodo**, suficiente para contrastar la viabilidad y las consecuencias operativas de las propuestas de los agentes en un escenario controlado y reproducible.
