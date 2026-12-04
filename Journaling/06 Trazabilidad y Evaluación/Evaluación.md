@@ -257,6 +257,17 @@ Como punto de partida para la POC, la primera opción parece la más acotada: pe
 
 La elección entre estos niveles queda pendiente de concretar.
 
+### 2.8. Diferencia respecto a la validación determinista y el ground truth
+
+La optimización matemática y la validación determinista basada en *ground truth* evalúan aspectos distintos del sistema:
+
+- **Validación determinista y ground truth:** comprueba la corrección factual de la investigación. Contrasta si los agentes han identificado los pedidos de compra relevantes, calculado correctamente el déficit de materia prima, localizado las órdenes de fabricación afectadas, reconstruido las relaciones con los pedidos de venta y utilizado cantidades y fechas correctas. La referencia se obtiene de los datos de Odoo y de criterios de negocio definidos previamente.
+- **Optimización matemática:** evalúa la calidad operativa de las propuestas. Comprueba si las medidas planteadas son viables bajo las restricciones del escenario y permite comparar sus consecuencias en términos de costes, producción y cumplimiento de entregas.
+
+Aplicado al escenario del salmón, el *ground truth* permitiría verificar que el agente ha identificado correctamente un déficit de 1.800 kg y las órdenes y pedidos afectados. El optimizador, en cambio, permitiría analizar si comprar a un proveedor alternativo, reprogramar la producción o priorizar determinados pedidos constituye una solución viable y qué impacto tendría cada alternativa.
+
+En síntesis, el *ground truth* evalúa la **corrección del diagnóstico**, mientras que la optimización matemática evalúa la **calidad de la solución operativa**. Son mecanismos complementarios: una propuesta puede partir de un diagnóstico correcto y ser operativamente deficiente, o ser matemáticamente viable y estar mal fundamentada porque la investigación no identificó correctamente la incidencia.
+
 ## 3. Evaluación híbrida y complementaria
 
 Las dos vías responden a preguntas diferentes y deberían utilizarse de forma complementaria:
