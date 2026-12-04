@@ -287,6 +287,39 @@ En consecuencia, una propuesta podría obtener una valoración semántica alta y
 
 La evaluación conjunta permitiría distinguir estos casos y ofrecer una valoración más completa de la calidad del sistema.
 
+### 3.1. Presentación conjunta y decisión humana
+
+En la POC, los resultados de la evaluación se presentarán conjuntamente en Streamlit, pero se mantendrán diferenciados para que el usuario pueda interpretar cada perspectiva:
+
+1. **Recomendaciones del orquestador:** el contenido de IncidentAnalysis, con el diagnóstico, las evidencias y las propuestas operativas.
+2. **Veredicto del LLM-as-a-Judge:** la valoración semántica de IncidentAnalysis, con las puntuaciones por dimensión, sus justificaciones y los problemas o carencias detectados.
+3. **Resultado del modelado de optimización:** la evaluación cuantitativa de las propuestas que puedan formalizarse, incluyendo viabilidad, restricciones y consecuencias operativas como costes, producción y entregas.
+
+El flujo previsto es que el orquestador complete y consolide IncidentAnalysis y, a continuación, invoque los dos componentes externos de evaluación antes de presentar el conjunto en la interfaz. El juez recibe el resultado consolidado para evaluarlo semánticamente; el optimizador recibe las propuestas formalizables junto con los datos, el horizonte y las restricciones del escenario necesarios para contrastarlas.
+
+Los evaluadores no son agentes especializados adicionales: no investigan la incidencia, no consultan Odoo como parte de la investigación multiagente ni coordinan el trabajo de los agentes. Tampoco sustituyen ni modifican automáticamente las recomendaciones del orquestador. Sus resultados se incorporan como evaluaciones independientes y visibles junto al análisis original.
+
+La interfaz no debe reducir las tres perspectivas a una puntuación agregada ni presentar el veredicto de un evaluador como una autorización automática. Debe conservar el detalle suficiente para que la persona pueda consultar las evidencias, las justificaciones del juez y los resultados del optimizador, comprender posibles discrepancias y tomar la decisión final. Si una propuesta no puede traducirse adecuadamente a las variables del modelo, el optimizador deberá identificarla como **no evaluable** en lugar de clasificarla automáticamente como inviable.
+
+Este diseño mantiene el enfoque *Human-in-the-loop*: el sistema investiga, analiza y evalúa; la persona interpreta los resultados y decide si acepta, rechaza o modifica las recomendaciones. En el alcance inicial, esa decisión no desencadena modificaciones automáticas en Odoo.
+
+Las dos vías responden a preguntas diferentes y deberían utilizarse de forma complementaria:
+
+| Aspecto evaluado | LLM-as-a-Judge | Optimización matemática |
+|---|---|---|
+| Relevancia de la respuesta | Sí | No directamente |
+| Completitud semántica | Sí | No directamente |
+| Coherencia entre evidencias y conclusiones | Sí | No directamente |
+| Fundamentación de las conclusiones | Sí, contrastando las justificaciones con las evidencias | No por sí sola |
+| Coherencia entre conclusiones y propuestas | Sí | Parcialmente, si la propuesta se formaliza |
+| Viabilidad operativa | Puede detectar problemas de forma semántica, pero no sustituye la comprobación formal | Sí, respecto a las restricciones modeladas |
+| Comparación cuantitativa de alternativas | Limitada | Sí |
+| Costes, retrasos y producción satisfecha | Puede valorar la explicación, no calcularlos con garantías | Sí, si se incorporan al modelo |
+
+En consecuencia, una propuesta podría obtener una valoración semántica alta y, sin embargo, resultar inviable al contrastarla con el optimizador. También podría ocurrir lo contrario: una alternativa matemáticamente viable y eficiente podría estar mal fundamentada porque los agentes no han identificado correctamente la causa de la incidencia o no han aportado evidencias suficientes.
+
+La evaluación conjunta permitiría distinguir estos casos y ofrecer una valoración más completa de la calidad del sistema.
+
 ## 4. Otros mecanismos de apoyo a la evaluación
 
 El LLM-as-a-Judge y la optimización matemática no eliminan la necesidad de contar con referencias objetivas y controles adicionales.
@@ -337,14 +370,14 @@ La propuesta es todavía conceptual. Antes de incorporarla como metodología def
 1. Definir la rúbrica definitiva del LLM-as-a-Judge, incluida la escala, las posibles ponderaciones y el formato de salida.
 2. Determinar cómo se seleccionará y configurará el modelo evaluador y cómo se medirá su acuerdo con la revisión humana.
 3. Definir el alcance del modelo matemático: decisiones, variables, función objetivo, restricciones, horizonte temporal y datos de entrada.
-4. Decidir si el optimizador actuará exclusivamente como evaluador independiente o si también generará alternativas para compararlas con las propuestas de los agentes.
-5. Establecer qué propuestas podrán traducirse a variables matemáticas y cómo se evitarán supuestos adicionales durante esa traducción.
-6. Determinar cómo se combinarán los resultados semánticos y operativos sin ocultar discrepancias mediante una única puntuación agregada.
-7. Definir el número de ejecuciones por escenario y el procedimiento de revisión humana para analizar la estabilidad de los resultados.
+4. Establecer qué propuestas podrán traducirse a variables matemáticas y cómo se evitarán supuestos adicionales durante esa traducción.
+5. Definir el número de ejecuciones por escenario y el procedimiento de revisión humana para analizar la estabilidad de los resultados.
+6. Concretar el diseño de la interfaz para mostrar las tres perspectivas, sus detalles y los casos no evaluables sin fusionar sus resultados.
 
 ## Enlaces relacionados
 
 - [[MOC - Trazabilidad y Evaluación]]
+- [[Relación entre Evaluación y HNDL]]
 - [[Diseño de orquestación, Jev, agentes y evaluación]]
 - [[Escenarios de evaluación - cinco niveles de complejidad]]
 - [[Estrategia de datos de prueba]]
