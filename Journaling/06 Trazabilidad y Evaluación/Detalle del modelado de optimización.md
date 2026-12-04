@@ -177,11 +177,11 @@ El *optimality gap* no sería aplicable directamente a una recomendación cualit
 
 Se contemplan tres niveles posibles de integración del optimizador en la arquitectura:
 
-1. **Evaluador independiente.** Recibe las propuestas de los agentes y las contrasta con el modelo matemático. No interviene en la generación de recomendaciones.
+1. **Evaluador independiente.** Recibe las propuestas del orquestador y las contrasta con el modelo matemático. No interviene en la generación ni modifica las recomendaciones.
 2. **Generador de alternativas.** Además de evaluar las propuestas, calcula alternativas operativas que podrían mejorar sus resultados.
 3. **Integración en la generación de propuestas.** El orquestador consulta el optimizador durante la elaboración de las recomendaciones y utiliza sus resultados para construir o ajustar las medidas propuestas.
 
-Para mantener acotada la prueba de concepto, se propone comenzar por el primer nivel: un evaluador independiente. Así se puede estudiar la calidad operativa de las propuestas sin añadir inicialmente una nueva dependencia al proceso de razonamiento y orquestación de los agentes.
+**Decisión para la POC: adoptar el primer nivel, como evaluador independiente.** El optimizador será invocado después de que el orquestador haya consolidado IncidentAnalysis, y su resultado se presentará en Streamlit junto a las recomendaciones originales y al veredicto del LLM-as-a-Judge. No generará alternativas ni intervendrá en la elaboración de las propuestas en esta primera versión. Los niveles segundo y tercero quedan como posibles ampliaciones futuras.
 
 ## 9. Limitaciones y consideraciones
 
@@ -224,6 +224,7 @@ En consecuencia, la primera evalúa la corrección del diagnóstico y la segunda
 
 - [[MOC - Trazabilidad y Evaluación]]
 - [[Evaluación]]
+- [[Relación entre Evaluación y HNDL]]
 - [[Estrategia de datos de prueba]]
 - [[Escenarios de evaluación - cinco niveles de complejidad]]
 
