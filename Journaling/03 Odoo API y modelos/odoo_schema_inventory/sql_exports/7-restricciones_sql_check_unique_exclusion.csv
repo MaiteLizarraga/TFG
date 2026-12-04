@@ -1,0 +1,18 @@
+"table_name","constraint_name","constraint_type","definition"
+mrp_bom,mrp_bom_qty_positive,CHECK,CHECK ((product_qty > (0)::numeric))
+mrp_bom_line,mrp_bom_line_bom_qty_zero,CHECK,CHECK ((product_qty >= (0)::numeric))
+mrp_production,mrp_production_qty_positive,CHECK,CHECK ((product_qty > (0)::numeric))
+mrp_production,mrp_production_name_uniq,UNIQUE,"UNIQUE (name, company_id)"
+purchase_order_line,purchase_order_line_accountable_required_fields,CHECK,CHECK (((display_type IS NOT NULL) OR is_downpayment OR ((product_id IS NOT NULL) AND (product_uom_id IS NOT NULL) AND (date_planned IS NOT NULL))))
+purchase_order_line,purchase_order_line_non_accountable_null_fields,CHECK,CHECK (((display_type IS NULL) OR ((product_id IS NULL) AND (price_unit = (0)::numeric) AND (product_uom_qty = (0)::double precision) AND (product_uom_id IS NULL) AND (date_planned IS NULL))))
+res_partner,res_partner_check_name,CHECK,CHECK (((((type)::text = 'contact'::text) AND (name IS NOT NULL)) OR ((type)::text <> 'contact'::text)))
+sale_order,sale_order_date_order_conditional_required,CHECK,CHECK (((((state)::text = 'sale'::text) AND (date_order IS NOT NULL)) OR ((state)::text <> 'sale'::text)))
+sale_order_line,sale_order_line_accountable_required_fields,CHECK,CHECK (((display_type IS NOT NULL) OR is_downpayment OR ((product_id IS NOT NULL) AND (product_uom_id IS NOT NULL))))
+sale_order_line,sale_order_line_non_accountable_null_fields,CHECK,CHECK (((display_type IS NULL) OR ((product_id IS NULL) AND (price_unit = (0)::numeric) AND (product_uom_qty = (0)::numeric) AND (product_uom_id IS NULL) AND (customer_lead = (0)::double precision))))
+stock_location,stock_location_inventory_freq_nonneg,CHECK,CHECK ((cyclic_inventory_frequency >= 0))
+stock_location,stock_location_barcode_company_uniq,UNIQUE,"UNIQUE (barcode, company_id)"
+stock_picking,stock_picking_name_uniq,UNIQUE,"UNIQUE (name, company_id)"
+stock_warehouse,stock_warehouse_warehouse_code_uniq,UNIQUE,"UNIQUE (code, company_id)"
+stock_warehouse,stock_warehouse_warehouse_name_uniq,UNIQUE,"UNIQUE (name, company_id)"
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_product_location_check,UNIQUE,"UNIQUE (product_id, location_id, company_id)"
+uom_uom,uom_uom_factor_gt_zero,CHECK,CHECK ((relative_factor <> (0)::numeric))

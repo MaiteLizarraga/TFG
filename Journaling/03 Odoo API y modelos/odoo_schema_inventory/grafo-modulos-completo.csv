@@ -1,0 +1,876 @@
+root,dependency,level,path
+mrp,product,1,mrp -> product
+mrp,resource,1,mrp -> resource
+mrp,stock,1,mrp -> stock
+mrp,barcodes_gs1_nomenclature,2,mrp -> stock -> barcodes_gs1_nomenclature
+mrp,base,2,mrp -> resource -> base
+mrp,base,2,mrp -> product -> base
+mrp,digest,2,mrp -> stock -> digest
+mrp,mail,2,mrp -> product -> mail
+mrp,product,2,mrp -> stock -> product
+mrp,uom,2,mrp -> product -> uom
+mrp,web,2,mrp -> resource -> web
+mrp,barcodes,3,mrp -> stock -> barcodes_gs1_nomenclature -> barcodes
+mrp,base,3,mrp -> product -> mail -> base
+mrp,base,3,mrp -> product -> uom -> base
+mrp,base,3,mrp -> stock -> product -> base
+mrp,base,3,mrp -> resource -> web -> base
+mrp,base_setup,3,mrp -> product -> mail -> base_setup
+mrp,bus,3,mrp -> product -> mail -> bus
+mrp,html_editor,3,mrp -> product -> mail -> html_editor
+mrp,mail,3,mrp -> stock -> product -> mail
+mrp,mail,3,mrp -> stock -> digest -> mail
+mrp,portal,3,mrp -> stock -> digest -> portal
+mrp,resource,3,mrp -> stock -> digest -> resource
+mrp,uom,3,mrp -> stock -> barcodes_gs1_nomenclature -> uom
+mrp,uom,3,mrp -> stock -> product -> uom
+mrp,web_tour,3,mrp -> product -> mail -> web_tour
+mrp,auth_signup,4,mrp -> stock -> digest -> portal -> auth_signup
+mrp,base,4,mrp -> stock -> product -> mail -> base
+mrp,base,4,mrp -> stock -> digest -> mail -> base
+mrp,base,4,mrp -> stock -> digest -> resource -> base
+mrp,base,4,mrp -> stock -> product -> uom -> base
+mrp,base,4,mrp -> stock -> barcodes_gs1_nomenclature -> uom -> base
+mrp,base,4,mrp -> product -> mail -> bus -> base
+mrp,base,4,mrp -> product -> mail -> html_editor -> base
+mrp,base,4,mrp -> product -> mail -> base_setup -> base
+mrp,base_setup,4,mrp -> stock -> product -> mail -> base_setup
+mrp,base_setup,4,mrp -> stock -> digest -> mail -> base_setup
+mrp,bus,4,mrp -> product -> mail -> html_editor -> bus
+mrp,bus,4,mrp -> stock -> digest -> mail -> bus
+mrp,bus,4,mrp -> stock -> product -> mail -> bus
+mrp,html_editor,4,mrp -> stock -> digest -> portal -> html_editor
+mrp,html_editor,4,mrp -> stock -> product -> mail -> html_editor
+mrp,html_editor,4,mrp -> stock -> digest -> mail -> html_editor
+mrp,http_routing,4,mrp -> stock -> digest -> portal -> http_routing
+mrp,mail,4,mrp -> stock -> digest -> portal -> mail
+mrp,web,4,mrp -> product -> mail -> bus -> web
+mrp,web,4,mrp -> stock -> digest -> resource -> web
+mrp,web,4,mrp -> product -> mail -> html_editor -> web
+mrp,web,4,mrp -> product -> mail -> web_tour -> web
+mrp,web,4,mrp -> stock -> digest -> portal -> web
+mrp,web,4,mrp -> product -> mail -> base_setup -> web
+mrp,web,4,mrp -> stock -> barcodes_gs1_nomenclature -> barcodes -> web
+mrp,web_tour,4,mrp -> stock -> digest -> mail -> web_tour
+mrp,web_tour,4,mrp -> stock -> product -> mail -> web_tour
+mrp,base,5,mrp -> stock -> barcodes_gs1_nomenclature -> barcodes -> web -> base
+mrp,base,5,mrp -> stock -> digest -> portal -> html_editor -> base
+mrp,base,5,mrp -> stock -> digest -> mail -> html_editor -> base
+mrp,base,5,mrp -> stock -> digest -> portal -> web -> base
+mrp,base,5,mrp -> product -> mail -> web_tour -> web -> base
+mrp,base,5,mrp -> product -> mail -> bus -> web -> base
+mrp,base,5,mrp -> stock -> digest -> portal -> mail -> base
+mrp,base,5,mrp -> product -> mail -> base_setup -> web -> base
+mrp,base,5,mrp -> stock -> digest -> mail -> bus -> base
+mrp,base,5,mrp -> stock -> digest -> mail -> base_setup -> base
+mrp,base,5,mrp -> product -> mail -> html_editor -> bus -> base
+mrp,base,5,mrp -> product -> mail -> html_editor -> web -> base
+mrp,base,5,mrp -> stock -> digest -> resource -> web -> base
+mrp,base,5,mrp -> stock -> product -> mail -> base_setup -> base
+mrp,base,5,mrp -> stock -> product -> mail -> html_editor -> base
+mrp,base,5,mrp -> stock -> product -> mail -> bus -> base
+mrp,base_setup,5,mrp -> stock -> digest -> portal -> auth_signup -> base_setup
+mrp,base_setup,5,mrp -> stock -> digest -> portal -> mail -> base_setup
+mrp,bus,5,mrp -> stock -> product -> mail -> html_editor -> bus
+mrp,bus,5,mrp -> stock -> digest -> portal -> html_editor -> bus
+mrp,bus,5,mrp -> stock -> digest -> mail -> html_editor -> bus
+mrp,bus,5,mrp -> stock -> digest -> portal -> mail -> bus
+mrp,html_editor,5,mrp -> stock -> digest -> portal -> mail -> html_editor
+mrp,mail,5,mrp -> stock -> digest -> portal -> auth_signup -> mail
+mrp,web,5,mrp -> stock -> digest -> portal -> auth_signup -> web
+mrp,web,5,mrp -> stock -> digest -> portal -> html_editor -> web
+mrp,web,5,mrp -> stock -> product -> mail -> bus -> web
+mrp,web,5,mrp -> stock -> digest -> mail -> bus -> web
+mrp,web,5,mrp -> product -> mail -> html_editor -> bus -> web
+mrp,web,5,mrp -> stock -> digest -> mail -> html_editor -> web
+mrp,web,5,mrp -> stock -> product -> mail -> html_editor -> web
+mrp,web,5,mrp -> stock -> digest -> portal -> http_routing -> web
+mrp,web,5,mrp -> stock -> product -> mail -> base_setup -> web
+mrp,web,5,mrp -> stock -> digest -> mail -> base_setup -> web
+mrp,web,5,mrp -> stock -> digest -> mail -> web_tour -> web
+mrp,web,5,mrp -> stock -> product -> mail -> web_tour -> web
+mrp,web_tour,5,mrp -> stock -> digest -> portal -> mail -> web_tour
+mrp,base,6,mrp -> stock -> digest -> mail -> html_editor -> web -> base
+mrp,base,6,mrp -> stock -> digest -> mail -> bus -> web -> base
+mrp,base,6,mrp -> stock -> digest -> portal -> mail -> html_editor -> base
+mrp,base,6,mrp -> stock -> digest -> portal -> auth_signup -> mail -> base
+mrp,base,6,mrp -> stock -> product -> mail -> web_tour -> web -> base
+mrp,base,6,mrp -> stock -> digest -> portal -> mail -> bus -> base
+mrp,base,6,mrp -> stock -> digest -> mail -> web_tour -> web -> base
+mrp,base,6,mrp -> stock -> product -> mail -> html_editor -> bus -> base
+mrp,base,6,mrp -> stock -> digest -> portal -> auth_signup -> web -> base
+mrp,base,6,mrp -> stock -> product -> mail -> html_editor -> web -> base
+mrp,base,6,mrp -> stock -> digest -> mail -> html_editor -> bus -> base
+mrp,base,6,mrp -> stock -> digest -> portal -> html_editor -> bus -> base
+mrp,base,6,mrp -> stock -> digest -> portal -> html_editor -> web -> base
+mrp,base,6,mrp -> stock -> digest -> portal -> http_routing -> web -> base
+mrp,base,6,mrp -> stock -> digest -> portal -> mail -> base_setup -> base
+mrp,base,6,mrp -> stock -> digest -> mail -> base_setup -> web -> base
+mrp,base,6,mrp -> stock -> product -> mail -> base_setup -> web -> base
+mrp,base,6,mrp -> stock -> digest -> portal -> auth_signup -> base_setup -> base
+mrp,base,6,mrp -> stock -> product -> mail -> bus -> web -> base
+mrp,base,6,mrp -> product -> mail -> html_editor -> bus -> web -> base
+mrp,base_setup,6,mrp -> stock -> digest -> portal -> auth_signup -> mail -> base_setup
+mrp,bus,6,mrp -> stock -> digest -> portal -> auth_signup -> mail -> bus
+mrp,bus,6,mrp -> stock -> digest -> portal -> mail -> html_editor -> bus
+mrp,html_editor,6,mrp -> stock -> digest -> portal -> auth_signup -> mail -> html_editor
+mrp,web,6,mrp -> stock -> digest -> portal -> html_editor -> bus -> web
+mrp,web,6,mrp -> stock -> digest -> mail -> html_editor -> bus -> web
+mrp,web,6,mrp -> stock -> digest -> portal -> mail -> web_tour -> web
+mrp,web,6,mrp -> stock -> digest -> portal -> mail -> bus -> web
+mrp,web,6,mrp -> stock -> digest -> portal -> auth_signup -> base_setup -> web
+mrp,web,6,mrp -> stock -> product -> mail -> html_editor -> bus -> web
+mrp,web,6,mrp -> stock -> digest -> portal -> mail -> base_setup -> web
+mrp,web,6,mrp -> stock -> digest -> portal -> mail -> html_editor -> web
+mrp,web_tour,6,mrp -> stock -> digest -> portal -> auth_signup -> mail -> web_tour
+mrp,base,7,mrp -> stock -> digest -> portal -> mail -> web_tour -> web -> base
+mrp,base,7,mrp -> stock -> digest -> portal -> auth_signup -> mail -> base_setup -> base
+mrp,base,7,mrp -> stock -> digest -> mail -> html_editor -> bus -> web -> base
+mrp,base,7,mrp -> stock -> digest -> portal -> html_editor -> bus -> web -> base
+mrp,base,7,mrp -> stock -> digest -> portal -> mail -> base_setup -> web -> base
+mrp,base,7,mrp -> stock -> product -> mail -> html_editor -> bus -> web -> base
+mrp,base,7,mrp -> stock -> digest -> portal -> auth_signup -> mail -> bus -> base
+mrp,base,7,mrp -> stock -> digest -> portal -> auth_signup -> base_setup -> web -> base
+mrp,base,7,mrp -> stock -> digest -> portal -> mail -> bus -> web -> base
+mrp,base,7,mrp -> stock -> digest -> portal -> mail -> html_editor -> web -> base
+mrp,base,7,mrp -> stock -> digest -> portal -> auth_signup -> mail -> html_editor -> base
+mrp,base,7,mrp -> stock -> digest -> portal -> mail -> html_editor -> bus -> base
+mrp,bus,7,mrp -> stock -> digest -> portal -> auth_signup -> mail -> html_editor -> bus
+mrp,web,7,mrp -> stock -> digest -> portal -> auth_signup -> mail -> web_tour -> web
+mrp,web,7,mrp -> stock -> digest -> portal -> auth_signup -> mail -> base_setup -> web
+mrp,web,7,mrp -> stock -> digest -> portal -> auth_signup -> mail -> bus -> web
+mrp,web,7,mrp -> stock -> digest -> portal -> auth_signup -> mail -> html_editor -> web
+mrp,web,7,mrp -> stock -> digest -> portal -> mail -> html_editor -> bus -> web
+mrp,base,8,mrp -> stock -> digest -> portal -> auth_signup -> mail -> base_setup -> web -> base
+mrp,base,8,mrp -> stock -> digest -> portal -> auth_signup -> mail -> web_tour -> web -> base
+mrp,base,8,mrp -> stock -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> base
+mrp,base,8,mrp -> stock -> digest -> portal -> auth_signup -> mail -> html_editor -> web -> base
+mrp,base,8,mrp -> stock -> digest -> portal -> auth_signup -> mail -> bus -> web -> base
+mrp,base,8,mrp -> stock -> digest -> portal -> mail -> html_editor -> bus -> web -> base
+mrp,web,8,mrp -> stock -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> web
+mrp,base,9,mrp -> stock -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> web -> base
+purchase,account,1,purchase -> account
+purchase,analytic,2,purchase -> account -> analytic
+purchase,base_setup,2,purchase -> account -> base_setup
+purchase,digest,2,purchase -> account -> digest
+purchase,onboarding,2,purchase -> account -> onboarding
+purchase,portal,2,purchase -> account -> portal
+purchase,product,2,purchase -> account -> product
+purchase,auth_signup,3,purchase -> account -> portal -> auth_signup
+purchase,base,3,purchase -> account -> product -> base
+purchase,base,3,purchase -> account -> analytic -> base
+purchase,base,3,purchase -> account -> base_setup -> base
+purchase,html_editor,3,purchase -> account -> portal -> html_editor
+purchase,http_routing,3,purchase -> account -> portal -> http_routing
+purchase,mail,3,purchase -> account -> analytic -> mail
+purchase,mail,3,purchase -> account -> digest -> mail
+purchase,mail,3,purchase -> account -> product -> mail
+purchase,mail,3,purchase -> account -> portal -> mail
+purchase,portal,3,purchase -> account -> digest -> portal
+purchase,resource,3,purchase -> account -> digest -> resource
+purchase,uom,3,purchase -> account -> product -> uom
+purchase,uom,3,purchase -> account -> analytic -> uom
+purchase,web,3,purchase -> account -> base_setup -> web
+purchase,web,3,purchase -> account -> onboarding -> web
+purchase,web,3,purchase -> account -> portal -> web
+purchase,auth_signup,4,purchase -> account -> digest -> portal -> auth_signup
+purchase,base,4,purchase -> account -> portal -> mail -> base
+purchase,base,4,purchase -> account -> portal -> html_editor -> base
+purchase,base,4,purchase -> account -> analytic -> mail -> base
+purchase,base,4,purchase -> account -> digest -> mail -> base
+purchase,base,4,purchase -> account -> product -> mail -> base
+purchase,base,4,purchase -> account -> digest -> resource -> base
+purchase,base,4,purchase -> account -> analytic -> uom -> base
+purchase,base,4,purchase -> account -> product -> uom -> base
+purchase,base,4,purchase -> account -> base_setup -> web -> base
+purchase,base,4,purchase -> account -> onboarding -> web -> base
+purchase,base,4,purchase -> account -> portal -> web -> base
+purchase,base_setup,4,purchase -> account -> analytic -> mail -> base_setup
+purchase,base_setup,4,purchase -> account -> portal -> mail -> base_setup
+purchase,base_setup,4,purchase -> account -> product -> mail -> base_setup
+purchase,base_setup,4,purchase -> account -> portal -> auth_signup -> base_setup
+purchase,base_setup,4,purchase -> account -> digest -> mail -> base_setup
+purchase,bus,4,purchase -> account -> product -> mail -> bus
+purchase,bus,4,purchase -> account -> portal -> mail -> bus
+purchase,bus,4,purchase -> account -> digest -> mail -> bus
+purchase,bus,4,purchase -> account -> portal -> html_editor -> bus
+purchase,bus,4,purchase -> account -> analytic -> mail -> bus
+purchase,html_editor,4,purchase -> account -> digest -> mail -> html_editor
+purchase,html_editor,4,purchase -> account -> analytic -> mail -> html_editor
+purchase,html_editor,4,purchase -> account -> digest -> portal -> html_editor
+purchase,html_editor,4,purchase -> account -> product -> mail -> html_editor
+purchase,html_editor,4,purchase -> account -> portal -> mail -> html_editor
+purchase,http_routing,4,purchase -> account -> digest -> portal -> http_routing
+purchase,mail,4,purchase -> account -> portal -> auth_signup -> mail
+purchase,mail,4,purchase -> account -> digest -> portal -> mail
+purchase,web,4,purchase -> account -> digest -> portal -> web
+purchase,web,4,purchase -> account -> portal -> http_routing -> web
+purchase,web,4,purchase -> account -> portal -> auth_signup -> web
+purchase,web,4,purchase -> account -> portal -> html_editor -> web
+purchase,web,4,purchase -> account -> digest -> resource -> web
+purchase,web_tour,4,purchase -> account -> analytic -> mail -> web_tour
+purchase,web_tour,4,purchase -> account -> product -> mail -> web_tour
+purchase,web_tour,4,purchase -> account -> portal -> mail -> web_tour
+purchase,web_tour,4,purchase -> account -> digest -> mail -> web_tour
+purchase,base,5,purchase -> account -> digest -> portal -> web -> base
+purchase,base,5,purchase -> account -> portal -> mail -> html_editor -> base
+purchase,base,5,purchase -> account -> product -> mail -> html_editor -> base
+purchase,base,5,purchase -> account -> digest -> resource -> web -> base
+purchase,base,5,purchase -> account -> portal -> http_routing -> web -> base
+purchase,base,5,purchase -> account -> portal -> html_editor -> web -> base
+purchase,base,5,purchase -> account -> portal -> auth_signup -> base_setup -> base
+purchase,base,5,purchase -> account -> analytic -> mail -> base_setup -> base
+purchase,base,5,purchase -> account -> digest -> mail -> base_setup -> base
+purchase,base,5,purchase -> account -> portal -> auth_signup -> web -> base
+purchase,base,5,purchase -> account -> portal -> mail -> base_setup -> base
+purchase,base,5,purchase -> account -> product -> mail -> base_setup -> base
+purchase,base,5,purchase -> account -> digest -> portal -> mail -> base
+purchase,base,5,purchase -> account -> portal -> auth_signup -> mail -> base
+purchase,base,5,purchase -> account -> portal -> html_editor -> bus -> base
+purchase,base,5,purchase -> account -> analytic -> mail -> bus -> base
+purchase,base,5,purchase -> account -> digest -> mail -> bus -> base
+purchase,base,5,purchase -> account -> portal -> mail -> bus -> base
+purchase,base,5,purchase -> account -> product -> mail -> bus -> base
+purchase,base,5,purchase -> account -> digest -> portal -> html_editor -> base
+purchase,base,5,purchase -> account -> analytic -> mail -> html_editor -> base
+purchase,base,5,purchase -> account -> digest -> mail -> html_editor -> base
+purchase,base_setup,5,purchase -> account -> digest -> portal -> mail -> base_setup
+purchase,base_setup,5,purchase -> account -> digest -> portal -> auth_signup -> base_setup
+purchase,base_setup,5,purchase -> account -> portal -> auth_signup -> mail -> base_setup
+purchase,bus,5,purchase -> account -> analytic -> mail -> html_editor -> bus
+purchase,bus,5,purchase -> account -> digest -> mail -> html_editor -> bus
+purchase,bus,5,purchase -> account -> portal -> auth_signup -> mail -> bus
+purchase,bus,5,purchase -> account -> digest -> portal -> mail -> bus
+purchase,bus,5,purchase -> account -> portal -> mail -> html_editor -> bus
+purchase,bus,5,purchase -> account -> digest -> portal -> html_editor -> bus
+purchase,bus,5,purchase -> account -> product -> mail -> html_editor -> bus
+purchase,html_editor,5,purchase -> account -> portal -> auth_signup -> mail -> html_editor
+purchase,html_editor,5,purchase -> account -> digest -> portal -> mail -> html_editor
+purchase,mail,5,purchase -> account -> digest -> portal -> auth_signup -> mail
+purchase,web,5,purchase -> account -> digest -> mail -> bus -> web
+purchase,web,5,purchase -> account -> product -> mail -> web_tour -> web
+purchase,web,5,purchase -> account -> digest -> portal -> auth_signup -> web
+purchase,web,5,purchase -> account -> portal -> auth_signup -> base_setup -> web
+purchase,web,5,purchase -> account -> analytic -> mail -> base_setup -> web
+purchase,web,5,purchase -> account -> digest -> mail -> base_setup -> web
+purchase,web,5,purchase -> account -> portal -> mail -> base_setup -> web
+purchase,web,5,purchase -> account -> product -> mail -> base_setup -> web
+purchase,web,5,purchase -> account -> digest -> portal -> http_routing -> web
+purchase,web,5,purchase -> account -> product -> mail -> html_editor -> web
+purchase,web,5,purchase -> account -> portal -> mail -> html_editor -> web
+purchase,web,5,purchase -> account -> portal -> html_editor -> bus -> web
+purchase,web,5,purchase -> account -> digest -> mail -> html_editor -> web
+purchase,web,5,purchase -> account -> analytic -> mail -> html_editor -> web
+purchase,web,5,purchase -> account -> analytic -> mail -> bus -> web
+purchase,web,5,purchase -> account -> digest -> portal -> html_editor -> web
+purchase,web,5,purchase -> account -> portal -> mail -> bus -> web
+purchase,web,5,purchase -> account -> product -> mail -> bus -> web
+purchase,web,5,purchase -> account -> analytic -> mail -> web_tour -> web
+purchase,web,5,purchase -> account -> digest -> mail -> web_tour -> web
+purchase,web,5,purchase -> account -> portal -> mail -> web_tour -> web
+purchase,web_tour,5,purchase -> account -> portal -> auth_signup -> mail -> web_tour
+purchase,web_tour,5,purchase -> account -> digest -> portal -> mail -> web_tour
+purchase,base,6,purchase -> account -> digest -> portal -> mail -> html_editor -> base
+purchase,base,6,purchase -> account -> digest -> portal -> html_editor -> bus -> base
+purchase,base,6,purchase -> account -> product -> mail -> bus -> web -> base
+purchase,base,6,purchase -> account -> analytic -> mail -> html_editor -> web -> base
+purchase,base,6,purchase -> account -> digest -> mail -> web_tour -> web -> base
+purchase,base,6,purchase -> account -> analytic -> mail -> bus -> web -> base
+purchase,base,6,purchase -> account -> digest -> portal -> html_editor -> web -> base
+purchase,base,6,purchase -> account -> digest -> portal -> mail -> bus -> base
+purchase,base,6,purchase -> account -> digest -> mail -> bus -> web -> base
+purchase,base,6,purchase -> account -> analytic -> mail -> html_editor -> bus -> base
+purchase,base,6,purchase -> account -> analytic -> mail -> web_tour -> web -> base
+purchase,base,6,purchase -> account -> digest -> portal -> auth_signup -> web -> base
+purchase,base,6,purchase -> account -> digest -> mail -> html_editor -> bus -> base
+purchase,base,6,purchase -> account -> portal -> mail -> html_editor -> web -> base
+purchase,base,6,purchase -> account -> portal -> auth_signup -> base_setup -> web -> base
+purchase,base,6,purchase -> account -> digest -> mail -> base_setup -> web -> base
+purchase,base,6,purchase -> account -> portal -> mail -> html_editor -> bus -> base
+purchase,base,6,purchase -> account -> digest -> portal -> mail -> base_setup -> base
+purchase,base,6,purchase -> account -> product -> mail -> web_tour -> web -> base
+purchase,base,6,purchase -> account -> portal -> mail -> base_setup -> web -> base
+purchase,base,6,purchase -> account -> product -> mail -> base_setup -> web -> base
+purchase,base,6,purchase -> account -> portal -> auth_signup -> mail -> base_setup -> base
+purchase,base,6,purchase -> account -> digest -> mail -> html_editor -> web -> base
+purchase,base,6,purchase -> account -> digest -> portal -> http_routing -> web -> base
+purchase,base,6,purchase -> account -> portal -> mail -> web_tour -> web -> base
+purchase,base,6,purchase -> account -> product -> mail -> html_editor -> web -> base
+purchase,base,6,purchase -> account -> analytic -> mail -> base_setup -> web -> base
+purchase,base,6,purchase -> account -> portal -> auth_signup -> mail -> html_editor -> base
+purchase,base,6,purchase -> account -> product -> mail -> html_editor -> bus -> base
+purchase,base,6,purchase -> account -> portal -> html_editor -> bus -> web -> base
+purchase,base,6,purchase -> account -> portal -> mail -> bus -> web -> base
+purchase,base,6,purchase -> account -> portal -> auth_signup -> mail -> bus -> base
+purchase,base,6,purchase -> account -> digest -> portal -> auth_signup -> base_setup -> base
+purchase,base,6,purchase -> account -> digest -> portal -> auth_signup -> mail -> base
+purchase,base_setup,6,purchase -> account -> digest -> portal -> auth_signup -> mail -> base_setup
+purchase,bus,6,purchase -> account -> portal -> auth_signup -> mail -> html_editor -> bus
+purchase,bus,6,purchase -> account -> digest -> portal -> mail -> html_editor -> bus
+purchase,bus,6,purchase -> account -> digest -> portal -> auth_signup -> mail -> bus
+purchase,html_editor,6,purchase -> account -> digest -> portal -> auth_signup -> mail -> html_editor
+purchase,web,6,purchase -> account -> portal -> auth_signup -> mail -> html_editor -> web
+purchase,web,6,purchase -> account -> portal -> auth_signup -> mail -> bus -> web
+purchase,web,6,purchase -> account -> digest -> portal -> mail -> html_editor -> web
+purchase,web,6,purchase -> account -> digest -> portal -> mail -> bus -> web
+purchase,web,6,purchase -> account -> product -> mail -> html_editor -> bus -> web
+purchase,web,6,purchase -> account -> digest -> portal -> mail -> base_setup -> web
+purchase,web,6,purchase -> account -> portal -> auth_signup -> mail -> base_setup -> web
+purchase,web,6,purchase -> account -> analytic -> mail -> html_editor -> bus -> web
+purchase,web,6,purchase -> account -> portal -> auth_signup -> mail -> web_tour -> web
+purchase,web,6,purchase -> account -> digest -> portal -> mail -> web_tour -> web
+purchase,web,6,purchase -> account -> digest -> portal -> auth_signup -> base_setup -> web
+purchase,web,6,purchase -> account -> digest -> mail -> html_editor -> bus -> web
+purchase,web,6,purchase -> account -> portal -> mail -> html_editor -> bus -> web
+purchase,web,6,purchase -> account -> digest -> portal -> html_editor -> bus -> web
+purchase,web_tour,6,purchase -> account -> digest -> portal -> auth_signup -> mail -> web_tour
+purchase,base,7,purchase -> account -> portal -> auth_signup -> mail -> base_setup -> web -> base
+purchase,base,7,purchase -> account -> digest -> portal -> auth_signup -> mail -> bus -> base
+purchase,base,7,purchase -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> base
+purchase,base,7,purchase -> account -> digest -> portal -> mail -> html_editor -> bus -> base
+purchase,base,7,purchase -> account -> portal -> auth_signup -> mail -> html_editor -> bus -> base
+purchase,base,7,purchase -> account -> portal -> auth_signup -> mail -> html_editor -> web -> base
+purchase,base,7,purchase -> account -> digest -> portal -> mail -> bus -> web -> base
+purchase,base,7,purchase -> account -> portal -> auth_signup -> mail -> bus -> web -> base
+purchase,base,7,purchase -> account -> product -> mail -> html_editor -> bus -> web -> base
+purchase,base,7,purchase -> account -> portal -> mail -> html_editor -> bus -> web -> base
+purchase,base,7,purchase -> account -> digest -> mail -> html_editor -> bus -> web -> base
+purchase,base,7,purchase -> account -> digest -> portal -> auth_signup -> base_setup -> web -> base
+purchase,base,7,purchase -> account -> analytic -> mail -> html_editor -> bus -> web -> base
+purchase,base,7,purchase -> account -> digest -> portal -> auth_signup -> mail -> base_setup -> base
+purchase,base,7,purchase -> account -> digest -> portal -> html_editor -> bus -> web -> base
+purchase,base,7,purchase -> account -> digest -> portal -> mail -> web_tour -> web -> base
+purchase,base,7,purchase -> account -> digest -> portal -> mail -> html_editor -> web -> base
+purchase,base,7,purchase -> account -> digest -> portal -> mail -> base_setup -> web -> base
+purchase,base,7,purchase -> account -> portal -> auth_signup -> mail -> web_tour -> web -> base
+purchase,bus,7,purchase -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> bus
+purchase,web,7,purchase -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> web
+purchase,web,7,purchase -> account -> portal -> auth_signup -> mail -> html_editor -> bus -> web
+purchase,web,7,purchase -> account -> digest -> portal -> auth_signup -> mail -> web_tour -> web
+purchase,web,7,purchase -> account -> digest -> portal -> auth_signup -> mail -> base_setup -> web
+purchase,web,7,purchase -> account -> digest -> portal -> auth_signup -> mail -> bus -> web
+purchase,web,7,purchase -> account -> digest -> portal -> mail -> html_editor -> bus -> web
+purchase,base,8,purchase -> account -> digest -> portal -> auth_signup -> mail -> bus -> web -> base
+purchase,base,8,purchase -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> web -> base
+purchase,base,8,purchase -> account -> digest -> portal -> auth_signup -> mail -> base_setup -> web -> base
+purchase,base,8,purchase -> account -> digest -> portal -> auth_signup -> mail -> web_tour -> web -> base
+purchase,base,8,purchase -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> base
+purchase,base,8,purchase -> account -> portal -> auth_signup -> mail -> html_editor -> bus -> web -> base
+purchase,base,8,purchase -> account -> digest -> portal -> mail -> html_editor -> bus -> web -> base
+purchase,web,8,purchase -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> web
+purchase,base,9,purchase -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> web -> base
+sale_management,digest,1,sale_management -> digest
+sale_management,sale,1,sale_management -> sale
+sale_management,account_payment,2,sale_management -> sale -> account_payment
+sale_management,mail,2,sale_management -> digest -> mail
+sale_management,portal,2,sale_management -> digest -> portal
+sale_management,resource,2,sale_management -> digest -> resource
+sale_management,sales_team,2,sale_management -> sale -> sales_team
+sale_management,utm,2,sale_management -> sale -> utm
+sale_management,account,3,sale_management -> sale -> account_payment -> account
+sale_management,auth_signup,3,sale_management -> digest -> portal -> auth_signup
+sale_management,base,3,sale_management -> sale -> sales_team -> base
+sale_management,base,3,sale_management -> sale -> utm -> base
+sale_management,base,3,sale_management -> digest -> resource -> base
+sale_management,base,3,sale_management -> digest -> mail -> base
+sale_management,base_setup,3,sale_management -> digest -> mail -> base_setup
+sale_management,bus,3,sale_management -> digest -> mail -> bus
+sale_management,html_editor,3,sale_management -> digest -> mail -> html_editor
+sale_management,html_editor,3,sale_management -> digest -> portal -> html_editor
+sale_management,http_routing,3,sale_management -> digest -> portal -> http_routing
+sale_management,mail,3,sale_management -> digest -> portal -> mail
+sale_management,mail,3,sale_management -> sale -> sales_team -> mail
+sale_management,payment,3,sale_management -> sale -> account_payment -> payment
+sale_management,web,3,sale_management -> sale -> utm -> web
+sale_management,web,3,sale_management -> digest -> resource -> web
+sale_management,web,3,sale_management -> digest -> portal -> web
+sale_management,web_tour,3,sale_management -> digest -> mail -> web_tour
+sale_management,analytic,4,sale_management -> sale -> account_payment -> account -> analytic
+sale_management,base,4,sale_management -> digest -> mail -> bus -> base
+sale_management,base,4,sale_management -> digest -> mail -> base_setup -> base
+sale_management,base,4,sale_management -> sale -> utm -> web -> base
+sale_management,base,4,sale_management -> digest -> portal -> html_editor -> base
+sale_management,base,4,sale_management -> digest -> resource -> web -> base
+sale_management,base,4,sale_management -> digest -> portal -> web -> base
+sale_management,base,4,sale_management -> digest -> mail -> html_editor -> base
+sale_management,base,4,sale_management -> digest -> portal -> mail -> base
+sale_management,base,4,sale_management -> sale -> sales_team -> mail -> base
+sale_management,base_setup,4,sale_management -> digest -> portal -> auth_signup -> base_setup
+sale_management,base_setup,4,sale_management -> sale -> sales_team -> mail -> base_setup
+sale_management,base_setup,4,sale_management -> sale -> account_payment -> account -> base_setup
+sale_management,base_setup,4,sale_management -> digest -> portal -> mail -> base_setup
+sale_management,bus,4,sale_management -> digest -> portal -> html_editor -> bus
+sale_management,bus,4,sale_management -> digest -> mail -> html_editor -> bus
+sale_management,bus,4,sale_management -> digest -> portal -> mail -> bus
+sale_management,bus,4,sale_management -> sale -> sales_team -> mail -> bus
+sale_management,digest,4,sale_management -> sale -> account_payment -> account -> digest
+sale_management,html_editor,4,sale_management -> sale -> sales_team -> mail -> html_editor
+sale_management,html_editor,4,sale_management -> digest -> portal -> mail -> html_editor
+sale_management,mail,4,sale_management -> digest -> portal -> auth_signup -> mail
+sale_management,onboarding,4,sale_management -> sale -> account_payment -> payment -> onboarding
+sale_management,onboarding,4,sale_management -> sale -> account_payment -> account -> onboarding
+sale_management,portal,4,sale_management -> sale -> account_payment -> payment -> portal
+sale_management,portal,4,sale_management -> sale -> account_payment -> account -> portal
+sale_management,product,4,sale_management -> sale -> account_payment -> account -> product
+sale_management,web,4,sale_management -> digest -> portal -> html_editor -> web
+sale_management,web,4,sale_management -> digest -> mail -> bus -> web
+sale_management,web,4,sale_management -> digest -> mail -> html_editor -> web
+sale_management,web,4,sale_management -> digest -> portal -> http_routing -> web
+sale_management,web,4,sale_management -> digest -> mail -> web_tour -> web
+sale_management,web,4,sale_management -> digest -> mail -> base_setup -> web
+sale_management,web,4,sale_management -> digest -> portal -> auth_signup -> web
+sale_management,web_tour,4,sale_management -> sale -> sales_team -> mail -> web_tour
+sale_management,web_tour,4,sale_management -> digest -> portal -> mail -> web_tour
+sale_management,auth_signup,5,sale_management -> sale -> account_payment -> account -> portal -> auth_signup
+sale_management,auth_signup,5,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup
+sale_management,base,5,sale_management -> digest -> mail -> web_tour -> web -> base
+sale_management,base,5,sale_management -> digest -> portal -> mail -> bus -> base
+sale_management,base,5,sale_management -> digest -> portal -> auth_signup -> mail -> base
+sale_management,base,5,sale_management -> digest -> mail -> html_editor -> bus -> base
+sale_management,base,5,sale_management -> digest -> portal -> mail -> html_editor -> base
+sale_management,base,5,sale_management -> digest -> portal -> html_editor -> bus -> base
+sale_management,base,5,sale_management -> sale -> account_payment -> account -> base_setup -> base
+sale_management,base,5,sale_management -> sale -> sales_team -> mail -> base_setup -> base
+sale_management,base,5,sale_management -> sale -> account_payment -> account -> product -> base
+sale_management,base,5,sale_management -> digest -> portal -> auth_signup -> web -> base
+sale_management,base,5,sale_management -> digest -> portal -> mail -> base_setup -> base
+sale_management,base,5,sale_management -> digest -> mail -> base_setup -> web -> base
+sale_management,base,5,sale_management -> digest -> portal -> auth_signup -> base_setup -> base
+sale_management,base,5,sale_management -> digest -> mail -> bus -> web -> base
+sale_management,base,5,sale_management -> sale -> account_payment -> account -> analytic -> base
+sale_management,base,5,sale_management -> digest -> portal -> html_editor -> web -> base
+sale_management,base,5,sale_management -> digest -> mail -> html_editor -> web -> base
+sale_management,base,5,sale_management -> digest -> portal -> http_routing -> web -> base
+sale_management,base,5,sale_management -> sale -> sales_team -> mail -> html_editor -> base
+sale_management,base,5,sale_management -> sale -> sales_team -> mail -> bus -> base
+sale_management,base_setup,5,sale_management -> digest -> portal -> auth_signup -> mail -> base_setup
+sale_management,bus,5,sale_management -> digest -> portal -> auth_signup -> mail -> bus
+sale_management,bus,5,sale_management -> digest -> portal -> mail -> html_editor -> bus
+sale_management,bus,5,sale_management -> sale -> sales_team -> mail -> html_editor -> bus
+sale_management,html_editor,5,sale_management -> sale -> account_payment -> account -> portal -> html_editor
+sale_management,html_editor,5,sale_management -> sale -> account_payment -> payment -> portal -> html_editor
+sale_management,html_editor,5,sale_management -> digest -> portal -> auth_signup -> mail -> html_editor
+sale_management,http_routing,5,sale_management -> sale -> account_payment -> payment -> portal -> http_routing
+sale_management,http_routing,5,sale_management -> sale -> account_payment -> account -> portal -> http_routing
+sale_management,mail,5,sale_management -> sale -> account_payment -> account -> digest -> mail
+sale_management,mail,5,sale_management -> sale -> account_payment -> account -> analytic -> mail
+sale_management,mail,5,sale_management -> sale -> account_payment -> account -> product -> mail
+sale_management,mail,5,sale_management -> sale -> account_payment -> account -> portal -> mail
+sale_management,mail,5,sale_management -> sale -> account_payment -> payment -> portal -> mail
+sale_management,portal,5,sale_management -> sale -> account_payment -> account -> digest -> portal
+sale_management,resource,5,sale_management -> sale -> account_payment -> account -> digest -> resource
+sale_management,uom,5,sale_management -> sale -> account_payment -> account -> product -> uom
+sale_management,uom,5,sale_management -> sale -> account_payment -> account -> analytic -> uom
+sale_management,web,5,sale_management -> sale -> sales_team -> mail -> bus -> web
+sale_management,web,5,sale_management -> sale -> sales_team -> mail -> web_tour -> web
+sale_management,web,5,sale_management -> digest -> portal -> mail -> web_tour -> web
+sale_management,web,5,sale_management -> digest -> mail -> html_editor -> bus -> web
+sale_management,web,5,sale_management -> sale -> account_payment -> account -> portal -> web
+sale_management,web,5,sale_management -> sale -> account_payment -> payment -> portal -> web
+sale_management,web,5,sale_management -> digest -> portal -> html_editor -> bus -> web
+sale_management,web,5,sale_management -> digest -> portal -> mail -> html_editor -> web
+sale_management,web,5,sale_management -> sale -> account_payment -> account -> onboarding -> web
+sale_management,web,5,sale_management -> sale -> account_payment -> payment -> onboarding -> web
+sale_management,web,5,sale_management -> digest -> portal -> auth_signup -> base_setup -> web
+sale_management,web,5,sale_management -> digest -> portal -> mail -> base_setup -> web
+sale_management,web,5,sale_management -> sale -> sales_team -> mail -> base_setup -> web
+sale_management,web,5,sale_management -> sale -> sales_team -> mail -> html_editor -> web
+sale_management,web,5,sale_management -> digest -> portal -> mail -> bus -> web
+sale_management,web,5,sale_management -> sale -> account_payment -> account -> base_setup -> web
+sale_management,web_tour,5,sale_management -> digest -> portal -> auth_signup -> mail -> web_tour
+sale_management,auth_signup,6,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup
+sale_management,base,6,sale_management -> sale -> account_payment -> account -> digest -> resource -> base
+sale_management,base,6,sale_management -> digest -> portal -> mail -> bus -> web -> base
+sale_management,base,6,sale_management -> sale -> sales_team -> mail -> web_tour -> web -> base
+sale_management,base,6,sale_management -> digest -> portal -> mail -> web_tour -> web -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> account -> portal -> web -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> payment -> portal -> web -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> account -> onboarding -> web -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> payment -> onboarding -> web -> base
+sale_management,base,6,sale_management -> digest -> portal -> auth_signup -> mail -> base_setup -> base
+sale_management,base,6,sale_management -> sale -> sales_team -> mail -> html_editor -> web -> base
+sale_management,base,6,sale_management -> digest -> portal -> mail -> html_editor -> bus -> base
+sale_management,base,6,sale_management -> sale -> sales_team -> mail -> html_editor -> bus -> base
+sale_management,base,6,sale_management -> digest -> portal -> auth_signup -> mail -> bus -> base
+sale_management,base,6,sale_management -> digest -> portal -> mail -> html_editor -> web -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> payment -> portal -> html_editor -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> account -> portal -> html_editor -> base
+sale_management,base,6,sale_management -> digest -> portal -> auth_signup -> mail -> html_editor -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> account -> analytic -> mail -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> account -> digest -> mail -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> payment -> portal -> mail -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> account -> portal -> mail -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> account -> product -> mail -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> account -> analytic -> uom -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> account -> product -> uom -> base
+sale_management,base,6,sale_management -> digest -> portal -> auth_signup -> base_setup -> web -> base
+sale_management,base,6,sale_management -> digest -> portal -> mail -> base_setup -> web -> base
+sale_management,base,6,sale_management -> sale -> sales_team -> mail -> bus -> web -> base
+sale_management,base,6,sale_management -> sale -> sales_team -> mail -> base_setup -> web -> base
+sale_management,base,6,sale_management -> sale -> account_payment -> account -> base_setup -> web -> base
+sale_management,base,6,sale_management -> digest -> portal -> html_editor -> bus -> web -> base
+sale_management,base,6,sale_management -> digest -> mail -> html_editor -> bus -> web -> base
+sale_management,base_setup,6,sale_management -> sale -> account_payment -> account -> product -> mail -> base_setup
+sale_management,base_setup,6,sale_management -> sale -> account_payment -> account -> digest -> mail -> base_setup
+sale_management,base_setup,6,sale_management -> sale -> account_payment -> account -> portal -> mail -> base_setup
+sale_management,base_setup,6,sale_management -> sale -> account_payment -> payment -> portal -> mail -> base_setup
+sale_management,base_setup,6,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> base_setup
+sale_management,base_setup,6,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> base_setup
+sale_management,base_setup,6,sale_management -> sale -> account_payment -> account -> analytic -> mail -> base_setup
+sale_management,bus,6,sale_management -> sale -> account_payment -> account -> digest -> mail -> bus
+sale_management,bus,6,sale_management -> digest -> portal -> auth_signup -> mail -> html_editor -> bus
+sale_management,bus,6,sale_management -> sale -> account_payment -> payment -> portal -> html_editor -> bus
+sale_management,bus,6,sale_management -> sale -> account_payment -> account -> analytic -> mail -> bus
+sale_management,bus,6,sale_management -> sale -> account_payment -> account -> portal -> html_editor -> bus
+sale_management,bus,6,sale_management -> sale -> account_payment -> payment -> portal -> mail -> bus
+sale_management,bus,6,sale_management -> sale -> account_payment -> account -> portal -> mail -> bus
+sale_management,bus,6,sale_management -> sale -> account_payment -> account -> product -> mail -> bus
+sale_management,html_editor,6,sale_management -> sale -> account_payment -> account -> portal -> mail -> html_editor
+sale_management,html_editor,6,sale_management -> sale -> account_payment -> account -> product -> mail -> html_editor
+sale_management,html_editor,6,sale_management -> sale -> account_payment -> account -> digest -> mail -> html_editor
+sale_management,html_editor,6,sale_management -> sale -> account_payment -> account -> digest -> portal -> html_editor
+sale_management,html_editor,6,sale_management -> sale -> account_payment -> payment -> portal -> mail -> html_editor
+sale_management,html_editor,6,sale_management -> sale -> account_payment -> account -> analytic -> mail -> html_editor
+sale_management,http_routing,6,sale_management -> sale -> account_payment -> account -> digest -> portal -> http_routing
+sale_management,mail,6,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail
+sale_management,mail,6,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail
+sale_management,mail,6,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail
+sale_management,web,6,sale_management -> sale -> account_payment -> account -> digest -> portal -> web
+sale_management,web,6,sale_management -> digest -> portal -> auth_signup -> mail -> bus -> web
+sale_management,web,6,sale_management -> sale -> sales_team -> mail -> html_editor -> bus -> web
+sale_management,web,6,sale_management -> digest -> portal -> mail -> html_editor -> bus -> web
+sale_management,web,6,sale_management -> sale -> account_payment -> account -> digest -> resource -> web
+sale_management,web,6,sale_management -> digest -> portal -> auth_signup -> mail -> base_setup -> web
+sale_management,web,6,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> web
+sale_management,web,6,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> web
+sale_management,web,6,sale_management -> digest -> portal -> auth_signup -> mail -> html_editor -> web
+sale_management,web,6,sale_management -> sale -> account_payment -> payment -> portal -> http_routing -> web
+sale_management,web,6,sale_management -> sale -> account_payment -> account -> portal -> http_routing -> web
+sale_management,web,6,sale_management -> sale -> account_payment -> account -> portal -> html_editor -> web
+sale_management,web,6,sale_management -> sale -> account_payment -> payment -> portal -> html_editor -> web
+sale_management,web,6,sale_management -> digest -> portal -> auth_signup -> mail -> web_tour -> web
+sale_management,web_tour,6,sale_management -> sale -> account_payment -> account -> portal -> mail -> web_tour
+sale_management,web_tour,6,sale_management -> sale -> account_payment -> account -> product -> mail -> web_tour
+sale_management,web_tour,6,sale_management -> sale -> account_payment -> account -> analytic -> mail -> web_tour
+sale_management,web_tour,6,sale_management -> sale -> account_payment -> account -> digest -> mail -> web_tour
+sale_management,web_tour,6,sale_management -> sale -> account_payment -> payment -> portal -> mail -> web_tour
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> analytic -> mail -> html_editor -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> base_setup -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> base_setup -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> analytic -> mail -> base_setup -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> digest -> mail -> base_setup -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> payment -> portal -> mail -> base_setup -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> portal -> mail -> base_setup -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> product -> mail -> base_setup -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> payment -> portal -> html_editor -> bus -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> portal -> html_editor -> bus -> base
+sale_management,base,7,sale_management -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> analytic -> mail -> bus -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> digest -> mail -> bus -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> payment -> portal -> mail -> bus -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> portal -> mail -> bus -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> product -> mail -> bus -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> html_editor -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> digest -> mail -> html_editor -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> payment -> portal -> mail -> html_editor -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> portal -> mail -> html_editor -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> product -> mail -> html_editor -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> web -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> web -> base
+sale_management,base,7,sale_management -> digest -> portal -> auth_signup -> mail -> base_setup -> web -> base
+sale_management,base,7,sale_management -> digest -> portal -> mail -> html_editor -> bus -> web -> base
+sale_management,base,7,sale_management -> sale -> sales_team -> mail -> html_editor -> bus -> web -> base
+sale_management,base,7,sale_management -> digest -> portal -> auth_signup -> mail -> bus -> web -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> payment -> portal -> html_editor -> web -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> portal -> html_editor -> web -> base
+sale_management,base,7,sale_management -> digest -> portal -> auth_signup -> mail -> html_editor -> web -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> payment -> portal -> http_routing -> web -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> portal -> http_routing -> web -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> web -> base
+sale_management,base,7,sale_management -> sale -> account_payment -> account -> digest -> resource -> web -> base
+sale_management,base,7,sale_management -> digest -> portal -> auth_signup -> mail -> web_tour -> web -> base
+sale_management,base_setup,7,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> base_setup
+sale_management,base_setup,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> base_setup
+sale_management,base_setup,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> base_setup
+sale_management,base_setup,7,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> base_setup
+sale_management,bus,7,sale_management -> sale -> account_payment -> account -> product -> mail -> html_editor -> bus
+sale_management,bus,7,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> bus
+sale_management,bus,7,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> bus
+sale_management,bus,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> html_editor -> bus
+sale_management,bus,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> bus
+sale_management,bus,7,sale_management -> sale -> account_payment -> account -> analytic -> mail -> html_editor -> bus
+sale_management,bus,7,sale_management -> sale -> account_payment -> account -> digest -> mail -> html_editor -> bus
+sale_management,bus,7,sale_management -> sale -> account_payment -> payment -> portal -> mail -> html_editor -> bus
+sale_management,bus,7,sale_management -> sale -> account_payment -> account -> portal -> mail -> html_editor -> bus
+sale_management,html_editor,7,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> html_editor
+sale_management,html_editor,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> html_editor
+sale_management,html_editor,7,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> html_editor
+sale_management,mail,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> analytic -> mail -> html_editor -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> html_editor -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> payment -> portal -> mail -> base_setup -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> portal -> mail -> base_setup -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> product -> mail -> base_setup -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> product -> mail -> web_tour -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> portal -> html_editor -> bus -> web
+sale_management,web,7,sale_management -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> base_setup -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> analytic -> mail -> bus -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> http_routing -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> product -> mail -> html_editor -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> digest -> mail -> bus -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> payment -> portal -> mail -> bus -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> portal -> mail -> bus -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> product -> mail -> bus -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> base_setup -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> analytic -> mail -> base_setup -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> portal -> mail -> html_editor -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> payment -> portal -> mail -> html_editor -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> digest -> mail -> base_setup -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> digest -> mail -> html_editor -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> payment -> portal -> mail -> web_tour -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> analytic -> mail -> web_tour -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> digest -> mail -> web_tour -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> payment -> portal -> html_editor -> bus -> web
+sale_management,web,7,sale_management -> sale -> account_payment -> account -> portal -> mail -> web_tour -> web
+sale_management,web_tour,7,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> web_tour
+sale_management,web_tour,7,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> web_tour
+sale_management,web_tour,7,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> web_tour
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> analytic -> mail -> html_editor -> bus -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> base_setup -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> base_setup -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> base_setup -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> base_setup -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> analytic -> mail -> html_editor -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> html_editor -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> product -> mail -> bus -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> portal -> mail -> bus -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> payment -> portal -> mail -> bus -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> mail -> bus -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> analytic -> mail -> bus -> web -> base
+sale_management,base,8,sale_management -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> portal -> html_editor -> bus -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> payment -> portal -> html_editor -> bus -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> product -> mail -> web_tour -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> product -> mail -> base_setup -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> portal -> mail -> base_setup -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> payment -> portal -> mail -> base_setup -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> mail -> base_setup -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> portal -> mail -> web_tour -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> payment -> portal -> mail -> web_tour -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> analytic -> mail -> base_setup -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> base_setup -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> base_setup -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> mail -> web_tour -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> analytic -> mail -> web_tour -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> http_routing -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> product -> mail -> html_editor -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> portal -> mail -> html_editor -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> payment -> portal -> mail -> html_editor -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> html_editor -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> html_editor -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> mail -> html_editor -> web -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> html_editor -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> bus -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> bus -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> bus -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> product -> mail -> html_editor -> bus -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> portal -> mail -> html_editor -> bus -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> payment -> portal -> mail -> html_editor -> bus -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> mail -> html_editor -> bus -> base
+sale_management,base,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> html_editor -> bus -> base
+sale_management,base_setup,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> base_setup
+sale_management,bus,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> bus
+sale_management,bus,8,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> html_editor -> bus
+sale_management,bus,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> html_editor -> bus
+sale_management,bus,8,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> html_editor -> bus
+sale_management,html_editor,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> html_editor
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> analytic -> mail -> html_editor -> bus -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> html_editor -> bus -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> bus -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> bus -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> bus -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> html_editor -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> html_editor -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> html_editor -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> web_tour -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> web_tour -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> product -> mail -> html_editor -> bus -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> web_tour -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> base_setup -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> base_setup -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> base_setup -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> portal -> mail -> html_editor -> bus -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> payment -> portal -> mail -> html_editor -> bus -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> account -> digest -> mail -> html_editor -> bus -> web
+sale_management,web,8,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> base_setup -> web
+sale_management,web_tour,8,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> web_tour
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> base_setup -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> base_setup -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> base_setup -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> base_setup -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> html_editor -> bus -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> analytic -> mail -> html_editor -> bus -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> digest -> mail -> html_editor -> bus -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> payment -> portal -> mail -> html_editor -> bus -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> portal -> mail -> html_editor -> bus -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> product -> mail -> html_editor -> bus -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> bus -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> bus -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> bus -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> html_editor -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> html_editor -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> html_editor -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> web_tour -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> web_tour -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> web_tour -> web -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> base_setup -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> html_editor -> bus -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> html_editor -> bus -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> html_editor -> bus -> base
+sale_management,base,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> bus -> base
+sale_management,bus,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> bus
+sale_management,web,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> bus -> web
+sale_management,web,9,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> html_editor -> bus -> web
+sale_management,web,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> web
+sale_management,web,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> base_setup -> web
+sale_management,web,9,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> html_editor -> bus -> web
+sale_management,web,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> html_editor -> bus -> web
+sale_management,web,9,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> web_tour -> web
+sale_management,base,10,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> base_setup -> web -> base
+sale_management,base,10,sale_management -> sale -> account_payment -> account -> portal -> auth_signup -> mail -> html_editor -> bus -> web -> base
+sale_management,base,10,sale_management -> sale -> account_payment -> payment -> portal -> auth_signup -> mail -> html_editor -> bus -> web -> base
+sale_management,base,10,sale_management -> sale -> account_payment -> account -> digest -> portal -> mail -> html_editor -> bus -> web -> base
+sale_management,base,10,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> base
+sale_management,base,10,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> bus -> web -> base
+sale_management,base,10,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> web -> base
+sale_management,base,10,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> web_tour -> web -> base
+sale_management,web,10,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> web
+sale_management,base,11,sale_management -> sale -> account_payment -> account -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> web -> base
+stock,barcodes_gs1_nomenclature,1,stock -> barcodes_gs1_nomenclature
+stock,digest,1,stock -> digest
+stock,product,1,stock -> product
+stock,barcodes,2,stock -> barcodes_gs1_nomenclature -> barcodes
+stock,base,2,stock -> product -> base
+stock,mail,2,stock -> product -> mail
+stock,mail,2,stock -> digest -> mail
+stock,portal,2,stock -> digest -> portal
+stock,resource,2,stock -> digest -> resource
+stock,uom,2,stock -> product -> uom
+stock,uom,2,stock -> barcodes_gs1_nomenclature -> uom
+stock,auth_signup,3,stock -> digest -> portal -> auth_signup
+stock,base,3,stock -> product -> uom -> base
+stock,base,3,stock -> product -> mail -> base
+stock,base,3,stock -> barcodes_gs1_nomenclature -> uom -> base
+stock,base,3,stock -> digest -> mail -> base
+stock,base,3,stock -> digest -> resource -> base
+stock,base_setup,3,stock -> product -> mail -> base_setup
+stock,base_setup,3,stock -> digest -> mail -> base_setup
+stock,bus,3,stock -> product -> mail -> bus
+stock,bus,3,stock -> digest -> mail -> bus
+stock,html_editor,3,stock -> digest -> mail -> html_editor
+stock,html_editor,3,stock -> product -> mail -> html_editor
+stock,html_editor,3,stock -> digest -> portal -> html_editor
+stock,http_routing,3,stock -> digest -> portal -> http_routing
+stock,mail,3,stock -> digest -> portal -> mail
+stock,web,3,stock -> digest -> resource -> web
+stock,web,3,stock -> barcodes_gs1_nomenclature -> barcodes -> web
+stock,web,3,stock -> digest -> portal -> web
+stock,web_tour,3,stock -> digest -> mail -> web_tour
+stock,web_tour,3,stock -> product -> mail -> web_tour
+stock,base,4,stock -> digest -> portal -> html_editor -> base
+stock,base,4,stock -> product -> mail -> bus -> base
+stock,base,4,stock -> digest -> mail -> bus -> base
+stock,base,4,stock -> digest -> mail -> base_setup -> base
+stock,base,4,stock -> barcodes_gs1_nomenclature -> barcodes -> web -> base
+stock,base,4,stock -> digest -> resource -> web -> base
+stock,base,4,stock -> digest -> portal -> web -> base
+stock,base,4,stock -> product -> mail -> base_setup -> base
+stock,base,4,stock -> product -> mail -> html_editor -> base
+stock,base,4,stock -> digest -> mail -> html_editor -> base
+stock,base,4,stock -> digest -> portal -> mail -> base
+stock,base_setup,4,stock -> digest -> portal -> auth_signup -> base_setup
+stock,base_setup,4,stock -> digest -> portal -> mail -> base_setup
+stock,bus,4,stock -> digest -> portal -> mail -> bus
+stock,bus,4,stock -> digest -> portal -> html_editor -> bus
+stock,bus,4,stock -> product -> mail -> html_editor -> bus
+stock,bus,4,stock -> digest -> mail -> html_editor -> bus
+stock,html_editor,4,stock -> digest -> portal -> mail -> html_editor
+stock,mail,4,stock -> digest -> portal -> auth_signup -> mail
+stock,web,4,stock -> product -> mail -> base_setup -> web
+stock,web,4,stock -> digest -> portal -> auth_signup -> web
+stock,web,4,stock -> digest -> mail -> base_setup -> web
+stock,web,4,stock -> digest -> mail -> bus -> web
+stock,web,4,stock -> product -> mail -> bus -> web
+stock,web,4,stock -> digest -> portal -> html_editor -> web
+stock,web,4,stock -> digest -> mail -> html_editor -> web
+stock,web,4,stock -> product -> mail -> html_editor -> web
+stock,web,4,stock -> digest -> portal -> http_routing -> web
+stock,web,4,stock -> digest -> mail -> web_tour -> web
+stock,web,4,stock -> product -> mail -> web_tour -> web
+stock,web_tour,4,stock -> digest -> portal -> mail -> web_tour
+stock,base,5,stock -> digest -> portal -> mail -> base_setup -> base
+stock,base,5,stock -> digest -> portal -> auth_signup -> base_setup -> base
+stock,base,5,stock -> digest -> portal -> mail -> html_editor -> base
+stock,base,5,stock -> digest -> portal -> html_editor -> bus -> base
+stock,base,5,stock -> digest -> mail -> html_editor -> bus -> base
+stock,base,5,stock -> product -> mail -> html_editor -> bus -> base
+stock,base,5,stock -> digest -> portal -> mail -> bus -> base
+stock,base,5,stock -> digest -> portal -> auth_signup -> mail -> base
+stock,base,5,stock -> product -> mail -> web_tour -> web -> base
+stock,base,5,stock -> digest -> mail -> web_tour -> web -> base
+stock,base,5,stock -> digest -> portal -> http_routing -> web -> base
+stock,base,5,stock -> product -> mail -> html_editor -> web -> base
+stock,base,5,stock -> digest -> mail -> html_editor -> web -> base
+stock,base,5,stock -> digest -> portal -> html_editor -> web -> base
+stock,base,5,stock -> product -> mail -> bus -> web -> base
+stock,base,5,stock -> digest -> mail -> bus -> web -> base
+stock,base,5,stock -> product -> mail -> base_setup -> web -> base
+stock,base,5,stock -> digest -> mail -> base_setup -> web -> base
+stock,base,5,stock -> digest -> portal -> auth_signup -> web -> base
+stock,base_setup,5,stock -> digest -> portal -> auth_signup -> mail -> base_setup
+stock,bus,5,stock -> digest -> portal -> auth_signup -> mail -> bus
+stock,bus,5,stock -> digest -> portal -> mail -> html_editor -> bus
+stock,html_editor,5,stock -> digest -> portal -> auth_signup -> mail -> html_editor
+stock,web,5,stock -> digest -> portal -> mail -> html_editor -> web
+stock,web,5,stock -> product -> mail -> html_editor -> bus -> web
+stock,web,5,stock -> digest -> portal -> html_editor -> bus -> web
+stock,web,5,stock -> digest -> mail -> html_editor -> bus -> web
+stock,web,5,stock -> digest -> portal -> auth_signup -> base_setup -> web
+stock,web,5,stock -> digest -> portal -> mail -> base_setup -> web
+stock,web,5,stock -> digest -> portal -> mail -> web_tour -> web
+stock,web,5,stock -> digest -> portal -> mail -> bus -> web
+stock,web_tour,5,stock -> digest -> portal -> auth_signup -> mail -> web_tour
+stock,base,6,stock -> digest -> portal -> mail -> web_tour -> web -> base
+stock,base,6,stock -> digest -> mail -> html_editor -> bus -> web -> base
+stock,base,6,stock -> digest -> portal -> html_editor -> bus -> web -> base
+stock,base,6,stock -> digest -> portal -> mail -> base_setup -> web -> base
+stock,base,6,stock -> digest -> portal -> auth_signup -> base_setup -> web -> base
+stock,base,6,stock -> digest -> portal -> auth_signup -> mail -> html_editor -> base
+stock,base,6,stock -> digest -> portal -> mail -> html_editor -> web -> base
+stock,base,6,stock -> digest -> portal -> auth_signup -> mail -> bus -> base
+stock,base,6,stock -> digest -> portal -> mail -> html_editor -> bus -> base
+stock,base,6,stock -> digest -> portal -> auth_signup -> mail -> base_setup -> base
+stock,base,6,stock -> product -> mail -> html_editor -> bus -> web -> base
+stock,base,6,stock -> digest -> portal -> mail -> bus -> web -> base
+stock,bus,6,stock -> digest -> portal -> auth_signup -> mail -> html_editor -> bus
+stock,web,6,stock -> digest -> portal -> auth_signup -> mail -> bus -> web
+stock,web,6,stock -> digest -> portal -> auth_signup -> mail -> web_tour -> web
+stock,web,6,stock -> digest -> portal -> auth_signup -> mail -> html_editor -> web
+stock,web,6,stock -> digest -> portal -> auth_signup -> mail -> base_setup -> web
+stock,web,6,stock -> digest -> portal -> mail -> html_editor -> bus -> web
+stock,base,7,stock -> digest -> portal -> mail -> html_editor -> bus -> web -> base
+stock,base,7,stock -> digest -> portal -> auth_signup -> mail -> bus -> web -> base
+stock,base,7,stock -> digest -> portal -> auth_signup -> mail -> html_editor -> web -> base
+stock,base,7,stock -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> base
+stock,base,7,stock -> digest -> portal -> auth_signup -> mail -> base_setup -> web -> base
+stock,base,7,stock -> digest -> portal -> auth_signup -> mail -> web_tour -> web -> base
+stock,web,7,stock -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> web
+stock,base,8,stock -> digest -> portal -> auth_signup -> mail -> html_editor -> bus -> web -> base

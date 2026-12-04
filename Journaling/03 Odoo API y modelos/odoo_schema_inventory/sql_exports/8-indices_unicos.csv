@@ -1,0 +1,35 @@
+"table_name","index_name","is_primary","is_unique","index_definition"
+mrp_bom,mrp_bom_pkey,true,true,CREATE UNIQUE INDEX mrp_bom_pkey ON public.mrp_bom USING btree (id)
+mrp_bom_line,mrp_bom_line_pkey,true,true,CREATE UNIQUE INDEX mrp_bom_line_pkey ON public.mrp_bom_line USING btree (id)
+mrp_production,mrp_production_name_uniq,false,true,"CREATE UNIQUE INDEX mrp_production_name_uniq ON public.mrp_production USING btree (name, company_id)"
+mrp_production,mrp_production_pkey,true,true,CREATE UNIQUE INDEX mrp_production_pkey ON public.mrp_production USING btree (id)
+mrp_workcenter,mrp_workcenter_pkey,true,true,CREATE UNIQUE INDEX mrp_workcenter_pkey ON public.mrp_workcenter USING btree (id)
+mrp_workorder,mrp_workorder_pkey,true,true,CREATE UNIQUE INDEX mrp_workorder_pkey ON public.mrp_workorder USING btree (id)
+product_category,product_category_pkey,true,true,CREATE UNIQUE INDEX product_category_pkey ON public.product_category USING btree (id)
+product_product,product_product_combination_unique,false,true,"CREATE UNIQUE INDEX product_product_combination_unique ON public.product_product USING btree (product_tmpl_id, combination_indices) WHERE (active IS TRUE)"
+product_product,product_product_pkey,true,true,CREATE UNIQUE INDEX product_product_pkey ON public.product_product USING btree (id)
+product_supplierinfo,product_supplierinfo_pkey,true,true,CREATE UNIQUE INDEX product_supplierinfo_pkey ON public.product_supplierinfo USING btree (id)
+product_template,product_template_pkey,true,true,CREATE UNIQUE INDEX product_template_pkey ON public.product_template USING btree (id)
+purchase_order,purchase_order_pkey,true,true,CREATE UNIQUE INDEX purchase_order_pkey ON public.purchase_order USING btree (id)
+purchase_order_line,purchase_order_line_pkey,true,true,CREATE UNIQUE INDEX purchase_order_line_pkey ON public.purchase_order_line USING btree (id)
+res_partner,res_partner_pkey,true,true,CREATE UNIQUE INDEX res_partner_pkey ON public.res_partner USING btree (id)
+sale_order,sale_order_pkey,true,true,CREATE UNIQUE INDEX sale_order_pkey ON public.sale_order USING btree (id)
+sale_order_line,sale_order_line_pkey,true,true,CREATE UNIQUE INDEX sale_order_line_pkey ON public.sale_order_line USING btree (id)
+stock_location,stock_location_barcode_company_uniq,false,true,"CREATE UNIQUE INDEX stock_location_barcode_company_uniq ON public.stock_location USING btree (barcode, company_id)"
+stock_location,stock_location_pkey,true,true,CREATE UNIQUE INDEX stock_location_pkey ON public.stock_location USING btree (id)
+stock_lot,stock_lot_pkey,true,true,CREATE UNIQUE INDEX stock_lot_pkey ON public.stock_lot USING btree (id)
+stock_move,stock_move_pkey,true,true,CREATE UNIQUE INDEX stock_move_pkey ON public.stock_move USING btree (id)
+stock_move_line,stock_move_line_pkey,true,true,CREATE UNIQUE INDEX stock_move_line_pkey ON public.stock_move_line USING btree (id)
+stock_picking,stock_picking_name_uniq,false,true,"CREATE UNIQUE INDEX stock_picking_name_uniq ON public.stock_picking USING btree (name, company_id)"
+stock_picking,stock_picking_pkey,true,true,CREATE UNIQUE INDEX stock_picking_pkey ON public.stock_picking USING btree (id)
+stock_picking_type,stock_picking_type_pkey,true,true,CREATE UNIQUE INDEX stock_picking_type_pkey ON public.stock_picking_type USING btree (id)
+stock_quant,stock_quant_pkey,true,true,CREATE UNIQUE INDEX stock_quant_pkey ON public.stock_quant USING btree (id)
+stock_route,stock_route_pkey,true,true,CREATE UNIQUE INDEX stock_route_pkey ON public.stock_route USING btree (id)
+stock_rule,stock_rule_pkey,true,true,CREATE UNIQUE INDEX stock_rule_pkey ON public.stock_rule USING btree (id)
+stock_scrap,stock_scrap_pkey,true,true,CREATE UNIQUE INDEX stock_scrap_pkey ON public.stock_scrap USING btree (id)
+stock_warehouse,stock_warehouse_pkey,true,true,CREATE UNIQUE INDEX stock_warehouse_pkey ON public.stock_warehouse USING btree (id)
+stock_warehouse,stock_warehouse_warehouse_code_uniq,false,true,"CREATE UNIQUE INDEX stock_warehouse_warehouse_code_uniq ON public.stock_warehouse USING btree (code, company_id)"
+stock_warehouse,stock_warehouse_warehouse_name_uniq,false,true,"CREATE UNIQUE INDEX stock_warehouse_warehouse_name_uniq ON public.stock_warehouse USING btree (name, company_id)"
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_pkey,true,true,CREATE UNIQUE INDEX stock_warehouse_orderpoint_pkey ON public.stock_warehouse_orderpoint USING btree (id)
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_product_location_check,false,true,"CREATE UNIQUE INDEX stock_warehouse_orderpoint_product_location_check ON public.stock_warehouse_orderpoint USING btree (product_id, location_id, company_id)"
+uom_uom,uom_uom_pkey,true,true,CREATE UNIQUE INDEX uom_uom_pkey ON public.uom_uom USING btree (id)
