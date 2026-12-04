@@ -1,0 +1,292 @@
+"table_name","constraint_name","column_name","foreign_table_name","foreign_column_name","ordinal_position","update_rule","delete_rule"
+mrp_bom,mrp_bom_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+mrp_bom,mrp_bom_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+mrp_bom,mrp_bom_picking_type_id_fkey,picking_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+mrp_bom,mrp_bom_product_id_fkey,product_id,product_product,id,1,NO ACTION,SET NULL
+mrp_bom,mrp_bom_product_tmpl_id_fkey,product_tmpl_id,product_template,id,1,NO ACTION,RESTRICT
+mrp_bom,mrp_bom_product_uom_id_fkey,product_uom_id,uom_uom,id,1,NO ACTION,RESTRICT
+mrp_bom,mrp_bom_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+mrp_bom_line,mrp_bom_line_bom_id_fkey,bom_id,mrp_bom,id,1,NO ACTION,CASCADE
+mrp_bom_line,mrp_bom_line_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+mrp_bom_line,mrp_bom_line_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+mrp_bom_line,mrp_bom_line_operation_id_fkey,operation_id,mrp_routing_workcenter,id,1,NO ACTION,SET NULL
+mrp_bom_line,mrp_bom_line_product_id_fkey,product_id,product_product,id,1,NO ACTION,RESTRICT
+mrp_bom_line,mrp_bom_line_product_tmpl_id_fkey,product_tmpl_id,product_template,id,1,NO ACTION,SET NULL
+mrp_bom_line,mrp_bom_line_product_uom_id_fkey,product_uom_id,uom_uom,id,1,NO ACTION,RESTRICT
+mrp_bom_line,mrp_bom_line_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+mrp_production,mrp_production_bom_id_fkey,bom_id,mrp_bom,id,1,NO ACTION,SET NULL
+mrp_production,mrp_production_company_id_fkey,company_id,res_company,id,1,NO ACTION,RESTRICT
+mrp_production,mrp_production_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+mrp_production,mrp_production_location_dest_id_fkey,location_dest_id,stock_location,id,1,NO ACTION,RESTRICT
+mrp_production,mrp_production_location_final_id_fkey,location_final_id,stock_location,id,1,NO ACTION,SET NULL
+mrp_production,mrp_production_location_src_id_fkey,location_src_id,stock_location,id,1,NO ACTION,RESTRICT
+mrp_production,mrp_production_orderpoint_id_fkey,orderpoint_id,stock_warehouse_orderpoint,id,1,NO ACTION,SET NULL
+mrp_production,mrp_production_picking_type_id_fkey,picking_type_id,stock_picking_type,id,1,NO ACTION,RESTRICT
+mrp_production,mrp_production_product_id_fkey,product_id,product_product,id,1,NO ACTION,RESTRICT
+mrp_production,mrp_production_product_uom_id_fkey,product_uom_id,uom_uom,id,1,NO ACTION,RESTRICT
+mrp_production,mrp_production_production_group_id_fkey,production_group_id,mrp_production_group,id,1,NO ACTION,SET NULL
+mrp_production,mrp_production_production_location_id_fkey,production_location_id,stock_location,id,1,NO ACTION,SET NULL
+mrp_production,mrp_production_sale_line_id_fkey,sale_line_id,sale_order_line,id,1,NO ACTION,SET NULL
+mrp_production,mrp_production_user_id_fkey,user_id,res_users,id,1,NO ACTION,SET NULL
+mrp_production,mrp_production_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+mrp_workcenter,mrp_workcenter_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+mrp_workcenter,mrp_workcenter_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+mrp_workcenter,mrp_workcenter_expense_account_id_fkey,expense_account_id,account_account,id,1,NO ACTION,SET NULL
+mrp_workcenter,mrp_workcenter_resource_calendar_id_fkey,resource_calendar_id,resource_calendar,id,1,NO ACTION,SET NULL
+mrp_workcenter,mrp_workcenter_resource_id_fkey,resource_id,resource_resource,id,1,NO ACTION,RESTRICT
+mrp_workcenter,mrp_workcenter_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+mrp_workorder,mrp_workorder_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+mrp_workorder,mrp_workorder_leave_id_fkey,leave_id,resource_calendar_leaves,id,1,NO ACTION,SET NULL
+mrp_workorder,mrp_workorder_operation_id_fkey,operation_id,mrp_routing_workcenter,id,1,NO ACTION,SET NULL
+mrp_workorder,mrp_workorder_production_id_fkey,production_id,mrp_production,id,1,NO ACTION,RESTRICT
+mrp_workorder,mrp_workorder_workcenter_id_fkey,workcenter_id,mrp_workcenter,id,1,NO ACTION,RESTRICT
+mrp_workorder,mrp_workorder_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+product_category,product_category_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+product_category,product_category_parent_id_fkey,parent_id,product_category,id,1,NO ACTION,CASCADE
+product_category,product_category_removal_strategy_id_fkey,removal_strategy_id,product_removal,id,1,NO ACTION,SET NULL
+product_category,product_category_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+product_product,product_product_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+product_product,product_product_product_tmpl_id_fkey,product_tmpl_id,product_template,id,1,NO ACTION,CASCADE
+product_product,product_product_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+product_supplierinfo,product_supplierinfo_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+product_supplierinfo,product_supplierinfo_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+product_supplierinfo,product_supplierinfo_currency_id_fkey,currency_id,res_currency,id,1,NO ACTION,RESTRICT
+product_supplierinfo,product_supplierinfo_partner_id_fkey,partner_id,res_partner,id,1,NO ACTION,CASCADE
+product_supplierinfo,product_supplierinfo_product_id_fkey,product_id,product_product,id,1,NO ACTION,SET NULL
+product_supplierinfo,product_supplierinfo_product_tmpl_id_fkey,product_tmpl_id,product_template,id,1,NO ACTION,CASCADE
+product_supplierinfo,product_supplierinfo_product_uom_id_fkey,product_uom_id,uom_uom,id,1,NO ACTION,RESTRICT
+product_supplierinfo,product_supplierinfo_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+product_template,product_template_categ_id_fkey,categ_id,product_category,id,1,NO ACTION,SET NULL
+product_template,product_template_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+product_template,product_template_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+product_template,product_template_lot_sequence_id_fkey,lot_sequence_id,ir_sequence,id,1,NO ACTION,SET NULL
+product_template,product_template_uom_id_fkey,uom_id,uom_uom,id,1,NO ACTION,RESTRICT
+product_template,product_template_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+purchase_order,purchase_order_company_id_fkey,company_id,res_company,id,1,NO ACTION,RESTRICT
+purchase_order,purchase_order_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+purchase_order,purchase_order_currency_id_fkey,currency_id,res_currency,id,1,NO ACTION,RESTRICT
+purchase_order,purchase_order_dest_address_id_fkey,dest_address_id,res_partner,id,1,NO ACTION,SET NULL
+purchase_order,purchase_order_fiscal_position_id_fkey,fiscal_position_id,account_fiscal_position,id,1,NO ACTION,SET NULL
+purchase_order,purchase_order_incoterm_id_fkey,incoterm_id,account_incoterms,id,1,NO ACTION,SET NULL
+purchase_order,purchase_order_partner_id_fkey,partner_id,res_partner,id,1,NO ACTION,RESTRICT
+purchase_order,purchase_order_payment_term_id_fkey,payment_term_id,account_payment_term,id,1,NO ACTION,SET NULL
+purchase_order,purchase_order_picking_type_id_fkey,picking_type_id,stock_picking_type,id,1,NO ACTION,RESTRICT
+purchase_order,purchase_order_user_id_fkey,user_id,res_users,id,1,NO ACTION,SET NULL
+purchase_order,purchase_order_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+purchase_order_line,purchase_order_line_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+purchase_order_line,purchase_order_line_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+purchase_order_line,purchase_order_line_location_final_id_fkey,location_final_id,stock_location,id,1,NO ACTION,SET NULL
+purchase_order_line,purchase_order_line_order_id_fkey,order_id,purchase_order,id,1,NO ACTION,CASCADE
+purchase_order_line,purchase_order_line_orderpoint_id_fkey,orderpoint_id,stock_warehouse_orderpoint,id,1,NO ACTION,SET NULL
+purchase_order_line,purchase_order_line_partner_id_fkey,partner_id,res_partner,id,1,NO ACTION,SET NULL
+purchase_order_line,purchase_order_line_product_id_fkey,product_id,product_product,id,1,NO ACTION,RESTRICT
+purchase_order_line,purchase_order_line_product_uom_id_fkey,product_uom_id,uom_uom,id,1,NO ACTION,RESTRICT
+purchase_order_line,purchase_order_line_sale_line_id_fkey,sale_line_id,sale_order_line,id,1,NO ACTION,SET NULL
+purchase_order_line,purchase_order_line_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+res_partner,res_partner_buyer_id_fkey,buyer_id,res_users,id,1,NO ACTION,SET NULL
+res_partner,res_partner_commercial_partner_id_fkey,commercial_partner_id,res_partner,id,1,NO ACTION,SET NULL
+res_partner,res_partner_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+res_partner,res_partner_country_id_fkey,country_id,res_country,id,1,NO ACTION,RESTRICT
+res_partner,res_partner_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+res_partner,res_partner_industry_id_fkey,industry_id,res_partner_industry,id,1,NO ACTION,SET NULL
+res_partner,res_partner_invoice_template_pdf_report_id_fkey,invoice_template_pdf_report_id,ir_act_report_xml,id,1,NO ACTION,SET NULL
+res_partner,res_partner_parent_id_fkey,parent_id,res_partner,id,1,NO ACTION,SET NULL
+res_partner,res_partner_state_id_fkey,state_id,res_country_state,id,1,NO ACTION,RESTRICT
+res_partner,res_partner_user_id_fkey,user_id,res_users,id,1,NO ACTION,SET NULL
+res_partner,res_partner_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+sale_order,sale_order_campaign_id_fkey,campaign_id,utm_campaign,id,1,NO ACTION,SET NULL
+sale_order,sale_order_company_id_fkey,company_id,res_company,id,1,NO ACTION,RESTRICT
+sale_order,sale_order_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+sale_order,sale_order_currency_id_fkey,currency_id,res_currency,id,1,NO ACTION,RESTRICT
+sale_order,sale_order_fiscal_position_id_fkey,fiscal_position_id,account_fiscal_position,id,1,NO ACTION,SET NULL
+sale_order,sale_order_incoterm_fkey,incoterm,account_incoterms,id,1,NO ACTION,SET NULL
+sale_order,sale_order_journal_id_fkey,journal_id,account_journal,id,1,NO ACTION,SET NULL
+sale_order,sale_order_medium_id_fkey,medium_id,utm_medium,id,1,NO ACTION,SET NULL
+sale_order,sale_order_partner_id_fkey,partner_id,res_partner,id,1,NO ACTION,RESTRICT
+sale_order,sale_order_partner_invoice_id_fkey,partner_invoice_id,res_partner,id,1,NO ACTION,RESTRICT
+sale_order,sale_order_partner_shipping_id_fkey,partner_shipping_id,res_partner,id,1,NO ACTION,RESTRICT
+sale_order,sale_order_payment_term_id_fkey,payment_term_id,account_payment_term,id,1,NO ACTION,SET NULL
+sale_order,sale_order_pending_email_template_id_fkey,pending_email_template_id,mail_template,id,1,NO ACTION,SET NULL
+sale_order,sale_order_preferred_payment_method_line_id_fkey,preferred_payment_method_line_id,account_payment_method_line,id,1,NO ACTION,SET NULL
+sale_order,sale_order_pricelist_id_fkey,pricelist_id,product_pricelist,id,1,NO ACTION,SET NULL
+sale_order,sale_order_sale_order_template_id_fkey,sale_order_template_id,sale_order_template,id,1,NO ACTION,SET NULL
+sale_order,sale_order_source_id_fkey,source_id,utm_source,id,1,NO ACTION,SET NULL
+sale_order,sale_order_team_id_fkey,team_id,crm_team,id,1,NO ACTION,SET NULL
+sale_order,sale_order_user_id_fkey,user_id,res_users,id,1,NO ACTION,SET NULL
+sale_order,sale_order_warehouse_id_fkey,warehouse_id,stock_warehouse,id,1,NO ACTION,SET NULL
+sale_order,sale_order_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+sale_order_line,sale_order_line_combo_item_id_fkey,combo_item_id,product_combo_item,id,1,NO ACTION,SET NULL
+sale_order_line,sale_order_line_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+sale_order_line,sale_order_line_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+sale_order_line,sale_order_line_currency_id_fkey,currency_id,res_currency,id,1,NO ACTION,SET NULL
+sale_order_line,sale_order_line_linked_line_id_fkey,linked_line_id,sale_order_line,id,1,NO ACTION,CASCADE
+sale_order_line,sale_order_line_order_id_fkey,order_id,sale_order,id,1,NO ACTION,CASCADE
+sale_order_line,sale_order_line_order_partner_id_fkey,order_partner_id,res_partner,id,1,NO ACTION,SET NULL
+sale_order_line,sale_order_line_product_id_fkey,product_id,product_product,id,1,NO ACTION,RESTRICT
+sale_order_line,sale_order_line_product_uom_id_fkey,product_uom_id,uom_uom,id,1,NO ACTION,RESTRICT
+sale_order_line,sale_order_line_salesman_id_fkey,salesman_id,res_users,id,1,NO ACTION,SET NULL
+sale_order_line,sale_order_line_warehouse_id_fkey,warehouse_id,stock_warehouse,id,1,NO ACTION,SET NULL
+sale_order_line,sale_order_line_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+stock_location,stock_location_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+stock_location,stock_location_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+stock_location,stock_location_location_id_fkey,location_id,stock_location,id,1,NO ACTION,SET NULL
+stock_location,stock_location_removal_strategy_id_fkey,removal_strategy_id,product_removal,id,1,NO ACTION,SET NULL
+stock_location,stock_location_storage_category_id_fkey,storage_category_id,stock_storage_category,id,1,NO ACTION,SET NULL
+stock_location,stock_location_valuation_account_id_fkey,valuation_account_id,account_account,id,1,NO ACTION,SET NULL
+stock_location,stock_location_warehouse_id_fkey,warehouse_id,stock_warehouse,id,1,NO ACTION,SET NULL
+stock_location,stock_location_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+stock_lot,stock_lot_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+stock_lot,stock_lot_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+stock_lot,stock_lot_location_id_fkey,location_id,stock_location,id,1,NO ACTION,SET NULL
+stock_lot,stock_lot_product_id_fkey,product_id,product_product,id,1,NO ACTION,RESTRICT
+stock_lot,stock_lot_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+stock_move,stock_move_account_move_id_fkey,account_move_id,account_move,id,1,NO ACTION,SET NULL
+stock_move,stock_move_bom_line_id_fkey,bom_line_id,mrp_bom_line,id,1,NO ACTION,SET NULL
+stock_move,stock_move_byproduct_id_fkey,byproduct_id,mrp_bom_byproduct,id,1,NO ACTION,SET NULL
+stock_move,stock_move_company_id_fkey,company_id,res_company,id,1,NO ACTION,RESTRICT
+stock_move,stock_move_consume_unbuild_id_fkey,consume_unbuild_id,mrp_unbuild,id,1,NO ACTION,SET NULL
+stock_move,stock_move_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+stock_move,stock_move_created_production_id_fkey,created_production_id,mrp_production,id,1,NO ACTION,SET NULL
+stock_move,stock_move_location_dest_id_fkey,location_dest_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_move,stock_move_location_final_id_fkey,location_final_id,stock_location,id,1,NO ACTION,SET NULL
+stock_move,stock_move_location_id_fkey,location_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_move,stock_move_operation_id_fkey,operation_id,mrp_routing_workcenter,id,1,NO ACTION,SET NULL
+stock_move,stock_move_orderpoint_id_fkey,orderpoint_id,stock_warehouse_orderpoint,id,1,NO ACTION,SET NULL
+stock_move,stock_move_origin_returned_move_id_fkey,origin_returned_move_id,stock_move,id,1,NO ACTION,SET NULL
+stock_move,stock_move_packaging_uom_id_fkey,packaging_uom_id,uom_uom,id,1,NO ACTION,SET NULL
+stock_move,stock_move_partner_id_fkey,partner_id,res_partner,id,1,NO ACTION,SET NULL
+stock_move,stock_move_picking_id_fkey,picking_id,stock_picking,id,1,NO ACTION,SET NULL
+stock_move,stock_move_picking_type_id_fkey,picking_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_move,stock_move_product_id_fkey,product_id,product_product,id,1,NO ACTION,RESTRICT
+stock_move,stock_move_product_uom_fkey,product_uom,uom_uom,id,1,NO ACTION,RESTRICT
+stock_move,stock_move_production_group_id_fkey,production_group_id,mrp_production_group,id,1,NO ACTION,SET NULL
+stock_move,stock_move_production_id_fkey,production_id,mrp_production,id,1,NO ACTION,CASCADE
+stock_move,stock_move_purchase_line_id_fkey,purchase_line_id,purchase_order_line,id,1,NO ACTION,SET NULL
+stock_move,stock_move_raw_material_production_id_fkey,raw_material_production_id,mrp_production,id,1,NO ACTION,CASCADE
+stock_move,stock_move_restrict_partner_id_fkey,restrict_partner_id,res_partner,id,1,NO ACTION,SET NULL
+stock_move,stock_move_rule_id_fkey,rule_id,stock_rule,id,1,NO ACTION,RESTRICT
+stock_move,stock_move_sale_line_id_fkey,sale_line_id,sale_order_line,id,1,NO ACTION,SET NULL
+stock_move,stock_move_scrap_id_fkey,scrap_id,stock_scrap,id,1,NO ACTION,SET NULL
+stock_move,stock_move_unbuild_id_fkey,unbuild_id,mrp_unbuild,id,1,NO ACTION,SET NULL
+stock_move,stock_move_warehouse_id_fkey,warehouse_id,stock_warehouse,id,1,NO ACTION,SET NULL
+stock_move,stock_move_workorder_id_fkey,workorder_id,mrp_workorder,id,1,NO ACTION,SET NULL
+stock_move,stock_move_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+stock_move_line,stock_move_line_company_id_fkey,company_id,res_company,id,1,NO ACTION,RESTRICT
+stock_move_line,stock_move_line_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+stock_move_line,stock_move_line_location_dest_id_fkey,location_dest_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_move_line,stock_move_line_location_id_fkey,location_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_move_line,stock_move_line_lot_id_fkey,lot_id,stock_lot,id,1,NO ACTION,SET NULL
+stock_move_line,stock_move_line_move_id_fkey,move_id,stock_move,id,1,NO ACTION,SET NULL
+stock_move_line,stock_move_line_owner_id_fkey,owner_id,res_partner,id,1,NO ACTION,SET NULL
+stock_move_line,stock_move_line_package_history_id_fkey,package_history_id,stock_package_history,id,1,NO ACTION,SET NULL
+stock_move_line,stock_move_line_package_id_fkey,package_id,stock_package,id,1,NO ACTION,RESTRICT
+stock_move_line,stock_move_line_picking_id_fkey,picking_id,stock_picking,id,1,NO ACTION,SET NULL
+stock_move_line,stock_move_line_product_id_fkey,product_id,product_product,id,1,NO ACTION,CASCADE
+stock_move_line,stock_move_line_product_uom_id_fkey,product_uom_id,uom_uom,id,1,NO ACTION,RESTRICT
+stock_move_line,stock_move_line_production_id_fkey,production_id,mrp_production,id,1,NO ACTION,SET NULL
+stock_move_line,stock_move_line_result_package_id_fkey,result_package_id,stock_package,id,1,NO ACTION,RESTRICT
+stock_move_line,stock_move_line_workorder_id_fkey,workorder_id,mrp_workorder,id,1,NO ACTION,SET NULL
+stock_move_line,stock_move_line_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+stock_picking,stock_picking_backorder_id_fkey,backorder_id,stock_picking,id,1,NO ACTION,SET NULL
+stock_picking,stock_picking_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+stock_picking,stock_picking_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+stock_picking,stock_picking_location_dest_id_fkey,location_dest_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_picking,stock_picking_location_id_fkey,location_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_picking,stock_picking_owner_id_fkey,owner_id,res_partner,id,1,NO ACTION,SET NULL
+stock_picking,stock_picking_partner_id_fkey,partner_id,res_partner,id,1,NO ACTION,SET NULL
+stock_picking,stock_picking_picking_type_id_fkey,picking_type_id,stock_picking_type,id,1,NO ACTION,RESTRICT
+stock_picking,stock_picking_return_id_fkey,return_id,stock_picking,id,1,NO ACTION,SET NULL
+stock_picking,stock_picking_sale_id_fkey,sale_id,sale_order,id,1,NO ACTION,SET NULL
+stock_picking,stock_picking_user_id_fkey,user_id,res_users,id,1,NO ACTION,SET NULL
+stock_picking,stock_picking_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+stock_picking_type,stock_picking_type_company_id_fkey,company_id,res_company,id,1,NO ACTION,RESTRICT
+stock_picking_type,stock_picking_type_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+stock_picking_type,stock_picking_type_default_location_dest_id_fkey,default_location_dest_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_picking_type,stock_picking_type_default_location_src_id_fkey,default_location_src_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_picking_type,stock_picking_type_return_picking_type_id_fkey,return_picking_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_picking_type,stock_picking_type_sequence_id_fkey,sequence_id,ir_sequence,id,1,NO ACTION,SET NULL
+stock_picking_type,stock_picking_type_warehouse_id_fkey,warehouse_id,stock_warehouse,id,1,NO ACTION,CASCADE
+stock_picking_type,stock_picking_type_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+stock_quant,stock_quant_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+stock_quant,stock_quant_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+stock_quant,stock_quant_location_id_fkey,location_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_quant,stock_quant_lot_id_fkey,lot_id,stock_lot,id,1,NO ACTION,RESTRICT
+stock_quant,stock_quant_owner_id_fkey,owner_id,res_partner,id,1,NO ACTION,SET NULL
+stock_quant,stock_quant_package_id_fkey,package_id,stock_package,id,1,NO ACTION,RESTRICT
+stock_quant,stock_quant_product_id_fkey,product_id,product_product,id,1,NO ACTION,RESTRICT
+stock_quant,stock_quant_user_id_fkey,user_id,res_users,id,1,NO ACTION,SET NULL
+stock_quant,stock_quant_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+stock_route,stock_route_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+stock_route,stock_route_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+stock_route,stock_route_supplied_wh_id_fkey,supplied_wh_id,stock_warehouse,id,1,NO ACTION,SET NULL
+stock_route,stock_route_supplier_wh_id_fkey,supplier_wh_id,stock_warehouse,id,1,NO ACTION,SET NULL
+stock_route,stock_route_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+stock_rule,stock_rule_company_id_fkey,company_id,res_company,id,1,NO ACTION,SET NULL
+stock_rule,stock_rule_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+stock_rule,stock_rule_location_dest_id_fkey,location_dest_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_rule,stock_rule_location_src_id_fkey,location_src_id,stock_location,id,1,NO ACTION,SET NULL
+stock_rule,stock_rule_partner_address_id_fkey,partner_address_id,res_partner,id,1,NO ACTION,SET NULL
+stock_rule,stock_rule_picking_type_id_fkey,picking_type_id,stock_picking_type,id,1,NO ACTION,RESTRICT
+stock_rule,stock_rule_route_id_fkey,route_id,stock_route,id,1,NO ACTION,CASCADE
+stock_rule,stock_rule_warehouse_id_fkey,warehouse_id,stock_warehouse,id,1,NO ACTION,SET NULL
+stock_rule,stock_rule_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+stock_scrap,stock_scrap_bom_id_fkey,bom_id,mrp_bom,id,1,NO ACTION,SET NULL
+stock_scrap,stock_scrap_company_id_fkey,company_id,res_company,id,1,NO ACTION,RESTRICT
+stock_scrap,stock_scrap_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+stock_scrap,stock_scrap_location_id_fkey,location_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_scrap,stock_scrap_lot_id_fkey,lot_id,stock_lot,id,1,NO ACTION,SET NULL
+stock_scrap,stock_scrap_owner_id_fkey,owner_id,res_partner,id,1,NO ACTION,SET NULL
+stock_scrap,stock_scrap_package_id_fkey,package_id,stock_package,id,1,NO ACTION,SET NULL
+stock_scrap,stock_scrap_picking_id_fkey,picking_id,stock_picking,id,1,NO ACTION,SET NULL
+stock_scrap,stock_scrap_product_id_fkey,product_id,product_product,id,1,NO ACTION,RESTRICT
+stock_scrap,stock_scrap_product_uom_id_fkey,product_uom_id,uom_uom,id,1,NO ACTION,RESTRICT
+stock_scrap,stock_scrap_production_id_fkey,production_id,mrp_production,id,1,NO ACTION,SET NULL
+stock_scrap,stock_scrap_scrap_location_id_fkey,scrap_location_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_scrap,stock_scrap_workorder_id_fkey,workorder_id,mrp_workorder,id,1,NO ACTION,SET NULL
+stock_scrap,stock_scrap_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_buy_pull_id_fkey,buy_pull_id,stock_rule,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_company_id_fkey,company_id,res_company,id,1,NO ACTION,RESTRICT
+stock_warehouse,stock_warehouse_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_delivery_route_id_fkey,delivery_route_id,stock_route,id,1,NO ACTION,RESTRICT
+stock_warehouse,stock_warehouse_in_type_id_fkey,in_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_int_type_id_fkey,int_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_lot_stock_id_fkey,lot_stock_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_warehouse,stock_warehouse_manu_type_id_fkey,manu_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_manufacture_mto_pull_id_fkey,manufacture_mto_pull_id,stock_rule,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_manufacture_pull_id_fkey,manufacture_pull_id,stock_rule,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_mto_pull_id_fkey,mto_pull_id,stock_rule,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_out_type_id_fkey,out_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_pack_type_id_fkey,pack_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_partner_id_fkey,partner_id,res_partner,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_pbm_loc_id_fkey,pbm_loc_id,stock_location,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_pbm_mto_pull_id_fkey,pbm_mto_pull_id,stock_rule,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_pbm_route_id_fkey,pbm_route_id,stock_route,id,1,NO ACTION,RESTRICT
+stock_warehouse,stock_warehouse_pbm_type_id_fkey,pbm_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_pick_type_id_fkey,pick_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_qc_type_id_fkey,qc_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_reception_route_id_fkey,reception_route_id,stock_route,id,1,NO ACTION,RESTRICT
+stock_warehouse,stock_warehouse_sam_loc_id_fkey,sam_loc_id,stock_location,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_sam_rule_id_fkey,sam_rule_id,stock_rule,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_sam_type_id_fkey,sam_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_store_type_id_fkey,store_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_view_location_id_fkey,view_location_id,stock_location,id,1,NO ACTION,RESTRICT
+stock_warehouse,stock_warehouse_wh_input_stock_loc_id_fkey,wh_input_stock_loc_id,stock_location,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_wh_output_stock_loc_id_fkey,wh_output_stock_loc_id,stock_location,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_wh_pack_stock_loc_id_fkey,wh_pack_stock_loc_id,stock_location,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_wh_qc_stock_loc_id_fkey,wh_qc_stock_loc_id,stock_location,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+stock_warehouse,stock_warehouse_xdock_type_id_fkey,xdock_type_id,stock_picking_type,id,1,NO ACTION,SET NULL
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_bom_id_fkey,bom_id,mrp_bom,id,1,NO ACTION,SET NULL
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_company_id_fkey,company_id,res_company,id,1,NO ACTION,RESTRICT
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_location_id_fkey,location_id,stock_location,id,1,NO ACTION,CASCADE
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_product_id_fkey,product_id,product_product,id,1,NO ACTION,CASCADE
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_replenishment_uom_id_fkey,replenishment_uom_id,uom_uom,id,1,NO ACTION,SET NULL
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_route_id_fkey,route_id,stock_route,id,1,NO ACTION,SET NULL
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_supplier_id_fkey,supplier_id,product_supplierinfo,id,1,NO ACTION,SET NULL
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_warehouse_id_fkey,warehouse_id,stock_warehouse,id,1,NO ACTION,CASCADE
+stock_warehouse_orderpoint,stock_warehouse_orderpoint_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
+uom_uom,uom_uom_create_uid_fkey,create_uid,res_users,id,1,NO ACTION,SET NULL
+uom_uom,uom_uom_package_type_id_fkey,package_type_id,stock_package_type,id,1,NO ACTION,SET NULL
+uom_uom,uom_uom_relative_uom_id_fkey,relative_uom_id,uom_uom,id,1,NO ACTION,CASCADE
+uom_uom,uom_uom_write_uid_fkey,write_uid,res_users,id,1,NO ACTION,SET NULL
