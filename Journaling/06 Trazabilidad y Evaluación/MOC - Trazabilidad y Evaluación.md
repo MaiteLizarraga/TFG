@@ -17,6 +17,7 @@ tags:
 - [[Evaluación]]
 - [[Detalle del LLM-as-a-Judge]]
 - [[Detalle del modelado de optimización]]
+- [[Relación entre Evaluación y HNDL]]
 
 ## Trazabilidad de evidencias
 
