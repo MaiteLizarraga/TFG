@@ -87,6 +87,35 @@ Este componente cubriría una dimensión distinta de las otras dos vías documen
 
 La validación factual ayudaría a detectar respuestas semánticamente convincentes que, sin embargo, contienen omisiones, relaciones incorrectas o cálculos erróneos. De este modo, podría reforzar la fiabilidad de la evaluación semántica sin sustituirla.
 
+
+## 4. Evaluación individual de las respuestas de los agentes
+
+### Objetivo
+
+Ampliar la evaluación semántica para analizar las respuestas de cada agente especializado de forma independiente, además de la evaluación del resultado consolidado del orquestador mediante `IncidentAnalysis`.
+
+Esta ampliación permitiría identificar con mayor precisión en qué fase de la investigación se producen errores, omisiones o problemas de fundamentación. Por ejemplo, ayudaría a distinguir si una conclusión incorrecta se origina en la recuperación de información de PurchaseAgent, en la interpretación de InventoryAgent o en la consolidación realizada por el orquestador.
+
+### Funcionamiento propuesto
+
+El evaluador recibiría las salidas individuales de los agentes —junto con las tareas que se les asignaron, las evidencias recuperadas y las referencias correspondientes— y aplicaría criterios adaptados a las responsabilidades de cada uno.
+
+La evaluación podría analizar:
+
+- Si cada agente responde a la tarea que le ha asignado el orquestador.
+- Si las evidencias recuperadas son pertinentes para su ámbito funcional.
+- Si interpreta correctamente los datos y relaciones de Odoo que ha consultado.
+- Si sus conclusiones están respaldadas por las evidencias disponibles.
+- Si comunica adecuadamente las limitaciones o la información que no ha podido obtener.
+
+Los resultados permitirían comparar la calidad de las respuestas intermedias con la valoración del `IncidentAnalysis` final y localizar mejor el origen de posibles errores.
+
+### Alcance y complejidad
+
+Esta ampliación requeriría conservar y estructurar las respuestas intermedias de cada agente, definir criterios de evaluación específicos para sus funciones y realizar evaluaciones adicionales durante cada ejecución. También aumentaría el coste de inferencia y la complejidad de interpretar los resultados.
+
+Por estos motivos, queda fuera del alcance inicial de la POC. La primera versión evaluará únicamente el resultado consolidado por el orquestador, tal como se describe en [[Detalle del LLM-as-a-Judge]]. La evaluación individual de agentes se plantea como una posible evolución posterior.
+
 ## Enlaces relacionados
 
 - [[Evaluación]]
