@@ -10,7 +10,6 @@ tags:
   - arquitectura/observabilidad
   - jev/choice
   - jev/score
-  - evaluacion/kpis
 ---
 
 # Diseño de orquestación, Jev, agentes y evaluación
@@ -180,39 +179,22 @@ Las tools de dominio pueden encapsular varias consultas JSON-2 y devolver result
 
 ## 7. Observabilidad: OpenTelemetry
 
-OpenTelemetry es una capa de instrumentación y observabilidad, independiente de Jev y de los KPI. Permite recopilar trazas, métricas y logs de la ejecución del sistema.
+OpenTelemetry es una capa de instrumentación y observabilidad, independiente de los mecanismos de evaluación. Permite recopilar trazas, métricas y logs de la ejecución del sistema.
 
 Se utilizará para instrumentar, entre otros elementos, el webhook, el orquestador, las invocaciones de agentes, las llamadas a herramientas MCP, las consultas a Odoo y las llamadas a modelos o servicios de IA, en la medida en que las integraciones lo permitan.
 
-Relación con los KPI:
-- KPI de eficiencia y coste: las trazas y métricas pueden aportar duración, número de invocaciones y pasos. El coste de inferencia requerirá además registrar el uso de tokens y las tarifas aplicables a cada modelo o servicio.
-- KPI de fiabilidad y trazabilidad: los spans, eventos y logs permiten detectar errores y reconstruir operaciones. La vinculación con la incidencia exige propagar explícitamente un identificador de correlación en las trazas y en los registros de resultados/evidencias.
+La propagación explícita del identificador de incidencia permitirá correlacionar las operaciones, consultas y evidencias asociadas a cada investigación. Los datos instrumentados facilitarán la detección de errores y la reconstrucción de las ejecuciones.
 
-OpenTelemetry no calcula ni evalúa por sí mismo los KPI: proporciona datos instrumentados que después se procesan para obtener las métricas de evaluación. Los KPI 5 y 6 se calculan a partir de esos datos y de registros complementarios.
+## 8. Evaluación del sistema
 
-## 8. KPI y evaluación del sistema
+La evaluación de la POC combinará dos mecanismos independientes y complementarios:
 
-Se conservan seis KPI principales. Los valores se calcularán a partir de ejecuciones instrumentadas y referencias de evaluación (*ground truth*). Jev no debe utilizarse para calcular métricas deterministas.
+- **LLM-as-a-Judge:** evaluará el resultado consolidado del orquestador atendiendo a su relevancia, completitud semántica, coherencia y fundamentación. Analizará la relación entre evidencias, conclusiones y propuestas, sin realizar nuevas investigaciones ni modificar automáticamente el análisis.
+- **Modelado de optimización:** evaluará la viabilidad y las consecuencias operativas de las propuestas que puedan formalizarse matemáticamente, considerando las restricciones y los objetivos definidos para el escenario. Las propuestas que no puedan traducirse adecuadamente al modelo se identificarán como no evaluables.
 
-| KPI | Medición | Jev |
-|---|---|---|
-| Identificación de áreas afectadas | Precisión, recall y F1 respecto a los módulos esperados en el escenario. | No interviene; cálculo automático frente al ground truth. |
-| Correspondencia con el recorrido ideal | Porcentaje de pasos esperados ejecutados y número de pasos innecesarios. | No interviene; comparación de trazas con el recorrido de referencia. |
-| Calidad de las evidencias | Rúbrica de corrección, relevancia y cobertura respecto al escenario. | No interviene directamente; Score podría complementar preguntas probabilísticas específicas, no sustituir la evaluación de referencia. |
-| Calidad de las propuestas | Puntuación manual de 0 a 10 mediante rúbrica: pertinencia, viabilidad, fundamentación, consideración de riesgos y adecuación de alternativas. | No interviene directamente en la puntuación de referencia. |
-| Eficiencia y coste | Tiempo de ejecución, número de llamadas a tools, pasos ejecutados y coste de inferencia por escenario. | No interviene; cálculo con trazas, métricas y datos de uso/coste. |
-| Fiabilidad y trazabilidad | Porcentaje de ejecuciones completadas sin errores y porcentaje de operaciones/evidencias vinculadas al identificador de incidencia. | No interviene; cálculo con logs, trazas y registros de correlación. |
+Ambos resultados se presentarán en Streamlit junto con las recomendaciones originales del orquestador, pero sin fusionarlos en una puntuación agregada. La revisión humana permitirá interpretar las tres perspectivas y conservará la decisión final sobre las recomendaciones.
 
-### Interpretación de los KPI
-
-- **Identificación de áreas afectadas:** compara los módulos identificados por el sistema con los definidos como afectados en el escenario de referencia.
-- **Correspondencia con el recorrido ideal:** mide tanto la recuperación de los pasos esperados como la realización de consultas o pasos innecesarios.
-- **Calidad de las evidencias:** evalúa si las evidencias son correctas, pertinentes y suficientes para justificar el diagnóstico.
-- **Calidad de las propuestas:** la evaluación de referencia será manual mediante una rúbrica de cinco criterios, cada uno valorado de 0 a 2 puntos. La suma produce una puntuación de 0 a 10.
-- **Eficiencia y coste:** combina recursos temporales y computacionales; se informarán sus medidas por separado aunque pertenezcan al mismo KPI.
-- **Fiabilidad y trazabilidad:** se informarán por separado el porcentaje de ejecuciones sin errores y la proporción de operaciones/evidencias correctamente correlacionadas.
-
-Las estimaciones de Jev Score sobre consecuencias de la incidencia se mostrarán como resultados del análisis de riesgo, no como KPI de rendimiento del sistema. Las probabilidades no sustituyen la comparación con el ground truth ni la evaluación humana de propuestas y evidencias.
+La validación determinista de la corrección factual mediante referencias *ground truth* queda fuera del alcance inicial y se considera una posible evolución futura.
 
 ## 9. Supervisión humana y límites de autonomía
 
