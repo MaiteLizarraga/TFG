@@ -14,6 +14,12 @@ tags:
 
 ## Evaluación de agentes
 
+- [[Evaluación]]
+- [[Detalle del LLM-as-a-Judge]]
+- [[Detalle del modelado de optimización]]
+
 ## Trazabilidad de evidencias
 
 ## Métricas y experimentación
+
+- [[Posibles evoluciones a futuro]]
