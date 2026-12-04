@@ -34,7 +34,9 @@ Flujo conceptual:
 5. Los agentes LLM consultan Odoo mediante herramientas MCP de solo lectura.
 6. El orquestador consolida resultados, evidencias, hipótesis e información pendiente. Puede solicitar nuevas investigaciones.
 7. Cuando dispone de información suficiente, prepara preguntas para Jev Score sobre las probabilidades de consecuencias concretas.
-8. El sistema presenta el diagnóstico, las evidencias, las estimaciones y las propuestas en Streamlit para revisión humana.
+8. El orquestador consolida el resultado de la investigación en IncidentAnalysis.
+9. Después de esa consolidación, el flujo invoca dos componentes externos de evaluación: el LLM-as-a-Judge, que valora la calidad semántica del análisis y de las propuestas, y el optimizador, que contrasta la viabilidad y las consecuencias operativas de las propuestas que puedan formalizarse.
+10. Streamlit presenta conjuntamente, pero sin fusionar, las tres perspectivas: recomendaciones del orquestador, veredicto del LLM-as-a-Judge y resultado del modelado de optimización. La persona consulta los detalles y decide si acepta, rechaza o modifica las recomendaciones.
 
 La clasificación inicial de Choice es preliminar y no sustituye la evaluación posterior basada en evidencias. Los cinco niveles deben conservar sus criterios y denominaciones ya definidos en [[Escenarios de evaluación - cinco niveles de complejidad]]. Se debe mantener diferenciada la complejidad de investigación de la gravedad o impacto operativo: no son necesariamente la misma dimensión.
 
@@ -50,7 +52,9 @@ La clasificación inicial de Choice es preliminar y no sustituye la evaluación 
 - Recibir y consolidar resultados, evidencias, hipótesis y propuestas.
 - Controlar iteraciones y decidir si se necesita información adicional de uno o varios agentes.
 - Preparar las preguntas de evaluación que se enviarán a Jev Score al finalizar la investigación.
-- Consolidar el resultado para su presentación en Streamlit.
+- Consolidar el resultado de la investigación en IncidentAnalysis.
+- Invocar, una vez consolidado el análisis, los componentes externos de evaluación semántica y operativa.
+- Entregar a Streamlit el análisis original y los dos resultados de evaluación, manteniéndolos diferenciados.
 
 ### Qué no hace
 
@@ -60,7 +64,8 @@ La clasificación inicial de Choice es preliminar y no sustituye la evaluación 
 - No permite comunicación directa entre agentes.
 - No ofrece acceso indiscriminado a todos los modelos y registros de Odoo.
 - No ejecuta modificaciones en Odoo en el alcance inicial.
-- No aprueba automáticamente propuestas ni convierte una estimación probabilística en una autorización de ejecución.
+- No aprueba automáticamente propuestas ni convierte una estimación probabilística o una evaluación externa en una autorización de ejecución.
+- No delega la investigación en los evaluadores ni permite que estos modifiquen automáticamente IncidentAnalysis.
 
 ### Routing y Choice
 
@@ -211,11 +216,14 @@ Las estimaciones de Jev Score sobre consecuencias de la incidencia se mostrarán
 
 ## 9. Supervisión humana y límites de autonomía
 
-El sistema investiga, analiza y propone. En el alcance inicial:
+El sistema investiga, analiza, propone y aporta evaluaciones complementarias. En el alcance inicial:
 - Los agentes disponen de herramientas de solo lectura.
 - No se crean ni modifican pedidos, movimientos, órdenes de fabricación ni otros registros de Odoo.
-- Las probabilidades de Jev no autorizan automáticamente acciones.
-- Las propuestas se presentan para que una persona valore y decida si procede llevarlas a cabo.
+- Las probabilidades de Jev, el veredicto del LLM-as-a-Judge y el resultado del optimizador no autorizan automáticamente acciones.
+- Streamlit presenta por separado las recomendaciones de IncidentAnalysis, la evaluación semántica del Judge y la evaluación operativa del optimizador.
+- La persona puede consultar las evidencias, justificaciones y resultados detallados y conserva la decisión final de aceptar, rechazar o modificar las recomendaciones.
+- Los evaluadores no reescriben automáticamente las propuestas ni ejecutan acciones en Odoo.
+- Si una propuesta no puede formalizarse para el modelo matemático, se identifica como no evaluable; no se interpreta como una propuesta inviable.
 - Las incertidumbres y la información insuficiente deben quedar explícitas en el resultado.
 
 ## 10. Decisiones pendientes
@@ -237,3 +245,4 @@ El sistema investiga, analiza y propone. En el alcance inicial:
 - [[Observabilidad del sistema agentic]]
 - [[Escenarios de evaluación - cinco niveles de complejidad]]
 - [[Persistencia de IncidentAnalysis]]
+- [[Relación entre Evaluación y HNDL]]
