@@ -261,13 +261,6 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Organizar el repositorio y la documentación técnica del proyecto en GitHub/Obsidian. | [x] | [x] |
 | Mantener separada la documentación del TFG del entorno de ejecución. | [x] | [x] |
 | Crear y mantener documentación de entorno, módulos, API, inventario de esquema, arquitectura, escenario, integración y evaluación. | [x] | [x] |
-| Actualizar `Observabilidad del sistema agentic.md` para reflejar OpenTelemetry y retirar Langfuse. | [x] | [x] |
-| Actualizar `Decisiones arquitectónicas del sistema.md` y eliminar referencias a los KPI descartados. | [x] | [x] |
-| Crear el diario `__WIP_to_journal/processed/Diciembre_2026/2026-12-19.md`. | [x] | [x] |
-| Renombrar `Journaling/00 Inicio` a `Journaling/00 Planificación` y el dashboard a `Lista de tareas.md`. | [x] | [x] |
-| Crear `Cronograma de ejecución (Gantt).md`. | [x] | [x] |
-| Crear `Hitos y entregables.md`. | [x] | [x] |
-| Crear `Dependencias entre tareas.md`. | [x] | [x] |
 | Definir las ocho fases generales de ejecución del proyecto. | [x] | [ ] |
 | Completar fechas, duración y secuencia temporal del cronograma Gantt. | [ ] | [ ] |
 | Asignar fechas objetivo y criterios de cierre a los hitos. | [ ] | [ ] |
