@@ -22,7 +22,7 @@ tags:
 7. No crear módulos Python ad hoc dentro de Odoo para resolver la integración.
 8. No incluir un Software Engineer Agent ni un QA Agent.
 9. Considerar el FDE un rol humano.
-10. Tratar la observabilidad como un elemento de primera clase.
+10. Utilizar OpenTelemetry como tecnología de instrumentación y observabilidad.
 11. Mantener supervisión humana: el sistema investiga, analiza y propone; no ejecuta modificaciones en Odoo en el alcance inicial.
 
 ## 2. Justificación técnica registrada
@@ -72,6 +72,7 @@ PostgreSQL
 - **JSON-2 API:** interfaz externa de acceso a Odoo.
 - **ORM:** capa interna de Odoo que aplica la lógica de negocio y accede a los datos.
 - **PostgreSQL:** persistencia de Odoo.
+- **OpenTelemetry:** instrumentación y recopilación de trazas, métricas y registros de ejecución.
 
 ### Flujo de la prueba de concepto
 
@@ -83,7 +84,7 @@ Odoo activa la investigación mediante una Automation Rule y un webhook. LangGra
 
 Esta es la arquitectura objetivo, no una afirmación de que todos sus componentes estén implementados. El entorno Odoo/API está probado; la orquestación y los agentes forman parte de fases posteriores del desarrollo.
 
-El diseño detallado de las responsabilidades del orquestador, Jev, los agentes LLM, las herramientas MCP, OdooAPIClient, OpenTelemetry y los KPI se desarrolla en [[Diseño de orquestación, Jev, agentes y evaluación]].
+El diseño detallado de las responsabilidades del orquestador, Jev, los agentes LLM, las herramientas MCP, OdooAPIClient y OpenTelemetry se desarrolla en [[Diseño de orquestación, Jev, agentes y evaluación]].
 
 ![[img/Arquitectura-orquestador-Jev-MCP-OpenTelemetry.svg]]
 
