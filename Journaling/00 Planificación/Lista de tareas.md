@@ -14,23 +14,9 @@ tags:
 
 ## Mapas de contenido
 
-### Proyecto y arquitectura
-- [[MOC - Proyecto y arquitectura]]
-- [[MOC - Integración agentic]]
+[[MOC - Proyecto y arquitectura]] · [[MOC - Integración agentic]] · [[MOC - Entorno e infraestructura]] · [[MOC - Odoo API y modelos]] · [[MOC - Trazabilidad y Evaluación]] · [[MOC - Registro técnico]] · [[MOC - Journaling y control de versiones]]
 
-### Entorno y datos
-- [[MOC - Entorno e infraestructura]]
-- [[MOC - Odoo API y modelos]]
-
-### Evaluación y seguimiento
-- [[MOC - Trazabilidad y Evaluación]]
-- [[MOC - Registro técnico]]
-- [[MOC - Journaling y control de versiones]]
-
-### Planificación
-- [[Cronograma de ejecución (Gantt)]]
-- [[Hitos y entregables]]
-- [[Dependencias entre tareas]]
+**Planificación:** [[Cronograma de ejecución (Gantt)]] · [[Hitos y entregables]] · [[Dependencias entre tareas]]
 
 ## Estado actual
 
