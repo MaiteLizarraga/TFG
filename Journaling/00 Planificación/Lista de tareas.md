@@ -34,16 +34,278 @@ tags:
 
 ## Estado actual
 
-- [x] Entorno base de Odoo 19 Community desplegado con Docker Compose.
-- [x] PostgreSQL 17 operativo.
-- [x] Módulos funcionales `sale_management`, `purchase`, `stock` y `mrp` instalados.
-- [x] Primera consulta a la API JSON-2 ejecutada correctamente.
-- [x] DBeaver conectado a la base de datos para inspección.
-- [ ] Explorar tablas y relacionarlas con los modelos ORM.
-- [ ] Diseñar la carga masiva de datos mediante API/ORM.
-- [ ] Probar operaciones de escritura mediante JSON-2.
-- [ ] Diseñar herramientas MCP semánticas.
-- [ ] Integrar herramientas con LangGraph.
-- [ ] Implementar el flujo de incidencias y los disparadores.
-- [ ] Añadir persistencia de `IncidentAnalysis` en `agentic_db`.
-- [ ] Incorporar observabilidad con Langfuse.
+Las columnas distinguen el grado de definición del trabajo y su realización efectiva:
+
+- **Diseñado:** existe una decisión, especificación, diseño o procedimiento documentado.
+- **Ejecutado:** la actividad se ha llevado a cabo o el componente se ha implementado y probado en el entorno. La mera documentación de una propuesta no cuenta como implementación.
+- Una casilla vacía indica que el trabajo todavía no se ha completado en ese sentido. Las tareas futuras no se marcan como ejecutadas por el hecho de estar planificadas.
+
+### 1. Definición del proyecto y propuesta académica
+
+| Tarea / resultado | Diseñado | Ejecutado |
+|---|:---:|:---:|
+| Definir el problema: investigación de incidencias transversales de Supply Chain que requieren relacionar información distribuida entre áreas funcionales. | [x] | [ ] |
+| Definir el papel complementario del sistema agentic respecto a Odoo, sin sustituir el ERP. | [x] | [ ] |
+| Delimitar Odoo 19 Community Edition como ERP de referencia y excluir la extrapolación directa a otros ERP. | [x] | [x] |
+| Redactar antecedentes sobre Supply Chain, ERP, automatización tradicional, IA generativa e IA agéntica. | [x] | [ ] |
+| Redactar motivación y contexto profesional y tecnológico del proyecto. | [x] | [ ] |
+| Justificar el interés por tecnologías abiertas, integración con sistemas existentes y barreras de adopción de soluciones tradicionales. | [x] | [ ] |
+| Definir alcance, delimitaciones y funcionalidades fuera de alcance. | [x] | [ ] |
+| Definir objetivo general y objetivos específicos. | [x] | [ ] |
+| Definir impacto potencial en el negocio. | [x] | [ ] |
+| Definir impacto tecnológico. | [x] | [ ] |
+| Definir impacto social y organizativo. | [x] | [ ] |
+| Definir criterios de aceptación y éxito del proyecto. | [x] | [ ] |
+| Definir entregables principales. | [x] | [ ] |
+| Definir el enfoque de evaluación sin utilizar los KPI iniciales, que han sido descartados. | [x] | [ ] |
+| Definir la metodología de investigación documental y los criterios de selección de fuentes. | [x] | [ ] |
+| Definir la metodología iterativa de diseño, desarrollo y evaluación de la POC. | [x] | [ ] |
+| Definir recursos, conocimientos técnicos, recursos bibliográficos y dependencias externas. | [x] | [ ] |
+| Identificar y clasificar riesgos; integrar el análisis DAFO como herramienta auxiliar. | [x] | [ ] |
+| Definir criterios cualitativos de probabilidad e impacto de riesgos. | [x] | [ ] |
+| Definir medidas preventivas, correctivas y estrategia de contingencia. | [x] | [ ] |
+| Estructurar las fases de trabajo del proyecto. | [x] | [ ] |
+| Preparar la estructura de apéndices para planificación, datos/escenario y evaluación. | [x] | [ ] |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | [ ] | [ ] |
+| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | [ ] | [ ] |
+| Revisar la coherencia final entre objetivos, alcance, metodología, entregables, criterios de aceptación y resultados. | [ ] | [ ] |
+
+### 2. Entorno Odoo e integración básica ya comprobada
+
+| Tarea / resultado | Diseñado | Ejecutado |
+|---|:---:|:---:|
+| Preparar el entorno local Ubuntu para el TFG. | [x] | [x] |
+| Desplegar Odoo 19 Community Edition mediante Docker Compose. | [x] | [x] |
+| Desplegar PostgreSQL 17 como contenedor independiente. | [x] | [x] |
+| Configurar la base de datos de trabajo `Odoo-tfg`. | [x] | [x] |
+| Instalar los módulos funcionales `sale_management`, `purchase`, `stock` y `mrp`. | [x] | [x] |
+| Activar y explorar los datos de demostración de Odoo para pruebas técnicas iniciales. | [x] | [x] |
+| Configurar el acceso a la API externa JSON-2 y la autenticación mediante API key. | [x] | [x] |
+| Ejecutar una consulta real `purchase.order/search_read` mediante JSON-2 y recuperar registros de compra. | [x] | [x] |
+| Comprobar el flujo JSON-2 → método del modelo → ORM → PostgreSQL → respuesta JSON. | [x] | [x] |
+| Instalar y conectar DBeaver para inspeccionar el esquema físico de PostgreSQL. | [x] | [x] |
+| Confirmar que la inspección directa de PostgreSQL se limita al análisis técnico y no será el mecanismo de acceso de los agentes. | [x] | [x] |
+
+### 3. Inventario técnico y análisis del esquema de Odoo
+
+| Tarea / resultado | Diseñado | Ejecutado |
+|---|:---:|:---:|
+| Definir el alcance de módulos para el análisis del escenario de Supply Chain. | [x] | [x] |
+| Identificar los cuatro módulos funcionales principales: Compras, Inventario, Fabricación y Ventas. | [x] | [x] |
+| Ampliar el inventario técnico a 16 módulos funcionales y extensiones relacionadas, incluyendo dependencias de Compras, Inventario, Fabricación, Ventas, productos, unidades de medida y caducidades. | [x] | [x] |
+| Diferenciar los 16 módulos seleccionados de los cuatro módulos funcionales principales y de las dependencias técnicas transitivas. | [x] | [x] |
+| Extraer los módulos instalados y sus dependencias desde los metadatos de Odoo. | [x] | [x] |
+| Extraer los modelos y campos registrados mediante los modelos técnicos del ORM (`ir.model`, `ir.model.fields`, `ir.module.module` y dependencias). | [x] | [x] |
+| Exportar los metadatos del ORM a ficheros JSON. | [x] | [x] |
+| Inspeccionar tablas, columnas, claves primarias, claves foráneas, restricciones e índices de PostgreSQL. | [x] | [x] |
+| Inspeccionar 27 tablas principales relacionadas con el alcance funcional. | [x] | [x] |
+| Definir una selección acotada de modelos principales y modelos relacionados directamente, sin expandir recursivamente todo el grafo. | [x] | [x] |
+| Desarrollar `analyze_scope.py` para explorar módulos, modelos y campos. | [x] | [x] |
+| Desarrollar `reduce_scope.py` para reducir el alcance a módulos, modelos principales y relaciones directas. | [x] | [x] |
+| Desarrollar `generate_workbook.py` para consolidar los metadatos del ORM y las exportaciones SQL. | [x] | [x] |
+| Generar `odoo_schema_inventory.xlsx` con ocho hojas de inventario. | [x] | [x] |
+| Documentar los recuentos obtenidos: 77 módulos instalados, 469 modelos y 9.205 campos registrados en la instalación; 117 modelos y 4.539 campos en la selección documentada. | [x] | [x] |
+| Documentar el inventario, el alcance, los scripts y la estructura de los ficheros generados. | [x] | [x] |
+| Auditar los CSV y el libro Excel para revisar recuentos y posibles duplicidades en restricciones e índices. | [ ] | [ ] |
+| Revisar el libro Excel en LibreOffice Calc. | [ ] | [ ] |
+| Completar el análisis de modelos, campos y relaciones de negocio necesarios para el generador de datos. | [x] | [ ] |
+| Determinar el orden de creación de registros y las relaciones que deben validarse durante la carga de datos sintéticos. | [x] | [ ] |
+
+### 4. Escenario experimental y datos sintéticos
+
+| Tarea / resultado | Diseñado | Ejecutado |
+|---|:---:|:---:|
+| Definir un escenario sintético de una empresa fabricante y distribuidora de sushi. | [x] | [ ] |
+| Definir una única incidencia de referencia: reducción inesperada de la disponibilidad de salmón fresco. | [x] | [ ] |
+| Definir una situación inicial estable, con stock suficiente para dos días de consumo de los ingredientes. | [x] | [ ] |
+| Definir que la incidencia se introducirá mediante un trigger reproducible que reduzca la disponibilidad de salmón, no mediante un retraso inicial de proveedor. | [x] | [ ] |
+| Definir una producción de referencia de 10.000 bandejas diarias: 5.000 de 10 piezas y 5.000 de 15 piezas. | [x] | [ ] |
+| Definir los cinco ingredientes y sus unidades de medida. | [x] | [ ] |
+| Definir la receta lógica por bandeja: 0,30 kg de salmón, 0,25 kg de arroz, 2 unidades de nori, 0,20 kg de aguacate y 0,10 kg de queso crema. | [x] | [ ] |
+| Calcular las necesidades diarias de ingredientes derivadas de la receta y del volumen de fabricación. | [x] | [ ] |
+| Definir dos proveedores sintéticos, uno principal y otro alternativo para el nivel 5. | [x] | [ ] |
+| Definir un mínimo de cinco clientes sintéticos y una distribución de referencia de pedidos. | [x] | [ ] |
+| Definir pedidos de compra, pedidos de venta, órdenes de fabricación y listas de materiales mediante referencias lógicas `TFG-...`. | [x] | [ ] |
+| Definir la correspondencia que deberá mantenerse entre referencias lógicas y los identificadores internos reales de Odoo. | [x] | [ ] |
+| Definir trazabilidad por lotes para materias primas y productos terminados. | [x] | [ ] |
+| Definir el uso de fechas de caducidad para los productos y lotes, aprovechando la funcionalidad de `product_expiry`. | [x] | [ ] |
+| Instalar y verificar el módulo `product_expiry` en el entorno de Odoo. | [x] | [x] |
+| Definir cinco niveles de complejidad creciente dentro del mismo tipo de incidencia. | [x] | [ ] |
+| Nivel 1: investigación localizada en Compras e Inventario. | [x] | [ ] |
+| Nivel 2: disponibilidad efectiva, reservas, movimientos, ubicaciones, lotes y caducidades. | [x] | [ ] |
+| Nivel 3: necesidades de componentes y órdenes de fabricación afectadas. | [x] | [ ] |
+| Nivel 4: pedidos de venta y compromisos comerciales afectados. | [x] | [ ] |
+| Nivel 5: alternativas de aprovisionamiento y existencias en otras ubicaciones. | [x] | [ ] |
+| Definir las condiciones iniciales, evidencias necesarias y resultados esperados por nivel. | [x] | [ ] |
+| Definir el uso de `ground truth` y `reference paths` como referencias independientes para contrastar las investigaciones. | [x] | [ ] |
+| Concretar el manifiesto reproducible con registros, cantidades, fechas, lotes, caducidades, relaciones y condiciones de cada experimento. | [ ] | [ ] |
+| Verificar en Odoo la configuración de productos, variantes, unidades de medida y BoM para los dos formatos de bandeja. | [ ] | [ ] |
+| Definir el mecanismo exacto del trigger y la operación de inventario que reducirá la disponibilidad de salmón. | [ ] | [ ] |
+| Diseñar el generador de datos sintéticos y la carga masiva mediante API JSON-2/ORM. | [x] | [ ] |
+| Implementar el generador y cargar los registros sintéticos en Odoo. | [ ] | [ ] |
+| Validar la coherencia de compras, recepciones, stock, lotes, caducidades, fabricación y ventas tras la carga. | [ ] | [ ] |
+| Ejecutar y validar los cinco niveles de complejidad con datos reproducibles. | [ ] | [ ] |
+
+### 5. Arquitectura de integración y sistema multiagente
+
+| Tarea / resultado | Diseñado | Ejecutado |
+|---|:---:|:---:|
+| Definir una arquitectura complementaria a Odoo, con separación entre ERP, integración, orquestación, agentes, evaluación e interfaz. | [x] | [ ] |
+| Definir el flujo de activación Odoo Automation Rule → webhook → orquestador LangGraph. | [x] | [ ] |
+| Definir la API JSON-2 como interfaz de acceso de los agentes a Odoo mediante el ORM y los permisos del ERP. | [x] | [x] |
+| Definir MCP como capa semántica y controlada entre los agentes y la API JSON-2. | [x] | [ ] |
+| Definir el cliente común `OdooAPIClient` para centralizar las llamadas a la API JSON-2. | [x] | [ ] |
+| Definir un catálogo inicial de herramientas de consulta por dominio funcional. | [x] | [ ] |
+| Concretar los contratos de entrada y salida, modelos, campos, filtros, límites, errores y permisos de cada herramienta MCP. | [ ] | [ ] |
+| Implementar el servidor/capa MCP y las herramientas de consulta de Odoo. | [ ] | [ ] |
+| Implementar y probar `OdooAPIClient`. | [ ] | [ ] |
+| Definir LangGraph como orquestador central y gestor del flujo de investigación. | [x] | [ ] |
+| Definir la arquitectura en estrella: los agentes no se comunican directamente y devuelven sus resultados al orquestador. | [x] | [ ] |
+| Definir la recepción del evento, inicialización del estado, selección de agentes, coordinación e integración de resultados. | [x] | [ ] |
+| Definir los cuatro agentes especializados: PurchaseAgent, InventoryAgent, ManufacturingAgent y SalesAgent. | [x] | [ ] |
+| Definir las responsabilidades funcionales y límites de cada agente. | [x] | [ ] |
+| Diseñar e implementar PurchaseAgent. | [x] | [ ] |
+| Diseñar e implementar InventoryAgent. | [x] | [ ] |
+| Diseñar e implementar ManufacturingAgent. | [x] | [ ] |
+| Diseñar e implementar SalesAgent. | [x] | [ ] |
+| Definir el objeto consolidado `IncidentAnalysis` como resultado de la investigación. | [x] | [ ] |
+| Concretar el esquema de `IncidentAnalysis`, sus bloques, relaciones y ciclo de vida. | [ ] | [ ] |
+| Definir el Agent Harness para gestionar contexto, ciclo de vida de agentes, interacciones LLM/tools, permisos, límites y condiciones de parada. | [x] | [ ] |
+| Implementar el Agent Harness. | [ ] | [ ] |
+| Definir guardrails para validar parámetros y resultados, limitar herramientas, gestionar errores y reintentos y prevenir prompt injection. | [x] | [ ] |
+| Implementar y probar los guardrails y las validaciones deterministas. | [ ] | [ ] |
+| Definir la gestión de errores, excepciones, límites de ejecución, iteraciones y reintentos. | [x] | [ ] |
+| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | [x] | [ ] |
+| Integrar el flujo completo de evento, orquestador, agentes, herramientas y consolidación. | [ ] | [ ] |
+
+### 6. Jev, razonamiento estructurado y gestión del estado
+
+| Tarea / resultado | Diseñado | Ejecutado |
+|---|:---:|:---:|
+| Definir Jev como mecanismo de evaluación/decisión estructurada, no como agente de investigación ni como evaluador de calidad final. | [x] | [ ] |
+| Definir Jev Choice para clasificar preliminarmente la incidencia en uno de los cinco niveles. | [x] | [ ] |
+| Definir que Choice no sustituye el routing ni la selección de agentes, que corresponden a LangGraph. | [x] | [ ] |
+| Definir Jev Score para estimaciones probabilísticas sobre consecuencias concretas una vez recopilada la información. | [x] | [ ] |
+| Definir cómo incorporar las respuestas estructuradas de Jev al estado y al análisis consolidado, distinguiéndolas de hechos verificados. | [x] | [ ] |
+| Seleccionar y configurar los modelos LLM y concretar proveedor, parámetros, formatos y costes. | [ ] | [ ] |
+| Validar técnicamente las integraciones y semántica de Jev Choice y Jev Score. | [ ] | [ ] |
+| Definir el estado compartido de la investigación y la información que contiene. | [x] | [ ] |
+| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | [ ] | [ ] |
+| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | [ ] | [ ] |
+| Definir el esquema, ciclo de vida, retención y relación de `IncidentAnalysis` con Odoo y las trazas. | [ ] | [ ] |
+| Implementar la persistencia y recuperación de investigaciones. | [ ] | [ ] |
+| Definir qué información se conserva para trazabilidad: consultas, evidencias, resultados, inferencias, justificaciones y procedencia. | [x] | [ ] |
+| Excluir el almacenamiento del razonamiento interno de los modelos (*Chain of Thought*). | [x] | [ ] |
+
+### 7. Observabilidad, interfaz y supervisión humana
+
+| Tarea / resultado | Diseñado | Ejecutado |
+|---|:---:|:---:|
+| Seleccionar OpenTelemetry como tecnología de observabilidad. | [x] | [ ] |
+| Definir la instrumentación prevista del webhook, orquestador, agentes, MCP, API Odoo e interacciones LLM. | [x] | [ ] |
+| Definir trazas, métricas, logs e identificador de correlación por investigación. | [x] | [ ] |
+| Concretar atributos, eventos, propagación de contexto, retención y filtrado de información sensible. | [ ] | [ ] |
+| Implementar y validar la instrumentación OpenTelemetry. | [ ] | [ ] |
+| Definir Streamlit como interfaz de la POC. | [x] | [ ] |
+| Diseñar la presentación del estado de investigación, evidencias, consultas, conclusiones y propuestas. | [x] | [ ] |
+| Diseñar la presentación diferenciada del análisis del orquestador, del LLM-as-a-Judge y del optimizador. | [x] | [ ] |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | [ ] | [ ] |
+| Definir la revisión humana de las conclusiones y propuestas antes de cualquier decisión con impacto. | [x] | [ ] |
+| Mantener la POC en modo de consulta: los agentes no ejecutan modificaciones ni transacciones en Odoo. | [x] | [ ] |
+| Definir la posible evolución de interfaz React + Node.js + AG-UI, fuera del alcance inicial. | [x] | [ ] |
+
+### 8. Evaluación experimental
+
+| Tarea / resultado | Diseñado | Ejecutado |
+|---|:---:|:---:|
+| Definir un diseño experimental con un único tipo de incidencia y cinco niveles de complejidad creciente. | [x] | [ ] |
+| Definir condiciones iniciales, datos de referencia y resultados esperados por nivel. | [x] | [ ] |
+| Definir `ground truth` y `reference paths` para contrastar consultas, evidencias, relaciones y conclusiones. | [x] | [ ] |
+| Definir la evaluación técnica del comportamiento del sistema: selección de agentes, herramientas, consultas, errores, reintentos y coordinación. | [x] | [ ] |
+| Definir el análisis de latencia, duración, llamadas y recursos como información complementaria, sin recuperar los KPI descartados. | [x] | [ ] |
+| Diseñar el LLM-as-a-Judge como evaluador independiente del objeto `IncidentAnalysis`. | [x] | [ ] |
+| Definir las cinco dimensiones del juez: relevancia, completitud semántica, coherencia, calidad de conclusiones y fundamentación. | [x] | [ ] |
+| Definir la rúbrica inicial de 0 a 2 puntos por dimensión, máximo 10 y sin ponderaciones diferenciadas. | [x] | [ ] |
+| Definir la salida del juez con puntuaciones, justificaciones, omisiones, contradicciones y afirmaciones insuficientemente fundamentadas. | [x] | [ ] |
+| Definir el contraste de la rúbrica con revisión humana. | [x] | [ ] |
+| Diseñar el optimizador matemático como evaluador externo e independiente de las propuestas del orquestador. | [x] | [ ] |
+| Definir el enfoque de optimización jerárquica/lexicográfica, sin reducir prioridades a una suma ponderada única. | [x] | [ ] |
+| Definir objetivos operativos iniciales: minimizar incumplimientos/retrasos comerciales, costes adicionales y desviaciones de fabricación, por orden de prioridad. | [x] | [ ] |
+| Identificar las restricciones previstas: balance de stock, recepciones, consumo de fabricación, BoM, capacidad, pedidos y fechas. | [x] | [ ] |
+| Definir que solo se evaluarán mediante optimización las propuestas formalizables; las demás se clasificarán como no evaluables, no como inviables. | [x] | [ ] |
+| Concretar variables, restricciones, horizonte temporal, datos de entrada y formulación matemática definitiva. | [ ] | [ ] |
+| Implementar y validar el LLM-as-a-Judge. | [ ] | [ ] |
+| Implementar y validar el modelo de optimización matemática. | [ ] | [ ] |
+| Ejecutar pruebas técnicas de extremo a extremo. | [ ] | [ ] |
+| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | [ ] | [ ] |
+| Analizar resultados técnicos, semánticos y operativos, así como errores, omisiones, discrepancias y limitaciones. | [x] | [ ] |
+| Documentar resultados experimentales y conclusiones en la memoria del TFG. | [ ] | [ ] |
+
+### 9. Seguridad, aspectos éticos y marco normativo
+
+| Tarea / resultado | Diseñado | Ejecutado |
+|---|:---:|:---:|
+| Identificar el RGPD como marco aplicable a la protección de datos personales, según los datos y tratamientos del sistema. | [x] | [ ] |
+| Identificar el Reglamento de IA de la UE (AI Act) y la necesidad de analizar su aplicabilidad según finalidad y contexto. | [x] | [ ] |
+| Incorporar supervisión humana, transparencia, trazabilidad y responsabilidad en el diseño. | [x] | [ ] |
+| Definir el principio de mínimo privilegio y el respeto a los permisos de Odoo. | [x] | [ ] |
+| Identificar riesgos de prompt injection, uso indebido de herramientas, exposición de información y propagación de errores. | [x] | [ ] |
+| Utilizar NIST AI RMF y OWASP como referencias de buenas prácticas, no como normativa obligatoria. | [x] | [ ] |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | [ ] | [ ] |
+| Verificar la aplicación de los requisitos éticos, legales y de seguridad en el sistema implementado. | [ ] | [ ] |
+
+### 10. Documentación, repositorio y planificación
+
+| Tarea / resultado | Diseñado | Ejecutado |
+|---|:---:|:---:|
+| Organizar el repositorio y la documentación técnica del proyecto en GitHub/Obsidian. | [x] | [x] |
+| Mantener separada la documentación del TFG del entorno de ejecución. | [x] | [x] |
+| Crear y mantener documentación de entorno, módulos, API, inventario de esquema, arquitectura, escenario, integración y evaluación. | [x] | [x] |
+| Actualizar `Observabilidad del sistema agentic.md` para reflejar OpenTelemetry y retirar Langfuse. | [x] | [x] |
+| Actualizar `Decisiones arquitectónicas del sistema.md` y eliminar referencias a los KPI descartados. | [x] | [x] |
+| Crear el diario `__WIP_to_journal/processed/Diciembre_2026/2026-12-19.md`. | [x] | [x] |
+| Renombrar `Journaling/00 Inicio` a `Journaling/00 Planificación` y el dashboard a `Lista de tareas.md`. | [x] | [x] |
+| Crear `Cronograma de ejecución (Gantt).md`. | [x] | [x] |
+| Crear `Hitos y entregables.md`. | [x] | [x] |
+| Crear `Dependencias entre tareas.md`. | [x] | [x] |
+| Definir las ocho fases generales de ejecución del proyecto. | [x] | [ ] |
+| Completar fechas, duración y secuencia temporal del cronograma Gantt. | [ ] | [ ] |
+| Asignar fechas objetivo y criterios de cierre a los hitos. | [ ] | [ ] |
+| Revisar y actualizar el estado de tareas, hitos y dependencias durante el desarrollo. | [ ] | [ ] |
+| Completar la documentación técnica conforme se implementen y validen los componentes. | [ ] | [ ] |
+| Finalizar la memoria, anexos y preparación de la entrega académica. | [ ] | [ ] |
+
+### 11. Decisiones y elementos expresamente fuera del alcance actual
+
+| Elemento | Diseñado | Ejecutado |
+|---|:---:|:---:|
+| No utilizar acceso directo de los agentes a PostgreSQL; el acceso al ERP se realizará mediante API JSON-2/ORM y herramientas controladas. | [x] | [x] |
+| No permitir que los agentes ejecuten escrituras o transacciones en Odoo en la POC. | [x] | [ ] |
+| No implementar Software Engineer Agent ni QA Agent. | [x] | [ ] |
+| No incorporar Langfuse; OpenTelemetry es la tecnología seleccionada para observabilidad. | [x] | [ ] |
+| No utilizar los KPI iniciales como enfoque de evaluación. | [x] | [ ] |
+| No incorporar por ahora validación factual determinista independiente como evaluador adicional. | [x] | [ ] |
+| No incluir evaluación individual de agentes en el alcance inicial. | [x] | [ ] |
+| No incorporar Noul ni pruebas metamórficas en el alcance actual. | [x] | [ ] |
+| No ampliar la POC a otros ERP, tipologías de incidencia o módulos funcionales no previstos. | [x] | [ ] |
+
+### 12. Próximas prioridades de ejecución
+
+1. Cerrar la auditoría del inventario de esquema y revisar el Excel.
+2. Completar el análisis de modelos, campos, relaciones y orden de creación de registros.
+3. Concretar el manifiesto del escenario y el mecanismo reproducible del trigger.
+4. Implementar la generación y carga de datos sintéticos mediante API JSON-2/ORM.
+5. Validar en Odoo productos, variantes, BoM, lotes, caducidades, compras, inventario, fabricación y ventas.
+6. Concretar el catálogo MCP, sus contratos y permisos; implementar `OdooAPIClient` y las herramientas de consulta.
+7. Implementar el webhook, el orquestador LangGraph y los cuatro agentes.
+8. Concretar el estado y la persistencia de `IncidentAnalysis` y decidir el uso de `agentic_db` y checkpoints.
+9. Implementar Agent Harness, guardrails y OpenTelemetry.
+10. Implementar Jev Choice/Score, la interfaz Streamlit y los dos evaluadores independientes.
+11. Ejecutar las pruebas técnicas y los cinco niveles experimentales; analizar los resultados.
+12. Completar el cronograma, los hitos, la memoria académica y la documentación final.
+
+## Documentos de planificación
+
+- [[Cronograma de ejecución (Gantt)]]
+- [[Hitos y entregables]]
+- [[Dependencias entre tareas]]
