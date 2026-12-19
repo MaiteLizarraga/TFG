@@ -68,9 +68,9 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir medidas preventivas, correctivas y estrategia de contingencia. | [x] | [x] | [ ] | [ ] |
 | Estructurar las fases de trabajo del proyecto. | [x] | [x] | [ ] | [ ] |
 | Preparar la estructura de apéndices para planificación, datos/escenario y evaluación. | [x] | [x] | [ ] | [ ] |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | [ ] | [ ] | [ ] | [ ] |
-| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | [ ] | [ ] | [ ] | [ ] |
-| Revisar la coherencia final entre objetivos, alcance, metodología, entregables, criterios de aceptación y resultados. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Integrar y revisar todos los apartados en el documento académico definitivo. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Revisar la coherencia final entre objetivos, alcance, metodología, entregables, criterios de aceptación y resultados. | [ ] | [ ] | [ ] | [ ] |
 
 ### 2. Entorno Odoo e integración básica ya comprobada
 
@@ -108,10 +108,10 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Generar `odoo_schema_inventory.xlsx` con ocho hojas de inventario. | [x] | [x] | [ ] | [ ] |
 | Documentar los recuentos obtenidos: 77 módulos instalados, 469 modelos y 9.205 campos registrados en la instalación; 117 modelos y 4.539 campos en la selección documentada. | [x] | [x] | [ ] | [ ] |
 | Documentar el inventario, el alcance, los scripts y la estructura de los ficheros generados. | [x] | [x] | [ ] | [ ] |
-| Auditar los CSV y el libro Excel para revisar recuentos y posibles duplicidades en restricciones e índices. | [ ] | [ ] | [ ] | [ ] |
-| Revisar el libro Excel en LibreOffice Calc. | [ ] | [ ] | [ ] | [ ] |
-| Completar el análisis de modelos, campos y relaciones de negocio necesarios para el generador de datos. | [x] | [ ] | [ ] | [ ] |
-| Determinar el orden de creación de registros y las relaciones que deben validarse durante la carga de datos sintéticos. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Auditar los CSV y el libro Excel para revisar recuentos y posibles duplicidades en restricciones e índices. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Revisar el libro Excel en LibreOffice Calc. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Completar el análisis de modelos, campos y relaciones de negocio necesarios para el generador de datos. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Determinar el orden de creación de registros y las relaciones que deben validarse durante la carga de datos sintéticos. | [x] | [ ] | [ ] | [ ] |
 
 ### 4. Escenario experimental y datos sintéticos
 
@@ -140,13 +140,13 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Nivel 5: alternativas de aprovisionamiento y existencias en otras ubicaciones. | [x] | [ ] | [ ] | [ ] |
 | Definir las condiciones iniciales, evidencias necesarias y resultados esperados por nivel. | [x] | [ ] | [ ] | [ ] |
 | Definir el uso de `ground truth` y `reference paths` como referencias independientes para contrastar las investigaciones. | [x] | [ ] | [ ] | [ ] |
-| Concretar el manifiesto reproducible con registros, cantidades, fechas, lotes, caducidades, relaciones y condiciones de cada experimento. | [ ] | [ ] | [ ] | [ ] |
-| Verificar en Odoo la configuración de productos, variantes, unidades de medida y BoM para los dos formatos de bandeja. | [ ] | [ ] | [ ] | [ ] |
-| Definir el mecanismo exacto del trigger y la operación de inventario que reducirá la disponibilidad de salmón. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Concretar el manifiesto reproducible con registros, cantidades, fechas, lotes, caducidades, relaciones y condiciones de cada experimento. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Verificar en Odoo la configuración de productos, variantes, unidades de medida y BoM para los dos formatos de bandeja. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Definir el mecanismo exacto del trigger y la operación de inventario que reducirá la disponibilidad de salmón. | [ ] | [ ] | [ ] | [ ] |
 | Diseñar el generador de datos sintéticos y la carga masiva mediante API JSON-2/ORM. | [x] | [ ] | [ ] | [ ] |
-| Implementar el generador y cargar los registros sintéticos en Odoo. | [ ] | [ ] | [ ] | [ ] |
-| Validar la coherencia de compras, recepciones, stock, lotes, caducidades, fabricación y ventas tras la carga. | [ ] | [ ] | [ ] | [ ] |
-| Ejecutar y validar los cinco niveles de complejidad con datos reproducibles. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Implementar el generador y cargar los registros sintéticos en Odoo. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Validar la coherencia de compras, recepciones, stock, lotes, caducidades, fabricación y ventas tras la carga. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Ejecutar y validar los cinco niveles de complejidad con datos reproducibles. | [ ] | [ ] | [ ] | [ ] |
 
 ### 5. Arquitectura de integración y sistema multiagente
 
@@ -158,27 +158,27 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir MCP como capa semántica y controlada entre los agentes y la API JSON-2. | [x] | [ ] | [ ] | [ ] |
 | Definir el cliente común `OdooAPIClient` para centralizar las llamadas a la API JSON-2. | [x] | [ ] | [ ] | [ ] |
 | Definir un catálogo inicial de herramientas de consulta por dominio funcional. | [x] | [ ] | [ ] | [ ] |
-| Concretar los contratos de entrada y salida, modelos, campos, filtros, límites, errores y permisos de cada herramienta MCP. | [ ] | [ ] | [ ] | [ ] |
-| Implementar el servidor/capa MCP y las herramientas de consulta de Odoo. | [ ] | [ ] | [ ] | [ ] |
-| Implementar y probar `OdooAPIClient`. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Concretar los contratos de entrada y salida, modelos, campos, filtros, límites, errores y permisos de cada herramienta MCP. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Implementar el servidor/capa MCP y las herramientas de consulta de Odoo. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Implementar y probar `OdooAPIClient`. | [ ] | [ ] | [ ] | [ ] |
 | Definir LangGraph como orquestador central y gestor del flujo de investigación. | [x] | [ ] | [ ] | [ ] |
 | Definir la arquitectura en estrella: los agentes no se comunican directamente y devuelven sus resultados al orquestador. | [x] | [ ] | [ ] | [ ] |
 | Definir la recepción del evento, inicialización del estado, selección de agentes, coordinación e integración de resultados. | [x] | [ ] | [ ] | [ ] |
 | Definir los cuatro agentes especializados: PurchaseAgent, InventoryAgent, ManufacturingAgent y SalesAgent. | [x] | [ ] | [ ] | [ ] |
 | Definir las responsabilidades funcionales y límites de cada agente. | [x] | [ ] | [ ] | [ ] |
-| Diseñar e implementar PurchaseAgent. | [x] | [ ] | [ ] | [ ] |
-| Diseñar e implementar InventoryAgent. | [x] | [ ] | [ ] | [ ] |
-| Diseñar e implementar ManufacturingAgent. | [x] | [ ] | [ ] | [ ] |
-| Diseñar e implementar SalesAgent. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Diseñar e implementar PurchaseAgent. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Diseñar e implementar InventoryAgent. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Diseñar e implementar ManufacturingAgent. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Diseñar e implementar SalesAgent. | [x] | [ ] | [ ] | [ ] |
 | Definir el objeto consolidado `IncidentAnalysis` como resultado de la investigación. | [x] | [ ] | [ ] | [ ] |
-| Concretar el esquema de `IncidentAnalysis`, sus bloques, relaciones y ciclo de vida. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Concretar el esquema de `IncidentAnalysis`, sus bloques, relaciones y ciclo de vida. | [ ] | [ ] | [ ] | [ ] |
 | Definir el Agent Harness para gestionar contexto, ciclo de vida de agentes, interacciones LLM/tools, permisos, límites y condiciones de parada. | [x] | [ ] | [ ] | [ ] |
-| Implementar el Agent Harness. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Implementar el Agent Harness. | [ ] | [ ] | [ ] | [ ] |
 | Definir guardrails para validar parámetros y resultados, limitar herramientas, gestionar errores y reintentos y prevenir prompt injection. | [x] | [ ] | [ ] | [ ] |
-| Implementar y probar los guardrails y las validaciones deterministas. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Implementar y probar los guardrails y las validaciones deterministas. | [ ] | [ ] | [ ] | [ ] |
 | Definir la gestión de errores, excepciones, límites de ejecución, iteraciones y reintentos. | [x] | [ ] | [ ] | [ ] |
-| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | [x] | [ ] | [ ] | [ ] |
-| Integrar el flujo completo de evento, orquestador, agentes, herramientas y consolidación. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Implementar la recepción real de eventos mediante Automation Rules y webhooks. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Integrar el flujo completo de evento, orquestador, agentes, herramientas y consolidación. | [ ] | [ ] | [ ] | [ ] |
 
 ### 6. Jev, razonamiento estructurado y gestión del estado
 
@@ -189,13 +189,13 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir que Choice no sustituye el routing ni la selección de agentes, que corresponden a LangGraph. | [x] | [ ] | [ ] | [ ] |
 | Definir Jev Score para estimaciones probabilísticas sobre consecuencias concretas una vez recopilada la información. | [x] | [ ] | [ ] | [ ] |
 | Definir cómo incorporar las respuestas estructuradas de Jev al estado y al análisis consolidado, distinguiéndolas de hechos verificados. | [x] | [ ] | [ ] | [ ] |
-| Seleccionar y configurar los modelos LLM y concretar proveedor, parámetros, formatos y costes. | [ ] | [ ] | [ ] | [ ] |
-| Validar técnicamente las integraciones y semántica de Jev Choice y Jev Score. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Seleccionar y configurar los modelos LLM y concretar proveedor, parámetros, formatos y costes. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Validar técnicamente las integraciones y semántica de Jev Choice y Jev Score. | [ ] | [ ] | [ ] | [ ] |
 | Definir el estado compartido de la investigación y la información que contiene. | [x] | [ ] | [ ] | [ ] |
-| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | [ ] | [ ] | [ ] | [ ] |
-| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | [ ] | [ ] | [ ] | [ ] |
-| Definir el esquema, ciclo de vida, retención y relación de `IncidentAnalysis` con Odoo y las trazas. | [ ] | [ ] | [ ] | [ ] |
-| Implementar la persistencia y recuperación de investigaciones. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Definir el esquema, ciclo de vida, retención y relación de `IncidentAnalysis` con Odoo y las trazas. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Implementar la persistencia y recuperación de investigaciones. | [ ] | [ ] | [ ] | [ ] |
 | Definir qué información se conserva para trazabilidad: consultas, evidencias, resultados, inferencias, justificaciones y procedencia. | [x] | [ ] | [ ] | [ ] |
 | Excluir el almacenamiento del razonamiento interno de los modelos (*Chain of Thought*). | [x] | [ ] | [ ] | [ ] |
 
@@ -207,11 +207,11 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir la instrumentación prevista del webhook, orquestador, agentes, MCP, API Odoo e interacciones LLM. | [x] | [ ] | [ ] | [ ] |
 | Definir trazas, métricas, logs e identificador de correlación por investigación. | [x] | [ ] | [ ] | [ ] |
 | Concretar atributos, eventos, propagación de contexto, retención y filtrado de información sensible. | [ ] | [ ] | [ ] | [ ] |
-| Implementar y validar la instrumentación OpenTelemetry. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Implementar y validar la instrumentación OpenTelemetry. | [ ] | [ ] | [ ] | [ ] |
 | Definir Streamlit como interfaz de la POC. | [x] | [ ] | [ ] | [ ] |
 | Diseñar la presentación del estado de investigación, evidencias, consultas, conclusiones y propuestas. | [x] | [ ] | [ ] | [ ] |
 | Diseñar la presentación diferenciada del análisis del orquestador, del LLM-as-a-Judge y del optimizador. | [x] | [ ] | [ ] | [ ] |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | [ ] | [ ] | [ ] | [ ] |
 | Definir la revisión humana de las conclusiones y propuestas antes de cualquier decisión con impacto. | [x] | [ ] | [ ] | [ ] |
 | Mantener la POC en modo de consulta: los agentes no ejecutan modificaciones ni transacciones en Odoo. | [x] | [ ] | [ ] | [ ] |
 | Definir la posible evolución de interfaz React + Node.js + AG-UI, fuera del alcance inicial. | [x] | [ ] | [ ] | [ ] |
@@ -236,11 +236,11 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Identificar las restricciones previstas: balance de stock, recepciones, consumo de fabricación, BoM, capacidad, pedidos y fechas. | [x] | [ ] | [ ] | [ ] |
 | Definir que solo se evaluarán mediante optimización las propuestas formalizables; las demás se clasificarán como no evaluables, no como inviables. | [x] | [ ] | [ ] | [ ] |
 | Concretar variables, restricciones, horizonte temporal, datos de entrada y formulación matemática definitiva. | [ ] | [ ] | [ ] | [ ] |
-| Implementar y validar el LLM-as-a-Judge. | [ ] | [ ] | [ ] | [ ] |
-| Implementar y validar el modelo de optimización matemática. | [ ] | [ ] | [ ] | [ ] |
-| Ejecutar pruebas técnicas de extremo a extremo. | [ ] | [ ] | [ ] | [ ] |
-| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | [ ] | [ ] | [ ] | [ ] |
-| Analizar resultados técnicos, semánticos y operativos, así como errores, omisiones, discrepancias y limitaciones. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Implementar y validar el LLM-as-a-Judge. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Implementar y validar el modelo de optimización matemática. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Ejecutar pruebas técnicas de extremo a extremo. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Analizar resultados técnicos, semánticos y operativos, así como errores, omisiones, discrepancias y limitaciones. | [x] | [ ] | [ ] | [ ] |
 | Documentar resultados experimentales y conclusiones en la memoria del TFG. | [ ] | [ ] | [ ] | [ ] |
 
 ### 9. Seguridad, aspectos éticos y marco normativo
@@ -253,8 +253,8 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir el principio de mínimo privilegio y el respeto a los permisos de Odoo. | [x] | [ ] | [ ] | [ ] |
 | Identificar riesgos de prompt injection, uso indebido de herramientas, exposición de información y propagación de errores. | [x] | [ ] | [ ] | [ ] |
 | Utilizar NIST AI RMF y OWASP como referencias de buenas prácticas, no como normativa obligatoria. | [x] | [ ] | [ ] | [ ] |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | [ ] | [ ] | [ ] | [ ] |
-| Verificar la aplicación de los requisitos éticos, legales y de seguridad en el sistema implementado. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Verificar la aplicación de los requisitos éticos, legales y de seguridad en el sistema implementado. | [ ] | [ ] | [ ] | [ ] |
 
 ### 10. Documentación, repositorio y planificación
 
@@ -264,11 +264,11 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Mantener separada la documentación del TFG del entorno de ejecución. | [x] | [x] | [ ] | [ ] |
 | Crear y mantener documentación de entorno, módulos, API, inventario de esquema, arquitectura, escenario, integración y evaluación. | [x] | [x] | [ ] | [ ] |
 | Definir las ocho fases generales de ejecución del proyecto. | [x] | [ ] | [ ] | [ ] |
-| Completar fechas, duración y secuencia temporal del cronograma Gantt. | [ ] | [ ] | [ ] | [ ] |
-| Asignar fechas objetivo y criterios de cierre a los hitos. | [ ] | [ ] | [ ] | [ ] |
-| Revisar y actualizar el estado de tareas, hitos y dependencias durante el desarrollo. | [ ] | [ ] | [ ] | [ ] |
-| Completar la documentación técnica conforme se implementen y validen los componentes. | [ ] | [ ] | [ ] | [ ] |
-| Finalizar la memoria, anexos y preparación de la entrega académica. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Completar fechas, duración y secuencia temporal del cronograma Gantt. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Asignar fechas objetivo y criterios de cierre a los hitos. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Revisar y actualizar el estado de tareas, hitos y dependencias durante el desarrollo. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Completar la documentación técnica conforme se implementen y validen los componentes. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Finalizar la memoria, anexos y preparación de la entrega académica. | [ ] | [ ] | [ ] | [ ] |
 
 ### 11. Próximas prioridades de ejecución
 
