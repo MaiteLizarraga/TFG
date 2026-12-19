@@ -148,7 +148,36 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Validar la coherencia de compras, recepciones, stock, lotes, caducidades, fabricación y ventas tras la carga. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Ejecutar y validar los cinco niveles de complejidad con datos reproducibles. | [ ] | [ ] | [ ] | [ ] |
 
-### 5. Arquitectura de integración y sistema multiagente
+### 5. Análisis funcional y técnico
+
+| Tarea / resultado | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF |
+|---|:---:|:---:|:---:|:---:|
+| **Análisis funcional** | | | | |
+| Elaborar el documento de Análisis Funcional y su diagrama asociado. | [x] | [x] | [ ] | [ ] |
+| Describir el proceso de investigación: inicio de una incidencia, activación del sistema y desarrollo de la investigación hasta su cierre. | [x] | [x] | [ ] | [ ] |
+| Identificar los actores y definir sus responsabilidades: Odoo, orquestador, agentes especializados, evaluadores y usuario. | [x] | [x] | [ ] | [ ] |
+| Especificar los requisitos funcionales: información que consulta cada agente, investigaciones que realiza y resultados que proporciona. | [x] | [x] | [ ] | [ ] |
+| Definir las reglas de negocio para identificar áreas afectadas, relacionar procesos y valorar alternativas. | [x] | [x] | [ ] | [ ] |
+| Describir los flujos de trabajo: secuencia de investigación, coordinación de agentes y consolidación de resultados. | [x] | [x] | [ ] | [ ] |
+| Definir los resultados esperados: contenido de `IncidentAnalysis`, evidencias, conclusiones y propuestas. | [x] | [x] | [ ] | [ ] |
+| Especificar la supervisión humana: información presentada al usuario y decisiones que permanecen bajo su responsabilidad. | [x] | [x] | [ ] | [ ] |
+| Describir los casos de uso y escenarios correspondientes a los cinco niveles de complejidad de la incidencia de suministro de salmón. | [x] | [x] | [ ] | [ ] |
+| Revisar y cerrar las preguntas abiertas del Análisis Funcional, contrastando las decisiones con el diseño y la implementación. | [ ] | [ ] | [ ] | [ ] |
+| **Análisis técnico** | | | | |
+| Elaborar el documento de Análisis Técnico a partir del Análisis Funcional y de las decisiones arquitectónicas del proyecto. | [x] | [ ] | [ ] | [ ] |
+| Definir la arquitectura técnica: componentes, responsabilidades, dependencias e interfaces. | [x] | [ ] | [ ] | [ ] |
+| Especificar la integración con Odoo: API JSON-2, ORM, autenticación, permisos y MCP. | [x] | [ ] | [ ] | [ ] |
+| Diseñar la orquestación con LangGraph: grafos, nodos, transiciones y estructura del estado. | [x] | [ ] | [ ] | [ ] |
+| Especificar los agentes: implementación, modelos LLM, prompts, herramientas y contratos de entrada y salida. | [x] | [ ] | [ ] | [ ] |
+| Diseñar el Agent Harness: ciclo de vida, gestión del contexto, límites de ejecución y gestión de herramientas. | [x] | [ ] | [ ] | [ ] |
+| Definir los guardrails: validaciones deterministas, control de errores, reintentos y medidas de seguridad. | [x] | [ ] | [ ] | [ ] |
+| Diseñar la gestión del estado: estructura técnica de `IncidentAnalysis`, persistencia, base `agentic_db` y checkpoints. | [ ] | [ ] | [ ] | [ ] |
+| Especificar la observabilidad y la instrumentación con OpenTelemetry. | [x] | [ ] | [ ] | [ ] |
+| Definir las interfaces de los evaluadores: contrato del LLM-as-a-Judge, rúbrica y formulación del optimizador matemático. | [x] | [ ] | [ ] | [ ] |
+| Diseñar la interfaz Streamlit y la presentación de los resultados de la investigación y de los evaluadores. | [x] | [ ] | [ ] | [ ] |
+| Revisar la coherencia entre los análisis funcional y técnico, la arquitectura documentada y los requisitos de la POC. | [ ] | [ ] | [ ] | [ ] |
+
+### 6. Arquitectura de integración y sistema multiagente
 
 | Tarea / resultado | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF |
 |---|:---:|:---:|:---:|:---:|
@@ -180,7 +209,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Implementar la recepción real de eventos mediante Automation Rules y webhooks. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Integrar el flujo completo de evento, orquestador, agentes, herramientas y consolidación. | [ ] | [ ] | [ ] | [ ] |
 
-### 6. Jev, razonamiento estructurado y gestión del estado
+### 7. Jev, razonamiento estructurado y gestión del estado
 
 | Tarea / resultado | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF |
 |---|:---:|:---:|:---:|:---:|
@@ -199,7 +228,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir qué información se conserva para trazabilidad: consultas, evidencias, resultados, inferencias, justificaciones y procedencia. | [x] | [ ] | [ ] | [ ] |
 | Excluir el almacenamiento del razonamiento interno de los modelos (*Chain of Thought*). | [x] | [ ] | [ ] | [ ] |
 
-### 7. Observabilidad, interfaz y supervisión humana
+### 8. Observabilidad, interfaz y supervisión humana
 
 | Tarea / resultado | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF |
 |---|:---:|:---:|:---:|:---:|
@@ -216,7 +245,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Mantener la POC en modo de consulta: los agentes no ejecutan modificaciones ni transacciones en Odoo. | [x] | [ ] | [ ] | [ ] |
 | Definir la posible evolución de interfaz React + Node.js + AG-UI, fuera del alcance inicial. | [x] | [ ] | [ ] | [ ] |
 
-### 8. Evaluación experimental
+### 9. Evaluación experimental
 
 | Tarea / resultado | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF |
 |---|:---:|:---:|:---:|:---:|
@@ -243,7 +272,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Analizar resultados técnicos, semánticos y operativos, así como errores, omisiones, discrepancias y limitaciones. | [x] | [ ] | [ ] | [ ] |
 | Documentar resultados experimentales y conclusiones en la memoria del TFG. | [ ] | [ ] | [ ] | [ ] |
 
-### 9. Seguridad, aspectos éticos y marco normativo
+### 10. Seguridad, aspectos éticos y marco normativo
 
 | Tarea / resultado | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF |
 |---|:---:|:---:|:---:|:---:|
@@ -256,7 +285,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Verificar la aplicación de los requisitos éticos, legales y de seguridad en el sistema implementado. | [ ] | [ ] | [ ] | [ ] |
 
-### 10. Documentación, repositorio y planificación
+### 11. Documentación, repositorio y planificación
 
 | Tarea / resultado | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF |
 |---|:---:|:---:|:---:|:---:|
@@ -270,7 +299,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Completar la documentación técnica conforme se implementen y validen los componentes. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Finalizar la memoria, anexos y preparación de la entrega académica. | [ ] | [ ] | [ ] | [ ] |
 
-### 11. Próximas prioridades de ejecución
+### 12. Próximas prioridades de ejecución
 
 1. Cerrar la auditoría del inventario de esquema y revisar el Excel.
 2. Completar el análisis de modelos, campos, relaciones y orden de creación de registros.
