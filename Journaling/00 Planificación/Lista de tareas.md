@@ -268,20 +268,6 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Completar la documentación técnica conforme se implementen y validen los componentes. | [ ] | [ ] |
 | Finalizar la memoria, anexos y preparación de la entrega académica. | [ ] | [ ] |
 
-### 11. Decisiones y elementos expresamente fuera del alcance actual
-
-| Elemento | Diseñado | Ejecutado |
-|---|:---:|:---:|
-| No utilizar acceso directo de los agentes a PostgreSQL; el acceso al ERP se realizará mediante API JSON-2/ORM y herramientas controladas. | [x] | [x] |
-| No permitir que los agentes ejecuten escrituras o transacciones en Odoo en la POC. | [x] | [ ] |
-| No implementar Software Engineer Agent ni QA Agent. | [x] | [ ] |
-| No incorporar Langfuse; OpenTelemetry es la tecnología seleccionada para observabilidad. | [x] | [ ] |
-| No utilizar los KPI iniciales como enfoque de evaluación. | [x] | [ ] |
-| No incorporar por ahora validación factual determinista independiente como evaluador adicional. | [x] | [ ] |
-| No incluir evaluación individual de agentes en el alcance inicial. | [x] | [ ] |
-| No incorporar Noul ni pruebas metamórficas en el alcance actual. | [x] | [ ] |
-| No ampliar la POC a otros ERP, tipologías de incidencia o módulos funcionales no previstos. | [x] | [ ] |
-
 ### 12. Próximas prioridades de ejecución
 
 1. Cerrar la auditoría del inventario de esquema y revisar el Excel.
