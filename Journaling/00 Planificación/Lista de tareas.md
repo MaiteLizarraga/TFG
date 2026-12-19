@@ -192,6 +192,10 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir guardrails para validar parámetros y resultados, limitar herramientas, gestionar errores y reintentos y prevenir prompt injection. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y probar los guardrails y las validaciones deterministas. | [ ] | [ ] | [ ] | [ ] |
 | Definir la gestión de errores, excepciones, límites de ejecución, iteraciones y reintentos. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Concretar el servicio definitivo de recepción del webhook, el papel de FastAPI y su despliegue. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Definir cómo se separarán los procesos y servicios de FastAPI, LangGraph y el servidor MCP, incluyendo sus interfaces de comunicación. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Especificar el evento concreto de Odoo que iniciará la investigación y el contrato del webhook: payload, validaciones, autenticación e identificador del evento. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Definir los criterios de routing de LangGraph, la selección de agentes, las condiciones de paralelismo y secuenciación, los límites de iteración y las condiciones de cierre. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar la recepción real de eventos mediante Automation Rules y webhooks. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Integrar el flujo completo de evento, orquestador, agentes, herramientas y consolidación. | [ ] | [ ] | [ ] | [ ] |
 
@@ -207,6 +211,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Seleccionar y configurar los modelos LLM y concretar proveedor, parámetros, formatos y costes. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Validar técnicamente las integraciones y semántica de Jev Choice y Jev Score. | [ ] | [ ] | [ ] | [ ] |
 | Definir el estado compartido de la investigación y la información que contiene. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Concretar el esquema técnico del estado de LangGraph, sus campos, estructura, transiciones y datos necesarios para reanudar una investigación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir el esquema, ciclo de vida, retención y relación de `IncidentAnalysis` con Odoo y las trazas. | [ ] | [ ] | [ ] | [ ] |
@@ -222,10 +227,13 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir la instrumentación prevista del webhook, orquestador, agentes, MCP, API Odoo e interacciones LLM. | [x] | [ ] | [ ] | [ ] |
 | Definir trazas, métricas, logs e identificador de correlación por investigación. | [x] | [ ] | [ ] | [ ] |
 | Concretar atributos, eventos, propagación de contexto, retención y filtrado de información sensible. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y validar la instrumentación OpenTelemetry. | [ ] | [ ] | [ ] | [ ] |
 | Definir Streamlit como interfaz de la POC. | [x] | [ ] | [ ] | [ ] |
 | Diseñar la presentación del estado de investigación, evidencias, consultas, conclusiones y propuestas. | [x] | [ ] | [ ] | [ ] |
 | Diseñar la presentación diferenciada del análisis del orquestador, del LLM-as-a-Judge y del optimizador. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Concretar el alcance funcional de Streamlit: vistas, navegación, detalle de evidencias, estado de ejecución y presentación de resultados parciales y finales. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Definir e implementar el registro de la decisión humana sobre las propuestas (aceptar, rechazar, modificar o aplazar), incluyendo responsable, fecha y justificación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | [ ] | [ ] | [ ] | [ ] |
 | Definir la revisión humana de las conclusiones y propuestas antes de cualquier decisión con impacto. | [x] | [ ] | [ ] | [ ] |
 | Mantener la POC en modo de consulta: los agentes no ejecutan modificaciones ni transacciones en Odoo. | [x] | [ ] | [ ] | [ ] |
@@ -245,6 +253,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir la rúbrica inicial de 0 a 2 puntos por dimensión, máximo 10 y sin ponderaciones diferenciadas. | [x] | [ ] | [ ] | [ ] |
 | Definir la salida del juez con puntuaciones, justificaciones, omisiones, contradicciones y afirmaciones insuficientemente fundamentadas. | [x] | [ ] | [ ] | [ ] |
 | Definir el contraste de la rúbrica con revisión humana. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Seleccionar y concretar la tecnología del LLM-as-a-Judge y del optimizador matemático, incluidos modelo, proveedor o solver/biblioteca, interfaces y formatos de intercambio. | [ ] | [ ] | [ ] | [ ] |
 | Diseñar el optimizador matemático como evaluador externo e independiente de las propuestas del orquestador. | [x] | [ ] | [ ] | [ ] |
 | Definir el enfoque de optimización jerárquica/lexicográfica, sin reducir prioridades a una suma ponderada única. | [x] | [ ] | [ ] | [ ] |
 | Definir objetivos operativos iniciales: minimizar incumplimientos/retrasos comerciales, costes adicionales y desviaciones de fabricación, por orden de prioridad. | [x] | [ ] | [ ] | [ ] |
