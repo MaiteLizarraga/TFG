@@ -1,41 +1,112 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1120" viewBox="0 0 1000 1120">
-<defs><marker id="arr" markerWidth="10" markerHeight="10" refX="7" refY="3" orient="auto"><path d="M0,0 L0,6 L8,3 z" fill="#64748b"/></marker><style>
-.t{font-family:Arial,Helvetica,sans-serif;fill:#172033;text-anchor:middle}.h{font-size:20px;font-weight:bold}.s{font-size:14px;fill:#475569}.box{stroke:#64748b;stroke-width:1.5;rx:12}.a{stroke:#64748b;stroke-width:2;fill:none;marker-end:url(#arr)}
-</style></defs>
-<rect width="1000" height="1120" fill="#fff"/>
-<text x="500" y="38" class="t h">Arquitectura propuesta — Odoo + LangGraph + MCP + Jev</text>
-<rect class="box" x="300" y="65" width="400" height="76" fill="#e8effb"/>
-<text class="t h" x="500" y="95">Odoo Community Edition</text><text class="t s" x="500" y="119">Automation Rule · Trigger · Webhook</text>
-<path class="a" d="M500 141 V177"/>
-<rect class="box" x="250" y="180" width="500" height="92" fill="#e8effb"/>
-<text class="t h" x="500" y="214">LangGraph Orchestrator</text><text class="t s" x="500" y="239">Estado de incidencia · routing · coordinación · iteraciones</text>
-<path class="a" d="M500 272 V305"/>
-<rect class="box" x="300" y="308" width="400" height="78" fill="#e7f5ed"/>
-<text class="t h" x="500" y="339">Jev Choice — clasificación inicial</text><text class="t s" x="500" y="363">Asignación preliminar a uno de los cinco niveles</text>
-<path class="a" d="M500 386 V420"/>
-<rect class="box" x="70" y="425" width="400" height="100" fill="#eef2ff"/>
-<text class="t h" x="270" y="460">PurchaseAgent · LLM</text><text class="t s" x="270" y="485">Compras · proveedores · pedidos · líneas</text><text class="t s" x="270" y="506">Tools MCP de lectura</text>
-<rect class="box" x="530" y="425" width="400" height="100" fill="#eef2ff"/>
-<text class="t h" x="730" y="460">InventoryAgent · LLM</text><text class="t s" x="730" y="485">Existencias · reservas · movimientos</text><text class="t s" x="730" y="506">Tools MCP de lectura</text>
-<rect class="box" x="70" y="560" width="400" height="100" fill="#eef2ff"/>
-<text class="t h" x="270" y="595">ManufacturingAgent · LLM</text><text class="t s" x="270" y="620">Órdenes · BoM · componentes</text><text class="t s" x="270" y="641">Tools MCP de lectura</text>
-<rect class="box" x="530" y="560" width="400" height="100" fill="#eef2ff"/>
-<text class="t h" x="730" y="595">SalesAgent · LLM</text><text class="t s" x="730" y="620">Pedidos · líneas · clientes</text><text class="t s" x="730" y="641">Tools MCP de lectura</text>
-<path class="a" d="M500 420 L270 425"/><path class="a" d="M500 420 L730 425"/><path class="a" d="M270 525 V560"/><path class="a" d="M730 525 V560"/>
-<rect class="box" x="250" y="700" width="500" height="88" fill="#fff7e6"/>
-<text class="t h" x="500" y="734">MCP Server(s) + OdooAPIClient</text><text class="t s" x="500" y="759">Tools compartidas y de dominio · permisos · cliente JSON-2</text>
-<path class="a" d="M270 660 L400 700"/><path class="a" d="M730 660 L600 700"/>
-<path class="a" d="M500 788 V820"/>
-<rect class="box" x="300" y="823" width="400" height="70" fill="#e8effb"/>
-<text class="t h" x="500" y="852">Odoo JSON-2 API → ORM</text><text class="t s" x="500" y="875">Consultas de solo lectura · PostgreSQL detrás del ORM</text>
-<path class="a" d="M500 893 V925"/>
-<rect class="box" x="250" y="928" width="500" height="78" fill="#e7f5ed"/>
-<text class="t h" x="500" y="959">Orchestrator consolida resultados</text><text class="t s" x="500" y="982">Evidencias · hallazgos · hipótesis · propuestas</text>
-<path class="a" d="M500 1006 V1033"/>
-<rect class="box" x="70" y="1036" width="400" height="70" fill="#e7f5ed"/>
-<text class="t h" x="270" y="1065">Jev Score</text><text class="t s" x="270" y="1088">Probabilidades de consecuencias</text>
-<rect class="box" x="530" y="1036" width="400" height="70" fill="#e8effb"/>
-<text class="t h" x="730" y="1065">Streamlit · Human-in-the-Loop</text><text class="t s" x="730" y="1088">Análisis · evidencias · propuestas</text>
-<path class="a" d="M500 1006 L270 1036"/><path class="a" d="M470 1071 H530"/>
-<text class="t s" x="500" y="1117">OpenTelemetry instrumenta el flujo transversalmente; no es un agente ni un KPI.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1540" viewBox="0 0 1200 1540">
+<defs>
+  <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
+  <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker>
+  <style>
+    .t{font-family:Arial,Helvetica,sans-serif;fill:#172033;text-anchor:middle}
+    .h{font-size:21px;font-weight:bold}.s{font-size:15px;fill:#475569}.xs{font-size:13px;fill:#64748b}
+    .box{stroke:#64748b;stroke-width:1.6;rx:13}
+    .a{stroke:#64748b;stroke-width:2;fill:none;marker-end:url(#arrow)}
+    .b{stroke:#2563eb;stroke-width:2;fill:none;marker-end:url(#arrowBlue)}
+    .dash{stroke:#64748b;stroke-width:2;stroke-dasharray:8 6;fill:none;marker-end:url(#arrow)}
+  </style>
+</defs>
+<rect width="1200" height="1540" fill="#ffffff"/>
+<text class="t h" x="600" y="38">Arquitectura del orquestador — LangGraph, agentes, MCP y evaluación</text>
+<text class="t xs" x="600" y="63">Diseño objetivo de la prueba de concepto · LangGraph coordina el flujo; no es un agente LLM</text>
+
+<rect class="box" x="330" y="88" width="540" height="78" fill="#e8effb"/>
+<text class="t h" x="600" y="120">Odoo Community Edition</text>
+<text class="t s" x="600" y="145">Automation Rule · Evento de incidencia · Webhook</text>
+<path class="a" d="M600 166 V205"/>
+
+<rect class="box" x="180" y="208" width="840" height="120" fill="#dbeafe"/>
+<text class="t h" x="600" y="244">LangGraph Orchestrator</text>
+<text class="t s" x="600" y="273">Grafo con estado · nodos · transiciones · routing · ciclos · control de ejecución</text>
+<text class="t xs" x="600" y="300">La coordinación se implementa principalmente con lógica explícita; no requiere un LLM propio</text>
+<path class="a" d="M600 328 V363"/>
+
+<rect class="box" x="330" y="366" width="540" height="78" fill="#e7f5ed"/>
+<text class="t h" x="600" y="397">Jev Choice</text>
+<text class="t s" x="600" y="422">Clasificación preliminar · cinco niveles de complejidad</text>
+<path class="a" d="M600 444 V480"/>
+
+<rect class="box" x="180" y="483" width="840" height="80" fill="#eef2ff"/>
+<text class="t h" x="600" y="514">Planificación y routing</text>
+<text class="t s" x="600" y="539">Seleccionar agentes · asignar tareas · decidir ejecución paralela o secuencial</text>
+
+<path class="a" d="M600 563 V600"/>
+<path class="a" d="M600 600 H170 V627"/>
+<path class="a" d="M600 600 H460 V627"/>
+<path class="a" d="M600 600 H740 V627"/>
+<path class="a" d="M600 600 H1030 V627"/>
+
+<rect class="box" x="35" y="630" width="270" height="108" fill="#f1f5f9"/>
+<text class="t h" x="170" y="668">PurchaseAgent · LLM</text>
+<text class="t s" x="170" y="694">Compras · proveedores</text>
+<text class="t s" x="170" y="716">Pedidos · líneas · fechas</text>
+
+<rect class="box" x="325" y="630" width="270" height="108" fill="#f1f5f9"/>
+<text class="t h" x="460" y="668">InventoryAgent · LLM</text>
+<text class="t s" x="460" y="694">Existencias · reservas</text>
+<text class="t s" x="460" y="716">Movimientos · disponibilidad</text>
+
+<rect class="box" x="615" y="630" width="270" height="108" fill="#f1f5f9"/>
+<text class="t h" x="750" y="668">ManufacturingAgent · LLM</text>
+<text class="t s" x="750" y="694">Órdenes · BoM</text>
+<text class="t s" x="750" y="716">Componentes · producción</text>
+
+<rect class="box" x="905" y="630" width="260" height="108" fill="#f1f5f9"/>
+<text class="t h" x="1035" y="668">SalesAgent · LLM</text>
+<text class="t s" x="1035" y="694">Pedidos · clientes</text>
+<text class="t s" x="1035" y="716">Compromisos de entrega</text>
+
+<path class="a" d="M170 738 L340 790"/>
+<path class="a" d="M460 738 L475 790"/>
+<path class="a" d="M750 738 L725 790"/>
+<path class="a" d="M1035 738 L860 790"/>
+
+<rect class="box" x="240" y="793" width="720" height="86" fill="#fff7e6"/>
+<text class="t h" x="600" y="827">Servidor(es) MCP + OdooAPIClient</text>
+<text class="t s" x="600" y="852">Herramientas semánticas de lectura · validación · permisos · cliente JSON-2</text>
+<path class="a" d="M600 879 V914"/>
+
+<rect class="box" x="330" y="917" width="540" height="78" fill="#e8effb"/>
+<text class="t h" x="600" y="948">Odoo JSON-2 API → ORM</text>
+<text class="t s" x="600" y="973">Odoo aplica permisos y lógica de negocio · PostgreSQL detrás del ORM</text>
+
+<path class="dash" d="M870 956 H1080 V770 H1160 V390 H1022"/>
+<text class="t xs" x="1080" y="748" transform="rotate(-90 1080 748)">Respuestas de herramientas y resultados de agentes</text>
+
+<path class="a" d="M600 995 V1030"/>
+<rect class="box" x="180" y="1033" width="840" height="92" fill="#e7f5ed"/>
+<text class="t h" x="600" y="1067">Consolidación y control de suficiencia</text>
+<text class="t s" x="600" y="1093">Combinar evidencias · detectar lagunas · solicitar nuevas tareas si es necesario</text>
+<text class="t xs" x="600" y="1113">El ciclo de investigación vuelve al routing hasta cumplir las condiciones de parada</text>
+<path class="dash" d="M180 1078 H85 V523 H178"/>
+
+<path class="a" d="M600 1125 V1160"/>
+<rect class="box" x="330" y="1163" width="540" height="76" fill="#e7f5ed"/>
+<text class="t h" x="600" y="1194">Jev Score</text>
+<text class="t s" x="600" y="1218">Estimaciones probabilísticas sobre consecuencias concretas</text>
+<path class="a" d="M600 1239 V1273"/>
+
+<rect class="box" x="330" y="1276" width="540" height="72" fill="#d1fae5"/>
+<text class="t h" x="600" y="1307">IncidentAnalysis</text>
+<text class="t s" x="600" y="1330">Diagnóstico · evidencias · hipótesis · incertidumbres · propuestas</text>
+<path class="a" d="M600 1348 V1380"/>
+
+<rect class="box" x="40" y="1383" width="500" height="90" fill="#f3e8ff"/>
+<text class="t h" x="290" y="1418">LLM-as-a-Judge</text>
+<text class="t s" x="290" y="1444">Evaluación semántica de análisis y propuestas</text>
+
+<rect class="box" x="660" y="1383" width="500" height="90" fill="#e0f2fe"/>
+<text class="t h" x="910" y="1418">Optimizador matemático</text>
+<text class="t s" x="910" y="1444">Viabilidad y consecuencias operativas</text>
+
+<path class="a" d="M600 1348 V1365 H290 V1383"/>
+<path class="a" d="M600 1365 H910 V1383"/>
+
+<text class="t s" x="600" y="1500">Streamlit presenta las tres perspectivas para revisión humana · sin ejecución autónoma de cambios en Odoo</text>
+<text class="t xs" x="600" y="1525">OpenTelemetry instrumenta transversalmente el flujo · no participa en el routing ni sustituye la persistencia</text>
 </svg>
