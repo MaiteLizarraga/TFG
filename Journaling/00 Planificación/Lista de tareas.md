@@ -209,6 +209,16 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir Jev Score para estimaciones probabilísticas sobre consecuencias concretas una vez recopilada la información. | [x] | [ ] | [ ] | [ ] |
 | Definir cómo incorporar las respuestas estructuradas de Jev al estado y al análisis consolidado, distinguiéndolas de hechos verificados. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Seleccionar y configurar los modelos LLM y concretar proveedor, parámetros, formatos y costes. | [ ] | [ ] | [ ] | [ ] |
+| Elaborar la comparativa de plataformas para desplegar y consumir modelos LLM, diferenciando modelos, plataformas de inferencia, runtimes y gateways. | [x] | [x] | [ ] | [ ] |
+| Documentar y comparar las alternativas de hyperscalers (AWS, Azure y Google Cloud), Hugging Face, proveedores especializados, agregadores, APIs directas y serving autogestionado. | [x] | [x] | [ ] | [ ] |
+| Definir criterios de comparación que incluyan coste total, calidad de inferencia, privacidad, latencia, disponibilidad, cuotas, SLA y esfuerzo de operación. | [x] | [x] | [ ] | [ ] |
+| Elaborar una shortlist inicial de plataformas candidatas, manteniendo la selección definitiva pendiente de pruebas y validación. | [x] | [x] | [ ] | [ ] |
+| 🟠 Seleccionar las plataformas y modelos candidatos para una comparación experimental homogénea. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Calcular el coste total por investigación, incluyendo tokens, llamadas, reintentos, infraestructura y otros costes aplicables. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Comparar latencia, disponibilidad observada, límites de uso y comportamiento ante errores bajo condiciones equivalentes. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Evaluar documentalmente privacidad, residencia, retención, uso de datos, SLA y condiciones contractuales de cada alternativa. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Estimar el esfuerzo de operación y mantenimiento de las alternativas gestionadas y autogestionadas. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Validar técnicamente las integraciones y semántica de Jev Choice y Jev Score. | [ ] | [ ] | [ ] | [ ] |
 | Definir el estado compartido de la investigación y la información que contiene. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el esquema técnico del estado de LangGraph, sus campos, estructura, transiciones y datos necesarios para reanudar una investigación. | [ ] | [ ] | [ ] | [ ] |
@@ -228,6 +238,15 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir trazas, métricas, logs e identificador de correlación por investigación. | [x] | [ ] | [ ] | [ ] |
 | Concretar atributos, eventos, propagación de contexto, retención y filtrado de información sensible. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | [ ] | [ ] | [ ] | [ ] |
+| Ampliar el diseño de observabilidad para recoger métricas operativas de inferencia: consumo, coste estimado, latencia, disponibilidad, cuotas, errores y reintentos. | [x] | [x] | [ ] | [ ] |
+| Definir la comparación de latencia mediante percentiles P50, P95 y P99, además de medidas agregadas por llamada e investigación. | [x] | [x] | [ ] | [ ] |
+| Definir el contraste entre disponibilidad observada y SLA contractual, distinguiendo métricas de telemetría y compromisos del proveedor. | [x] | [x] | [ ] | [ ] |
+| Definir el registro de intervenciones manuales y tiempo dedicado como información complementaria para estimar el esfuerzo operativo. | [x] | [x] | [ ] | [ ] |
+| Definir la evaluación documental independiente de privacidad: retención, residencia, uso para entrenamiento, controles de acceso y garantías contractuales. | [x] | [x] | [ ] | [ ] |
+| 🟠 Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Incorporar métricas de cuotas, rate limits, disponibilidad observada y errores de proveedor, según la información expuesta por cada API. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Definir un procedimiento homogéneo para contrastar métricas observadas con los SLA, cuotas y condiciones contractuales de cada proveedor. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Definir y aplicar un procedimiento de evaluación de privacidad y tratamiento de datos para las plataformas candidatas. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y validar la instrumentación OpenTelemetry. | [ ] | [ ] | [ ] | [ ] |
 | Definir Streamlit como interfaz de la POC. | [x] | [ ] | [ ] | [ ] |
 | Diseñar la presentación del estado de investigación, evidencias, consultas, conclusiones y propuestas. | [x] | [ ] | [ ] | [ ] |
@@ -287,6 +306,9 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Organizar el repositorio y la documentación técnica del proyecto en GitHub/Obsidian. | [x] | [x] | [ ] | [ ] |
 | Mantener separada la documentación del TFG del entorno de ejecución. | [x] | [x] | [ ] | [ ] |
 | Crear y mantener documentación de entorno, módulos, API, inventario de esquema, arquitectura, escenario, integración y evaluación. | [x] | [x] | [ ] | [ ] |
+| Crear el documento [[Plataformas para desplegar y consumir modelos LLM]], con panorama de mercado, comparativa de proveedores y criterios de selección. | [x] | [x] | [ ] | [ ] |
+| Actualizar el MOC de Integración agéntica para enlazar el documento de plataformas de inferencia. | [x] | [x] | [ ] | [ ] |
+| Ampliar el documento [[Observabilidad del sistema agentic]] con métricas operativas de inferencia y límites de OpenTelemetry. | [x] | [x] | [ ] | [ ] |
 | Definir las ocho fases generales de ejecución del proyecto. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Completar fechas, duración y secuencia temporal del cronograma Gantt. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Asignar fechas objetivo y criterios de cierre a los hitos. | [ ] | [ ] | [ ] | [ ] |
@@ -296,18 +318,21 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 
 ### 12. Próximas prioridades de ejecución
 
-1. Cerrar la auditoría del inventario de esquema y revisar el Excel.
-2. Completar el análisis de modelos, campos, relaciones y orden de creación de registros.
-3. Concretar el manifiesto del escenario y el mecanismo reproducible del trigger.
-4. Implementar la generación y carga de datos sintéticos mediante API JSON-2/ORM.
-5. Validar en Odoo productos, variantes, BoM, lotes, caducidades, compras, inventario, fabricación y ventas.
-6. Concretar el catálogo MCP, sus contratos y permisos; implementar `OdooAPIClient` y las herramientas de consulta.
-7. Implementar el webhook, el orquestador LangGraph y los cuatro agentes.
-8. Concretar el estado y la persistencia de `IncidentAnalysis` y decidir el uso de `agentic_db` y checkpoints.
-9. Implementar Agent Harness, guardrails y OpenTelemetry.
-10. Implementar Jev Choice/Score, la interfaz Streamlit y los dos evaluadores independientes.
-11. Ejecutar las pruebas técnicas y los cinco niveles experimentales; analizar los resultados.
-12. Completar el cronograma, los hitos, la memoria académica y la documentación final.
+1. Seleccionar las plataformas y modelos candidatos y diseñar el benchmark homogéneo de inferencia.
+2. Concretar cómo se medirán coste total, latencia, disponibilidad, cuotas, SLA y esfuerzo operativo; completar la evaluación documental de privacidad.
+3. Implementar la recogida y agregación de métricas de inferencia mediante OpenTelemetry y calcular el coste por investigación.
+4. Cerrar la auditoría del inventario de esquema y revisar el Excel.
+5. Completar el análisis de modelos, campos, relaciones y orden de creación de registros.
+6. Concretar el manifiesto del escenario y el mecanismo reproducible del trigger.
+7. Implementar la generación y carga de datos sintéticos mediante API JSON-2/ORM.
+8. Validar en Odoo productos, variantes, BoM, lotes, caducidades, compras, inventario, fabricación y ventas.
+9. Concretar el catálogo MCP, sus contratos y permisos; implementar `OdooAPIClient` y las herramientas de consulta.
+10. Implementar el webhook, el orquestador LangGraph y los cuatro agentes.
+11. Concretar el estado y la persistencia de `IncidentAnalysis` y decidir el uso de `agentic_db` y checkpoints.
+12. Implementar Agent Harness, guardrails y OpenTelemetry.
+13. Implementar Jev Choice/Score, la interfaz Streamlit y los dos evaluadores independientes.
+14. Ejecutar las pruebas técnicas y los cinco niveles experimentales; analizar los resultados.
+15. Completar el cronograma, los hitos, la memoria académica y la documentación final.
 
 ## Documentos de planificación
 
