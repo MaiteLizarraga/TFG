@@ -28,11 +28,11 @@ Flujo conceptual:
 
 1. Odoo activa el proceso mediante una Automation Rule y un webhook.
 2. El orquestador inicializa el estado de la incidencia y registra su identificador.
-3. Jev Choice realiza una clasificación preliminar de la incidencia en uno de los cinco niveles definidos.
+3. El motor de decisión (inicialmente, Laya) realiza una clasificación preliminar mediante Choice, asignando la incidencia a uno de los cinco niveles definidos.
 4. LangGraph decide qué agentes deben intervenir, asigna tareas y controla el flujo.
 5. Los agentes LLM consultan Odoo mediante herramientas MCP de solo lectura.
 6. El orquestador consolida resultados, evidencias, hipótesis e información pendiente. Puede solicitar nuevas investigaciones.
-7. Cuando dispone de información suficiente, prepara preguntas para Jev Score sobre las probabilidades de consecuencias concretas.
+7. Cuando dispone de información suficiente, prepara preguntas para Score sobre las probabilidades de consecuencias concretas.
 8. El orquestador consolida el resultado de la investigación en IncidentAnalysis.
 9. Después de esa consolidación, el flujo invoca dos componentes externos de evaluación: el LLM-as-a-Judge, que valora la calidad semántica del análisis y de las propuestas, y el optimizador, que contrasta la viabilidad y las consecuencias operativas de las propuestas que puedan formalizarse.
 10. Streamlit presenta conjuntamente, pero sin fusionar, las tres perspectivas: recomendaciones del orquestador, veredicto del LLM-as-a-Judge y resultado del modelado de optimización. La persona consulta los detalles y decide si acepta, rechaza o modifica las recomendaciones.
@@ -232,7 +232,7 @@ El sistema investiga, analiza, propone y aporta evaluaciones complementarias. En
 ## 10. Decisiones pendientes
 
 1. Confirmar las denominaciones y criterios exactos de los cinco niveles y mantener separadas complejidad y gravedad cuando corresponda.
-2. Definir preguntas estándar de Jev Score y el procedimiento para contrastar sus estimaciones con resultados de referencia.
+2. Definir preguntas estándar para Score y el procedimiento para contrastar sus estimaciones con resultados de referencia.
 3. Verificar la semántica, los tipos de salida y la integración de Choice, Score y Noul en Laya, así como su compatibilidad con el contrato de Jev si se reutiliza el cliente.
 4. Contrastar el catálogo funcional de tools con los modelos, campos y relaciones de Odoo 19 Community.
 5. Definir qué herramientas MCP serán compartidas, cuáles serán específicas y cómo se aplicarán los permisos por agente.
