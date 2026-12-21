@@ -14,6 +14,7 @@ tags:
 
 ## Diseño de evaluación
 - [[Evaluación]]
+- [[Escenarios de evaluación - cinco niveles de complejidad]]
 - [[Detalle del LLM-as-a-Judge]]
 - [[Detalle del modelado de optimización]]
 - [[Relación entre Evaluación y HITL]]
