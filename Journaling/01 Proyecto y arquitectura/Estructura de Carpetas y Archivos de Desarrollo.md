@@ -105,8 +105,12 @@ TFG-Odoo-Agentic-AI/
 │   │   ├── mcp/
 │   │   │   ├── client.py
 │   │   │   ├── server.py
-│   │   │   ├── tools.py
-│   │   │   └── schemas.py
+│   │   │   ├── schemas.py
+│   │   │   └── tools/
+│   │   │       ├── purchases.py
+│   │   │       ├── inventory.py
+│   │   │       ├── manufacturing.py
+│   │   │       └── sales.py
 │   │   └── decision_engine/
 │   │       ├── client.py
 │   │       ├── laya.py
@@ -310,14 +314,19 @@ El cliente utilizará la API JSON-2 de Odoo 19 y dejará que Odoo aplique su ORM
 
 #### 4.5.2. `integrations/mcp/`
 
-- `client.py`: conexión desde los consumidores al servidor MCP, si la topología requiere un cliente explícito.
-- `server.py`: inicialización y exposición del servidor MCP.
-- `tools.py`: implementación y registro de las herramientas disponibles.
-- `schemas.py`: esquemas de parámetros y resultados de las herramientas.
+- `client.py`: conexión de los consumidores al servidor MCP mediante el cliente del SDK oficial.
+- `server.py`: inicialización y exposición del servidor MCP mediante Streamable HTTP.
+- `schemas.py`: esquemas compartidos de parámetros y resultados de las herramientas.
+- `tools/purchases.py`: herramientas de consulta del dominio de Compras.
+- `tools/inventory.py`: herramientas de consulta del dominio de Inventario.
+- `tools/manufacturing.py`: herramientas de consulta del dominio de Fabricación.
+- `tools/sales.py`: herramientas de consulta del dominio de Ventas.
 
-MCP expondrá operaciones de negocio controladas y de solo lectura. Las herramientas utilizarán OdooAPIClient en lugar de implementar cada una su propia comunicación HTTP con Odoo.
+El servidor se implementará en Python mediante el SDK oficial de MCP. Expondrá un catálogo cerrado de Tools de solo lectura, agrupadas por dominio funcional. No se incorporarán inicialmente Resources ni Prompts.
 
-La ubicación de cliente y servidor en un mismo repositorio es una decisión de organización del código; no implica que deban ejecutarse en el mismo proceso. El transporte y despliegue definitivos están pendientes.
+Las herramientas utilizarán OdooAPIClient en lugar de implementar cada una su propia comunicación HTTP con Odoo. Los agentes consumirán subconjuntos del catálogo mediante clientes MCP integrados con LangGraph.
+
+El servidor MCP será un proceso independiente y podrá desplegarse en un contenedor Docker separado. Que cliente y servidor compartan repositorio no implica que deban ejecutarse en el mismo proceso. Se utilizará Streamable HTTP como transporte inicial; stdio podrá reservarse para pruebas locales.
 
 #### 4.5.3. `integrations/decision_engine/`
 
@@ -549,7 +558,7 @@ Como orientación inicial:
 | FastAPI | Proceso de recepción de eventos. |
 | Ejecución LangGraph | Puede ejecutarse en un proceso de aplicación dedicado a las investigaciones; no necesita ser un microservicio por el mero hecho de utilizar LangGraph. |
 | Agentes | Módulos ejecutados bajo la coordinación de LangGraph, no servicios independientes inicialmente. |
-| MCP | Servidor lógico separado; su despliegue como proceso independiente dependerá del transporte y de las necesidades de aislamiento. |
+| MCP | Servidor independiente, desplegado inicialmente como contenedor Docker y comunicado mediante Streamable HTTP. |
 | Integración Odoo | Biblioteca/cliente utilizado por las herramientas MCP. |
 | LLMs | Clientes y configuración compartidos por los componentes consumidores; no requieren un servicio propio en la POC. |
 | Motor de decisión | Integración de Laya u otra implementación seleccionada; Jev puede mantenerse como referencia comercial de comparación. |
@@ -567,7 +576,8 @@ Como criterio general:
 - `api/` inicia el flujo, pero no contiene lógica de agentes.
 - `orchestration/` coordina agentes y servicios de dominio.
 - `agents/` utiliza la capa `llms/` y las herramientas autorizadas.
-- Las herramientas MCP utilizan `integrations/odoo/` para consultar el ERP.
+- El servidor MCP expone herramientas de negocio de solo lectura y utiliza `integrations/odoo/` para consultar el ERP mediante OdooAPIClient.
+- Los agentes consumen mediante LangGraph únicamente los subconjuntos de herramientas MCP correspondientes a sus dominios; la autorización también se comprobará en el servidor.
 - `integrations/decision_engine/` encapsula Choice y Score y los adaptadores de los motores comparados.
 - `evaluation/judge/` utiliza la configuración `judge_llm`.
 - `evaluation/optimization/` utiliza el modelo matemático y sus restricciones, no un LLM para decidir la viabilidad.
