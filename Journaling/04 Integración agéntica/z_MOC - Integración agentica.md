@@ -22,6 +22,7 @@ tags:
 - [[Human-in-the-loop y rol del FDE]]
 - [[Persistencia de IncidentAnalysis]]
 - [[Observabilidad del sistema agentic]]
+- [[Inferencia y selección de modelos LLM]] — configuraciones de modelos, criterios de selección, despliegue, privacidad y coste de inferencia.
 
 ## Implementación
 - [[Roadmap de integración]]
