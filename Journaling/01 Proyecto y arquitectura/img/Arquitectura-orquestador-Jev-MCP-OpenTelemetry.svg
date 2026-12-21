@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1540" viewBox="0 0 1200 1540">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1620" viewBox="0 0 1200 1620">
 <defs>
   <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#64748b"/></marker>
   <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#2563eb"/></marker>
@@ -107,6 +107,10 @@
 <path class="a" d="M600 1348 V1365 H290 V1383"/>
 <path class="a" d="M600 1365 H910 V1383"/>
 
-<text class="t s" x="600" y="1500">Streamlit presenta las tres perspectivas para revisión humana · sin ejecución autónoma de cambios en Odoo</text>
-<text class="t xs" x="600" y="1525">OpenTelemetry instrumenta transversalmente el flujo · no participa en el routing ni sustituye la persistencia</text>
+<path class="a" d="M290 1473 V1490 H600"/>
+<path class="a" d="M910 1473 V1490 H600"/>
+<rect class="box" x="330" y="1494" width="540" height="76" fill="#e8effb"/>
+<text class="t h" x="600" y="1525">Streamlit · Human-in-the-Loop</text>
+<text class="t s" x="600" y="1550">IncidentAnalysis · veredicto Judge · resultado del optimizador</text>
+<text class="t xs" x="600" y="1595">OpenTelemetry instrumenta transversalmente el flujo · no participa en el routing ni sustituye la persistencia</text>
 </svg>
