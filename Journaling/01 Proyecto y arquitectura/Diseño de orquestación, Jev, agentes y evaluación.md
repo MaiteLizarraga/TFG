@@ -39,6 +39,24 @@ Flujo conceptual:
 
 La clasificación inicial de Choice es preliminar y no sustituye la evaluación posterior basada en evidencias. Los cinco niveles deben conservar sus criterios y denominaciones ya definidos en [[Escenarios de evaluación - cinco niveles de complejidad]]. Se debe mantener diferenciada la complejidad de investigación de la gravedad o impacto operativo: no son necesariamente la misma dimensión.
 
+## 1.1. Configuración de inferencia y asignación de modelos
+
+La POC contempla tres configuraciones de inferencia diferenciadas:
+
+| Identificador lógico | Consumidor | Función |
+|---|---|---|
+| `agents_llm` | PurchaseAgent, InventoryAgent, ManufacturingAgent y SalesAgent | Modelo LLM compartido por los cuatro agentes para investigar sus respectivos dominios y generar resultados estructurados. |
+| `judge_llm` | LLM-as-a-Judge | Modelo LLM independiente para evaluar la calidad semántica del resultado consolidado. |
+| `jev_laya` | Integración de Jev | Laya se utiliza en las funcionalidades de Jev Choice y Jev Score, mediante la integración específica de Jev. |
+
+`agents_llm` y `judge_llm` son configuraciones lógicas separadas. Esto permite seleccionar y configurar cada función de manera independiente, aunque finalmente podrían utilizar modelos de la misma familia o incluso del mismo proveedor. No se ha decidido todavía el proveedor, la familia ni la versión concreta de ninguno de los dos LLM convencionales.
+
+Se priorizarán alternativas open source siempre que sea posible y que cumplan los requisitos de calidad, capacidad, rendimiento y seguridad. Esta preferencia busca reducir el coste de inferencia y aumentar el control sobre los datos procesados. La elección entre inferencia local y un servicio alojado deberá considerar el coste total de operación, la infraestructura necesaria, la latencia, la escalabilidad, la licencia y las garantías de privacidad. La disponibilidad de los pesos de un modelo no se considerará por sí sola prueba suficiente de que su licencia sea open source.
+
+La integración de Jev y el uso de Laya se mantienen separados de la selección de los LLM convencionales. No se presupone que Laya sea el proveedor general de inferencia del sistema ni que pueda reemplazarse directamente por uno de los modelos seleccionados para los agentes o el juez.
+
+La selección técnica y la comparación de alternativas se desarrollarán en un documento específico sobre inferencia y modelos LLM.
+
 ## 2. LangGraph Orchestrator
 
 ### Responsabilidades
