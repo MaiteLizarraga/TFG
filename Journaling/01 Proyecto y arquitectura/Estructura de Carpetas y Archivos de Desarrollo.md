@@ -107,8 +107,9 @@ TFG-Odoo-Agentic-AI/
 │   │   │   ├── server.py
 │   │   │   ├── tools.py
 │   │   │   └── schemas.py
-│   │   └── jev/
+│   │   └── decision_engine/
 │   │       ├── client.py
+│   │       ├── laya.py
 │   │       ├── choice.py
 │   │       ├── score.py
 │   │       └── schemas.py
@@ -246,17 +247,16 @@ Sus resultados deberán ajustarse a contratos compartidos y distinguir hechos, e
 
 Esta capa será responsable de configurar y proporcionar los modelos utilizados directamente por el sistema. Se incorpora como módulo de primer nivel porque los LLM se utilizan en distintos componentes y no deben quedar acoplados a la implementación de cada agente o evaluador.
 
-La POC contempla **tres configuraciones de modelo diferenciadas**:
+La POC contempla **dos configuraciones de LLM diferenciadas**:
 
 | Identificador lógico | Modelo asignado | Consumidor | Función |
 |---|---|---|---|
-| `agents_llm` | LLM normal para agentes | Los cuatro agentes especializados | Investigar, interpretar la información recuperada y producir resultados estructurados. |
-| `judge_llm` | LLM normal para el juez | LLM-as-a-Judge | Evaluar la calidad semántica de `IncidentAnalysis` y de las propuestas según los criterios definidos. |
-| `jev_laya` | Laya | Integración de Jev | Dar soporte a las funcionalidades de Jev Choice y Jev Score mediante la integración correspondiente. |
+| `agents_llm` | LLM para agentes | Los cuatro agentes especializados | Investigar, interpretar la información recuperada y producir resultados estructurados. |
+| `judge_llm` | LLM para el juez | LLM-as-a-Judge | Evaluar la calidad semántica de `IncidentAnalysis` y de las propuestas según los criterios definidos. |
 
-Los dos LLM normales son asignaciones funcionales distintas: no se presupone que utilicen el mismo proveedor, modelo, parámetros o credenciales. Tampoco se presupone que sean necesariamente modelos de proveedores diferentes. La selección concreta de proveedor, familia, versión y parámetros queda pendiente.
+Los dos LLM son asignaciones funcionales distintas: no se presupone que utilicen el mismo proveedor, modelo, parámetros o credenciales. Tampoco se presupone que sean necesariamente modelos de proveedores diferentes. La selección concreta de proveedor, familia, versión y parámetros queda pendiente.
 
-Laya se identifica como el modelo destinado a Jev. La integración con Jev se mantiene encapsulada en `integrations/jev/`; no se tratará a Laya como si fuera simplemente otro cliente genérico de los agentes o del juez. Deben respetarse la interfaz y los requisitos reales de Jev.
+El motor de decisión se mantiene separado de estas dos configuraciones. Jev es el servicio comercial de TypeSafe AI y Laya es una alternativa open source independiente, publicada bajo licencia Apache 2.0, que ofrece operaciones equivalentes a Choice y Score y una interfaz compatible con el contrato `/v1/systemone`. Laya no es un LLM generativo ni una versión del propio Jev con pesos abiertos. Se considera la primera candidata open source para la POC, pero deberá compararse con Jev y con otras alternativas mediante pruebas propias. La integración se encapsulará en `integrations/decision_engine/`.
 
 #### 4.4.1. Archivos previstos
 
@@ -293,7 +293,7 @@ La preferencia no implica que la inferencia local sea siempre más barata. Deben
 
 La selección se realizará atendiendo, al menos, a la calidad de las respuestas, capacidad de seguir instrucciones, uso de herramientas y salida estructurada, contexto disponible, latencia, consumo de tokens, coste total de operación, requisitos de hardware, licencia, madurez del ecosistema y garantías de privacidad. Cuando una alternativa abierta no alcance el nivel requerido o no sea viable para la POC, podrá utilizarse un servicio propietario, justificando la excepción.
 
-Esta preferencia se aplicará principalmente a `agents_llm` y `judge_llm`. La integración de Jev con Laya se tratará de forma separada, ya que depende de la arquitectura y de las condiciones de acceso que proporcione Jev. No se presupone que Laya pueda sustituirse por un modelo abierto ni que sea equivalente a un proveedor general de inferencia.
+Esta preferencia se aplicará a la selección de `agents_llm` y `judge_llm`. El motor de decisión se evaluará por separado, comparando Laya con Jev y con otras alternativas open source. No se tratará como un proveedor general de inferencia ni como un LLM generativo. La comparación deberá considerar, entre otros aspectos, la calidad de Choice y Score, la calibración, el rendimiento en español, la estabilidad y los requisitos de despliegue.
 
 ### 4.5. `integrations/` — Integraciones externas
 
@@ -319,16 +319,17 @@ MCP expondrá operaciones de negocio controladas y de solo lectura. Las herramie
 
 La ubicación de cliente y servidor en un mismo repositorio es una decisión de organización del código; no implica que deban ejecutarse en el mismo proceso. El transporte y despliegue definitivos están pendientes.
 
-#### 4.5.3. `integrations/jev/`
+#### 4.5.3. `integrations/decision_engine/`
 
-- `client.py`: encapsulación de la interfaz real de Jev.
-- `choice.py`: operación de clasificación preliminar mediante Jev Choice.
-- `score.py`: operación de estimación probabilística mediante Jev Score.
-- `schemas.py`: contratos de entrada y salida de la integración.
+- `client.py`: interfaz común para invocar el motor de decisión seleccionado.
+- `laya.py`: adaptador de Laya, incluida su configuración y mecanismo de ejecución.
+- `choice.py`: operación de clasificación preliminar.
+- `score.py`: operación de estimación probabilística.
+- `schemas.py`: contratos de entrada y salida del motor de decisión.
 
-Esta integración utilizará Laya para las funcionalidades de Jev, según la configuración y el mecanismo que proporcione la propia plataforma. La capa de orquestación invocará las operaciones de Jev a través de esta interfaz, sin acoplarse a detalles internos del servicio.
+La primera implementación candidata será Laya. La capa de orquestación invocará Choice y Score a través de esta interfaz, sin acoplarse a Laya ni al contrato específico de Jev. Esta separación permitirá comparar o sustituir el motor sin modificar la lógica de coordinación.
 
-La integración real, sus credenciales, SDK o API, formatos de petición y respuesta y configuración de Laya deben verificarse antes de cerrar estos archivos.
+La integración deberá verificar la compatibilidad real del contrato `/v1/systemone`, el mecanismo de autenticación, los formatos de petición y respuesta, las versiones del SDK y las opciones de ejecución local. Si se incorpora Jev como referencia comercial, podrá añadirse un adaptador específico sin cambiar la interfaz funcional.
 
 ### 4.6. `harness/` — Infraestructura común de ejecución de agentes
 
@@ -428,7 +429,7 @@ OpenTelemetry se utilizará para observar la ejecución y relacionar operaciones
 
 La configuración diferenciará entornos y responsabilidades. No se incluirán credenciales reales en el repositorio. El archivo `.env.example` documentará los nombres de las variables necesarias con valores ficticios o vacíos.
 
-La configuración de los tres modelos lógicos deberá permitir identificar de forma inequívoca qué modelo se utiliza para los agentes, cuál para el juez y qué configuración de Laya utiliza Jev.
+La configuración deberá permitir identificar de forma inequívoca los dos LLM (`agents_llm` y `judge_llm`) y el motor de decisión seleccionado (Laya u otra alternativa).
 
 ### 4.13. `frontend/streamlit_app/` — Interfaz de usuario
 
@@ -469,9 +470,9 @@ En la raíz:
 - `docker-compose.yml`: definición de los servicios que se decida ejecutar mediante Docker Compose.
 - `README.md`: instrucciones de instalación, configuración, ejecución y pruebas.
 
-## 5. Distribución de los tres modelos
+## 5. Distribución de los modelos y del motor de decisión
 
-La aplicación utilizará tres configuraciones lógicas de modelo, con responsabilidades diferenciadas.
+La aplicación utilizará dos configuraciones lógicas de LLM y un motor de decisión independiente, con responsabilidades diferenciadas.
 
 ### 5.1. LLM de los agentes
 
@@ -490,16 +491,14 @@ Un segundo LLM normal, configurado como `judge_llm`, se utilizará exclusivament
 
 La separación permite seleccionar y evaluar el modelo del juez de forma independiente, sin asumir que debe ser el mismo que genera los análisis. También facilita registrar qué modelo ha producido una investigación y cuál la ha evaluado.
 
-### 5.3. Laya para Jev
+### 5.3. Motor de decisión: Laya como alternativa open source a Jev
 
-La integración con Jev utilizará Laya para las operaciones de Jev Choice y Jev Score.
-
-La aplicación no debe tratar estas operaciones como llamadas genéricas de los agentes o del juez. Se encapsularán en `integrations/jev/`, manteniendo separados:
+La primera candidata será Laya, una implementación open source independiente de Jev que ofrece operaciones equivalentes a Choice y Score. La aplicación no debe tratar estas operaciones como llamadas genéricas de los agentes o del juez. Se encapsularán en `integrations/decision_engine/`, manteniendo separados:
 
 - La clasificación preliminar de complejidad mediante Choice.
 - Las estimaciones probabilísticas de consecuencias mediante Score.
 
-La forma concreta de configurar, invocar y autenticar Laya dependerá de la interfaz real de Jev y de su documentación técnica.
+La configuración, invocación y autenticación dependerán de la versión y modalidad de despliegue de Laya. La compatibilidad con el contrato HTTP de Jev deberá comprobarse con pruebas de integración.
 
 ### 5.4. Configuración y trazabilidad de modelos
 
@@ -523,14 +522,14 @@ El flujo lógico previsto es:
 2. Odoo envía un evento al endpoint de FastAPI.
 3. FastAPI autentica y valida la petición, comprueba los datos del contrato y gestiona su identificación.
 4. La aplicación inicia la investigación mediante el flujo de LangGraph.
-5. El orquestador inicializa el estado y puede solicitar la clasificación preliminar a Jev Choice a través de `integrations/jev/`, utilizando Laya.
+5. El orquestador inicializa el estado y puede solicitar la clasificación preliminar a Jev Choice a través de `integrations/decision_engine/`, utilizando el motor de decisión seleccionado (inicialmente, Laya).
 6. El orquestador determina qué agentes deben participar y crea sus tareas.
 7. El Harness prepara y controla la ejecución de cada agente.
 8. Los agentes utilizan `agents_llm` y solicitan información mediante las herramientas MCP autorizadas.
 9. El servidor MCP valida la operación y utiliza OdooAPIClient para consultar Odoo mediante JSON-2.
 10. Los resultados se validan, se incorporan al estado y se consolidan en el orquestador.
 11. Si hacen falta datos adicionales, LangGraph puede iniciar nuevas consultas dentro de los límites definidos.
-12. Cuando corresponde, el orquestador solicita estimaciones a Jev Score mediante Laya.
+12. Cuando corresponde, el orquestador solicita estimaciones a Jev Score mediante el motor de decisión seleccionado (inicialmente, Laya).
 13. El orquestador construye el resultado `IncidentAnalysis`.
 14. El LLM-as-a-Judge evalúa el resultado utilizando `judge_llm`.
 15. El optimizador matemático evalúa las propuestas que puedan formalizarse.
@@ -553,7 +552,7 @@ Como orientación inicial:
 | MCP | Servidor lógico separado; su despliegue como proceso independiente dependerá del transporte y de las necesidades de aislamiento. |
 | Integración Odoo | Biblioteca/cliente utilizado por las herramientas MCP. |
 | LLMs | Clientes y configuración compartidos por los componentes consumidores; no requieren un servicio propio en la POC. |
-| Jev | Integración con el servicio o plataforma correspondiente. |
+| Motor de decisión | Integración de Laya u otra implementación seleccionada; Jev puede mantenerse como referencia comercial de comparación. |
 | Evaluadores | Módulos ejecutados después de la consolidación de `IncidentAnalysis`. |
 | Streamlit | Proceso de interfaz independiente del backend de investigación. |
 | Persistencia agentic | Servicio o recurso de almacenamiento por seleccionar. |
@@ -569,7 +568,7 @@ Como criterio general:
 - `orchestration/` coordina agentes y servicios de dominio.
 - `agents/` utiliza la capa `llms/` y las herramientas autorizadas.
 - Las herramientas MCP utilizan `integrations/odoo/` para consultar el ERP.
-- `integrations/jev/` encapsula Choice y Score y su relación con Laya.
+- `integrations/decision_engine/` encapsula Choice y Score y los adaptadores de los motores comparados.
 - `evaluation/judge/` utiliza la configuración `judge_llm`.
 - `evaluation/optimization/` utiliza el modelo matemático y sus restricciones, no un LLM para decidir la viabilidad.
 - `domain/` proporciona contratos compartidos.
@@ -587,8 +586,8 @@ Se evitarán dependencias circulares y accesos directos desde la interfaz a los 
 - Se adopta la organización modular descrita en este documento como estructura objetivo.
 - Se separan API, orquestación, agentes, LLMs, integraciones, Harness, Guardrails, evaluación, dominio, persistencia, observabilidad, configuración e interfaz.
 - Se mantienen cuatro agentes especializados: Compras, Inventario, Fabricación y Ventas.
-- Se contemplan tres configuraciones de modelo: un LLM normal para los agentes, otro LLM normal para el juez y Laya para Jev.
-- Jev se encapsula en una integración específica para Choice y Score.
+- Se contemplan dos configuraciones de LLM (`agents_llm` y `judge_llm`) y un motor de decisión independiente, con Laya como primera candidata open source.
+- El motor de decisión se encapsula en una integración específica para Choice y Score.
 - El acceso a Odoo se realiza mediante JSON-2 y el ORM, sin acceso directo desde los agentes a PostgreSQL.
 - Los agentes no se comunican directamente entre sí.
 - Los evaluadores se ejecutan después de construir `IncidentAnalysis` y no modifican las recomendaciones.
@@ -624,8 +623,8 @@ Se evitarán dependencias circulares y accesos directos desde la interfaz a los 
 13. ¿Qué proveedor, familia y versión se utilizarán para `agents_llm`?
 14. ¿Qué proveedor, familia y versión se utilizarán para `judge_llm`?
 15. ¿Qué parámetros de generación tendrá cada configuración?
-16. ¿Cuál es la interfaz real de integración de Jev y cómo se configura e invoca Laya?
-17. ¿Qué contratos de entrada y salida, autenticación, límites y errores aplican a Jev Choice y Jev Score?
+16. ¿Cómo se configura e invoca Laya en la modalidad seleccionada y qué compatibilidad real ofrece con el contrato de Jev?
+17. ¿Qué contratos de entrada y salida, autenticación, límites y errores aplican a Choice y Score en Laya y, si se compara, en Jev?
 18. ¿Qué metadatos de modelo y consumo estarán disponibles para registrar y comparar las ejecuciones?
 
 #### MCP y Odoo
@@ -655,6 +654,6 @@ Se evitarán dependencias circulares y accesos directos desde la interfaz a los 
 
 La estructura se materializará progresivamente. No se crearán todos los directorios y archivos como elementos vacíos ni se dará por implementada una responsabilidad por el mero hecho de aparecer en este documento.
 
-El orden de implementación deberá seguir las dependencias entre contratos, integraciones y flujo de ejecución. En particular, conviene concretar primero los contratos del evento, del estado y de `IncidentAnalysis`, así como las interfaces de Odoo, MCP y Jev, antes de desarrollar en profundidad los agentes.
+El orden de implementación deberá seguir las dependencias entre contratos, integraciones y flujo de ejecución. En particular, conviene concretar primero los contratos del evento, del estado y de `IncidentAnalysis`, así como las interfaces de Odoo, MCP y del motor de decisión, antes de desarrollar en profundidad los agentes.
 
 La estructura podrá revisarse durante la implementación siempre que se mantengan las separaciones de responsabilidad y las decisiones arquitectónicas acordadas. Cualquier cambio relevante deberá reflejarse también en el análisis técnico y en los diagramas correspondientes.
