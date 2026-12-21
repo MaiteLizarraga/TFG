@@ -307,7 +307,6 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Mantener separada la documentación del TFG del entorno de ejecución. | [x] | [x] | [ ] | [ ] |
 | Crear y mantener documentación de entorno, módulos, API, inventario de esquema, arquitectura, escenario, integración y evaluación. | [x] | [x] | [ ] | [ ] |
 | Crear el documento [[Plataformas para desplegar y consumir modelos LLM]], con panorama de mercado, comparativa de proveedores y criterios de selección. | [x] | [x] | [ ] | [ ] |
-| Actualizar el MOC de Integración agéntica para enlazar el documento de plataformas de inferencia. | [x] | [x] | [ ] | [ ] |
 | Ampliar el documento [[Observabilidad del sistema agentic]] con métricas operativas de inferencia y límites de OpenTelemetry. | [x] | [x] | [ ] | [ ] |
 | Definir las ocho fases generales de ejecución del proyecto. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Completar fechas, duración y secuencia temporal del cronograma Gantt. | [ ] | [ ] | [ ] | [ ] |
