@@ -23,6 +23,7 @@ tags:
 - [[Persistencia de IncidentAnalysis]]
 - [[Observabilidad del sistema agentic]]
 - [[Inferencia y selección de modelos LLM]] — configuraciones de modelos, criterios de selección, despliegue, privacidad y coste de inferencia.
+- [[Plataformas para desplegar y consumir modelos LLM]] — comparativa de hyperscalers, proveedores especializados, gateways, agregadores y runtimes de serving.
 
 ## Implementación
 - [[Roadmap de integración]]
