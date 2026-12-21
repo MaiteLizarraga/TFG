@@ -282,6 +282,19 @@ La estructura concreta de clientes dependerá de las librerías y proveedores se
 
 No se prevé guardar Chain of Thought. Se conservarán los resultados, consultas, evidencias y justificaciones que formen parte del resultado funcional y de la trazabilidad definida.
 
+#### 4.4.3. Preferencia por modelos y tecnologías open source
+
+Como criterio de selección, se priorizarán modelos y tecnologías open source siempre que exista una alternativa que cumpla los requisitos funcionales, técnicos y de calidad de la POC. Esta preferencia responde principalmente a dos objetivos:
+
+- **Reducir el coste de inferencia:** poder ejecutar modelos en infraestructura propia o en entornos controlados, comparar distintas opciones y evitar depender exclusivamente de APIs comerciales cuyo coste crece con el volumen de tokens y llamadas.
+- **Aumentar el control sobre los datos:** limitar la exposición de consultas, evidencias y datos operativos a proveedores externos, y poder decidir dónde se procesan y almacenan las entradas y salidas de los modelos.
+
+La preferencia no implica que la inferencia local sea siempre más barata. Deben considerarse el hardware necesario, la utilización de GPU, el consumo energético, el mantenimiento, la escalabilidad y el coste de operación. Tampoco se asumirá que un modelo con pesos disponibles es automáticamente open source en sentido estricto: habrá que revisar la licencia, las condiciones de uso y las restricciones de redistribución o explotación.
+
+La selección se realizará atendiendo, al menos, a la calidad de las respuestas, capacidad de seguir instrucciones, uso de herramientas y salida estructurada, contexto disponible, latencia, consumo de tokens, coste total de operación, requisitos de hardware, licencia, madurez del ecosistema y garantías de privacidad. Cuando una alternativa abierta no alcance el nivel requerido o no sea viable para la POC, podrá utilizarse un servicio propietario, justificando la excepción.
+
+Esta preferencia se aplicará principalmente a `agents_llm` y `judge_llm`. La integración de Jev con Laya se tratará de forma separada, ya que depende de la arquitectura y de las condiciones de acceso que proporcione Jev. No se presupone que Laya pueda sustituirse por un modelo abierto ni que sea equivalente a un proveedor general de inferencia.
+
 ### 4.5. `integrations/` — Integraciones externas
 
 Agrupará las interfaces con sistemas y servicios externos. Cada integración encapsula el protocolo y los detalles propios del sistema al que se conecta.
