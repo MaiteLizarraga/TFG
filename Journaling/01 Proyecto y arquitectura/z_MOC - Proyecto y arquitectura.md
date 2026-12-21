@@ -18,6 +18,7 @@ Este índice reúne la documentación principal del contexto, las decisiones de 
 - [[Decisiones arquitectónicas del sistema]] — decisiones registradas y arquitectura objetivo.
 - [[Diseño de orquestación, Jev, agentes y evaluación]] — visión global de la orquestación, Jev, agentes, MCP, observabilidad y evaluación.
 - [[Funcionamiento del orquestador con LangGraph]] — estado, nodos, routing, ciclos, ejecución paralela, consolidación y gestión de errores.
+- [[Stack tecnológico propuesto]] — lenguajes, frameworks, librerías, servicios y herramientas previstos para desarrollar y ejecutar la POC.
 
 ## Evaluación
 - [[Escenarios de evaluación - cinco niveles de complejidad]] — incidencia de referencia, cinco niveles, progresión y condiciones para construir el ground truth.
