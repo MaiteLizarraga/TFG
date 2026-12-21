@@ -17,46 +17,25 @@ Este índice reúne la documentación principal del contexto, las decisiones de 
 
 ## Decisiones y arquitectura
 
-- [[Decisiones arquitectónicas del sistema]] — decisiones registradas, arquitectura objetivo, componentes y flujo general.
-- [[Diseño de orquestación, Jev, agentes y evaluación]] — orquestador, Jev, agentes, MCP, OdooAPIClient, OpenTelemetry, KPI y supervisión humana.
+- [[Decisiones arquitectónicas del sistema]] — decisiones registradas y arquitectura objetivo.
+- [[Diseño de orquestación, Jev, agentes y evaluación]] — visión global de la orquestación, Jev, agentes, MCP, observabilidad y evaluación.
+- [[Funcionamiento del orquestador con LangGraph]] — estado, nodos, routing, ciclos, ejecución paralela, consolidación y gestión de errores.
 
 ## Evaluación
 
 - [[Escenarios de evaluación - cinco niveles de complejidad]] — incidencia de referencia, cinco niveles, progresión y condiciones para construir el ground truth.
 
-## Principios y documentación técnica relacionada
+## Documentación técnica relacionada
 
+- [[API JSON-2 de Odoo]]
 - [[ORM de Odoo y PostgreSQL]]
 - [[MCP como capa semántica y controlada]]
-- [[Human-in-the-loop y rol del FDE]]
 - [[Agentes especializados]]
+- [[Human-in-the-loop y rol del FDE]]
 - [[Observabilidad del sistema agentic]]
 - [[Persistencia de IncidentAnalysis]]
 - [[Dependencias de módulos Odoo y datos de negocio]]
-- [[API JSON-2 de Odoo]]
 - [[Roadmap de integración]]
 
-## Flujo general
-
-```text
-Usuario / evento en Odoo
-        ↓
-Regla de automatización / webhook
-        ↓
-FastAPI / LangGraph
-        ↓
-Orchestrator
-        ↓
-Agentes especializados
-        ↓
-Herramientas semánticas MCP
-        ↓
-Odoo JSON-2 API → ORM → PostgreSQL
-        ↓
-Consolidación de evidencias y propuestas
-        ↓
-Streamlit → revisión humana
-```
-
 > [!note] Estado
-> La arquitectura anterior es el diseño objetivo documentado. No implica que todos sus componentes estén implementados.
+> La arquitectura documentada es el diseño objetivo. No implica que todos sus componentes estén implementados.
