@@ -120,6 +120,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir el uso de fechas de caducidad para los productos y lotes, aprovechando la funcionalidad de `product_expiry`. | [x] | [ ] | [ ] | [ ] |
 | Instalar y verificar el módulo `product_expiry` en el entorno de Odoo. | [x] | [x] | [ ] | [ ] |
 | Definir cinco niveles de complejidad creciente dentro del mismo tipo de incidencia. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Confirmar las denominaciones y los criterios exactos de los cinco niveles, manteniendo diferenciadas la complejidad de investigación y la gravedad de la incidencia. | [ ] | [ ] | [ ] | [ ] |
 | Nivel 1: investigación localizada en Compras e Inventario. | [x] | [ ] | [ ] | [ ] |
 | Nivel 2: disponibilidad efectiva, reservas, movimientos, ubicaciones, lotes y caducidades. | [x] | [ ] | [ ] | [ ] |
 | Nivel 3: necesidades de componentes y órdenes de fabricación afectadas. | [x] | [ ] | [ ] | [ ] |
@@ -184,7 +185,8 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir MCP como capa semántica y controlada entre los agentes y la API JSON-2. | [x] | [ ] | [ ] | [ ] |
 | Definir el cliente común `OdooAPIClient` para centralizar las llamadas a la API JSON-2. | [x] | [ ] | [ ] | [ ] |
 | Definir un catálogo inicial de herramientas de consulta por dominio funcional. | [x] | [ ] | [ ] | [ ] |
-| 🟠 Concretar los contratos de entrada y salida, validación de parámetros, modelos, campos, filtros, límites de resultados, errores, autorización y permisos de cada herramienta MCP; garantizar la separación entre herramientas de solo lectura y cualquier operación de escritura. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Contrastar el catálogo de herramientas MCP con los modelos, campos y relaciones reales de Odoo 19 y decidir qué herramientas serán compartidas o específicas de cada agente. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Concretar los contratos de entrada y salida, validación de parámetros, modelos, campos, filtros, límites de resultados, errores y autorización por agente; garantizar que el catálogo expuesto sea de solo lectura y no incluya operaciones de escritura. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Seleccionar el SDK, transporte y modo de despliegue del servidor MCP, y definir la estrategia de versionado de los contratos de sus herramientas. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar el servidor/capa MCP y las herramientas de consulta de Odoo. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y probar `OdooAPIClient`. | [ ] | [ ] | [ ] | [ ] |
