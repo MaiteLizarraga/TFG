@@ -145,6 +145,65 @@ Para cada alternativa se documentarán, como mínimo:
 
 Se distinguirá entre modelos con pesos abiertos y modelos cuya licencia permita considerarlos open source en sentido estricto. La clasificación deberá basarse en la licencia y no únicamente en la disponibilidad de descarga.
 
+### 6.2. Benchmark preliminar de LLM generativos (diciembre de 2026)
+
+Se ha realizado una primera comparación documental de modelos disponibles mediante API, priorizando la relación entre coste, capacidades para tareas agénticas y adecuación a las funciones de la POC. No es todavía un benchmark empírico ejecutado con el escenario de sushi: los precios y las capacidades se han obtenido de la documentación pública de los proveedores y deberán comprobarse de nuevo antes de contratar o desplegar los modelos.
+
+#### Criterio de comparación de precios
+
+Los precios se expresan en USD por millón de tokens, sin impuestos, y corresponden a las tarifas estándar publicadas. Para facilitar una comparación orientativa se calcula un coste combinado suponiendo un 75 % de tokens de entrada y un 25 % de salida:
+
+\[
+C_{combinado}=0,75\times C_{entrada}+0,25\times C_{salida}
+\]
+
+Esta proporción es una hipótesis de comparación, no una estimación del consumo real de la POC. El coste efectivo dependerá de la longitud de los prompts, las respuestas, el contexto reutilizado, la caché, los reintentos y el número de llamadas por incidencia.
+
+| Modelo | Entrada ($/1M) | Salida ($/1M) | Coste combinado ($/1M) | Modalidad y observaciones |
+|---|---:|---:|---:|---|
+| Mistral 5 Nano | 0,105 | 0,30 | **0,154** | API y pesos abiertos. Diseñado para tareas agénticas de alto volumen y sensibles a latencia/coste. Licencia Mistral Ecosystem Open Weight License; no debe etiquetarse automáticamente como open source en sentido estricto. |
+| GPT-6 Luna | 0,10 | 0,50 | **0,200** | API propietaria. Modelo eficiente para tareas focalizadas y de alto volumen; admite function calling y Responses API. |
+| Claude Haiku 5.5 | 0,10 | 0,50 | **0,200** | API propietaria. Opción económica de Anthropic para tareas rápidas; permite comparar calidad y uso de herramientas frente a los modelos de menor coste. |
+| DeepSeek V4.1 Flash | 0,15 | 0,60 | **0,263** | API. Contexto de 1M, JSON Output y Tool Calls. La tarifa de entrada varía según caché y franja horaria; la tabla utiliza la tarifa de entrada sin caché en hora punta. |
+| Mistral 5 Flash | 0,21 | 0,60 | **0,308** | API y pesos abiertos bajo la licencia Mistral Ecosystem Open Weight License. Variante de mayor capacidad que Nano, orientada a tareas agénticas y de programación. |
+| DeepSeek V4.1 Pro | 0,66 | 1,98 | **0,990** | API. Alternativa de mayor capacidad dentro de la familia DeepSeek; admite JSON Output y Tool Calls. |
+| GPT-6.1 Terra | 1,00 | 5,00 | **2,000** | API propietaria. Candidato de mayor capacidad para tareas complejas y para evaluar si un modelo más potente mejora el resultado. |
+| Gemini 4 Hydrogen | 1,50 | 7,50 | **3,000** | API propietaria. Alternativa de Google para comparar calidad, contexto y coste en tareas complejas. |
+| Claude Sonnet 5.5 | 2,00 | 10,00 | **4,000** | API propietaria. Candidato de gama alta para evaluar tareas agénticas y como posible juez cuando la calidad adicional justifique el coste. |
+
+Fuentes de precios y capacidades: [OpenAI API Pricing](https://developers.openai.com/api/docs/pricing), [GPT-6 Luna](https://developers.openai.com/api/docs/models/gpt-6-luna), [Anthropic Pricing](https://claude.com/pricing), [Google Cloud Model Garden Pricing](https://cloud.google.com/model-garden/pricing), [DeepSeek Models & Pricing](https://api-docs.deepseek.com/quick_start/pricing/) y [Mistral Pricing](https://docs.mistral.ai/inference/pricing/). La disponibilidad y las tarifas pueden cambiar; se deberán consultar las páginas oficiales antes de tomar una decisión.
+
+#### Lectura inicial y candidatos por función
+
+**Para `agents_llm`**, interesa priorizar modelos con buen seguimiento de instrucciones, llamadas a herramientas fiables, salidas estructuradas y coste reducido, porque los cuatro agentes pueden generar varias llamadas durante una investigación. La primera lista de comparación sería:
+
+1. **Mistral 5 Nano:** candidato inicial por coste, orientación agéntica y disponibilidad de pesos. Es importante validar la calidad real en español y el rendimiento de tool calling; la licencia de pesos es propia de Mistral y no equivale a Apache 2.0.
+2. **DeepSeek V4.1 Flash:** candidato API de bajo coste, con contexto amplio y soporte explícito de JSON y herramientas. La variación de tarifas por caché y franja horaria debe incorporarse al cálculo económico.
+3. **GPT-6 Luna:** referencia propietaria de bajo coste para contrastar calidad, estabilidad y facilidad de integración.
+4. **Claude Haiku 5.5:** segunda referencia propietaria económica, útil para comprobar si ofrece una mejora apreciable en el uso de herramientas y la calidad de las investigaciones.
+5. **Mistral 5 Flash:** alternativa de mayor capacidad dentro de la opción de pesos abiertos, si Nano no alcanza la calidad necesaria.
+
+**Para `judge_llm`**, no conviene seleccionar automáticamente el modelo más barato. El juez debe detectar omisiones, contradicciones y conclusiones no respaldadas, por lo que interesa comparar modelos de mayor capacidad y comprobar su consistencia. La lista inicial sería:
+
+1. **DeepSeek V4.1 Pro:** punto de partida por coste combinado moderado y soporte de salidas estructuradas.
+2. **GPT-6.1 Terra:** referencia de mayor capacidad y coste intermedio frente a los modelos de gama alta.
+3. **Claude Sonnet 5.5:** referencia premium para comprobar si aporta una mejora significativa en la evaluación semántica.
+4. **GPT-6 Luna o Claude Haiku 5.5:** modelos económicos de control para medir cuánto se pierde al reducir el coste del juez.
+
+Estas listas son candidatas para probar, no una clasificación definitiva de calidad. Los precios no permiten deducir por sí solos la capacidad de razonamiento ni la precisión de las evaluaciones.
+
+#### Consideraciones sobre despliegue con pesos abiertos
+
+Mistral 5 Nano y Mistral 5 Flash se ofrecen tanto mediante API como con pesos abiertos. La licencia publicada es Mistral Ecosystem Open Weight License, por lo que se debe revisar su texto y no describirlos sin matices como software open source. El coste de ejecutar los pesos en infraestructura propia no es comparable directamente con el coste por tokens de una API: requiere conocer el hardware disponible, la cuantización, el rendimiento, la concurrencia y el coste de operación.
+
+Para esta POC, la comparación inicial puede realizarse con APIs para aislar la calidad del modelo y simplificar la puesta en marcha. En una segunda fase se podrá evaluar el despliegue propio de los modelos con pesos abiertos si la reducción de coste o el control de datos justifican la infraestructura.
+
+#### Conclusión provisional
+
+Como punto de partida, se propone probar **Mistral 5 Nano y DeepSeek V4.1 Flash para los agentes**, junto con **GPT-6 Luna y Claude Haiku 5.5 como referencias propietarias de bajo coste**. Para el juez, se propone comparar **DeepSeek V4.1 Pro, GPT-6.1 Terra y Claude Sonnet 5.5**, manteniendo un modelo económico como control.
+
+No se selecciona todavía ningún modelo. La decisión dependerá de las pruebas con las mismas incidencias, prompts, herramientas y esquemas de salida. Se compararán calidad de investigación, precisión de tool calling, validez estructurada, calidad del español, latencia, tokens consumidos y coste por incidencia. Para el juez se añadirá la concordancia con una evaluación humana de referencia y la capacidad de identificar errores y omisiones conocidos.
+
 ## 7. Frameworks y servicios de inferencia
 
 La elección del modelo debe separarse de la elección de la tecnología que lo sirve. Se investigarán herramientas y servicios para desplegar modelos y exponerlos a través de interfaces compatibles con la aplicación.
