@@ -33,7 +33,7 @@ Estas son decisiones de diseño del proyecto. Si se incorporan a la memoria acad
 
 ## 3. Arquitectura objetivo
 
-La arquitectura prevista conecta Odoo con una capa de integración y orquestación, que coordina agentes especializados. Estos acceden a las capacidades del ERP mediante herramientas MCP y la API JSON-2, que utiliza el ORM de Odoo para operar sobre la base de datos.
+La arquitectura conecta Odoo con una capa de integración y orquestación que coordina agentes especializados. Estos acceden a las capacidades del ERP mediante herramientas MCP y la API JSON-2, que utiliza el ORM de Odoo para operar sobre la base de datos.
 
 ```text
 HUMAN
@@ -46,13 +46,13 @@ Webhook
   ↓
 FastAPI / LangGraph
   ↓
-Orchestrator
-  ├── Purchase Agent
-  ├── Inventory Agent
-  ├── Manufacturing Agent
-  └── Sales Agent
+Orchestrator (grafo de coordinación)
+  ├── PurchaseAgent (LLM)
+  ├── InventoryAgent (LLM)
+  ├── ManufacturingAgent (LLM)
+  └── SalesAgent (LLM)
   ↓
-MCP
+MCP / OdooAPIClient
   ↓
 Odoo JSON-2 API
   ↓
@@ -65,10 +65,11 @@ PostgreSQL
 
 - **Odoo:** sistema de información empresarial y responsable de los datos y la lógica de negocio.
 - **Automation Rule / Webhook:** mecanismo previsto para iniciar el flujo ante determinados eventos.
-- **FastAPI / LangGraph:** capa de integración y orquestación prevista.
-- **Orchestrator:** coordina el trabajo de los agentes y controla el flujo de investigación.
-- **Agentes especializados:** analizan información de las áreas funcionales correspondientes.
-- **MCP:** expone herramientas semánticas y controladas para las consultas de los agentes.
+- **FastAPI:** capa de servicio prevista para recibir el webhook y lanzar la ejecución.
+- **LangGraph:** framework utilizado para definir y ejecutar el grafo de coordinación con estado.
+- **Orchestrator:** lógica de coordinación que planifica, enruta tareas, controla iteraciones y consolida resultados. No es necesariamente otro agente LLM.
+- **Agentes especializados:** agentes basados en LLM que investigan información de sus áreas funcionales.
+- **MCP / OdooAPIClient:** capa de herramientas semánticas y cliente que encapsula el acceso a la API.
 - **JSON-2 API:** interfaz externa de acceso a Odoo.
 - **ORM:** capa interna de Odoo que aplica la lógica de negocio y accede a los datos.
 - **PostgreSQL:** persistencia de Odoo.
@@ -76,22 +77,21 @@ PostgreSQL
 
 ### Flujo de la prueba de concepto
 
-Odoo activa la investigación mediante una Automation Rule y un webhook. LangGraph coordina los agentes especializados; estos consultan la información del ERP mediante herramientas MCP y la API JSON-2/ORM. El sistema consolida evidencias, análisis y propuestas, que se presentan en Streamlit para su revisión humana.
+Odoo activa la investigación mediante una Automation Rule y un webhook. LangGraph ejecuta el flujo de coordinación; el orquestador clasifica, selecciona y coordina los agentes especializados. Estos consultan la información del ERP mediante herramientas MCP y la API JSON-2/ORM. El orquestador consolida las evidencias y genera `IncidentAnalysis`. A continuación, se ejecutan evaluadores externos —LLM-as-a-Judge y optimizador matemático— cuyos resultados se presentan separadamente en Streamlit para su revisión humana.
 
-![[img/Esquema-arquitectura-prueba-concepto.svg]]
+![[img/Arquitectura-orquestador-Jev-MCP-OpenTelemetry.svg]]
 
 ### Estado de la arquitectura
 
 Esta es la arquitectura objetivo, no una afirmación de que todos sus componentes estén implementados. El entorno Odoo/API está probado; la orquestación y los agentes forman parte de fases posteriores del desarrollo.
 
-El diseño detallado de las responsabilidades del orquestador, Jev, los agentes LLM, las herramientas MCP, OdooAPIClient y OpenTelemetry se desarrolla en [[Diseño de orquestación, Jev, agentes y evaluación]].
-
-![[img/Arquitectura-orquestador-Jev-MCP-OpenTelemetry.svg]]
+El funcionamiento detallado del grafo y las responsabilidades de sus nodos se documentan en [[Funcionamiento del orquestador con LangGraph]]. El diseño general de Jev, agentes, MCP, OdooAPIClient y evaluación se desarrolla en [[Diseño de orquestación, Jev, agentes y evaluación]].
 
 ## 4. Documentación relacionada
 
 - [[Contexto y alcance del TFG]] — objetivo, ERP, módulos y límites funcionales.
-- [[Diseño de orquestación, Jev, agentes y evaluación]] — diseño detallado de la solución.
+- [[Diseño de orquestación, Jev, agentes y evaluación]] — diseño general de la solución.
+- [[Funcionamiento del orquestador con LangGraph]] — funcionamiento detallado del grafo.
 - [[Escenarios de evaluación - cinco niveles de complejidad]] — escenarios de referencia.
 - [[ORM de Odoo y PostgreSQL]] — separación de responsabilidades en el acceso a datos.
 - [[MCP como capa semántica y controlada]] — integración de herramientas.
