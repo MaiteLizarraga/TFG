@@ -221,10 +221,11 @@ El sistema investiga, analiza, propone y aporta evaluaciones complementarias. En
 ## Enlaces relacionados
 
 - [[Decisiones arquitectónicas del sistema]]
-- [[Decisiones arquitectónicas del sistema]]
+- [[Funcionamiento del orquestador con LangGraph]]
+- [[Agentes especializados]]
 - [[MCP como capa semántica y controlada]]
-- [[Herramientas MCP previstas]]
 - [[Observabilidad del sistema agentic]]
 - [[Escenarios de evaluación - cinco niveles de complejidad]]
 - [[Persistencia de IncidentAnalysis]]
-- [[Relación entre Evaluación y HNDL]]
+- [[Evaluación]]
+- [[Relación entre Evaluación y HITL]]
