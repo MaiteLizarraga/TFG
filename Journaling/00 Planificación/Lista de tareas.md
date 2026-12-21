@@ -195,7 +195,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Implementar y probar el cliente MCP utilizado por los agentes y la adaptación de las herramientas al formato de LangGraph. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Configurar la autenticación y el control de acceso entre los clientes MCP y el servidor desplegado mediante Streamable HTTP. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Concretar los contratos de entrada y salida, validación de parámetros, modelos, campos, filtros, límites de resultados, errores y autorización por agente; garantizar que el catálogo expuesto sea de solo lectura y no incluya operaciones de escritura. | [ ] | [ ] | [ ] | [ ] |
-| Seleccionar el SDK oficial MCP para Python, Streamable HTTP como transporte y el despliegue del servidor como proceso/contendor independiente. | [x] | [x] | [ ] | [ ] |\n| Definir la estrategia de versionado y compatibilidad de los contratos de las herramientas MCP. | [ ] | [ ] | [ ] | [ ] |
+| Seleccionar el SDK oficial MCP para Python, Streamable HTTP como transporte y el despliegue del servidor como proceso/contenedor independiente. | [x] | [x] | [ ] | [ ] |\n| Definir la estrategia de versionado y compatibilidad de los contratos de las herramientas MCP. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar el servidor MCP en Python mediante el SDK oficial y desplegarlo como servicio independiente con Streamable HTTP. | [ ] | [ ] | [ ] | [ ] |\n| 🟠 Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y probar `OdooAPIClient`. | [ ] | [ ] | [ ] | [ ] |
 | Definir LangGraph como orquestador central y gestor del flujo de investigación. | [x] | [ ] | [ ] | [ ] |
