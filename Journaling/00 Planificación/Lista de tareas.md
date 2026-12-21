@@ -182,13 +182,21 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir una arquitectura complementaria a Odoo, con separación entre ERP, integración, orquestación, agentes, evaluación e interfaz. | [x] | [ ] | [ ] | [ ] |
 | Definir el flujo de activación Odoo Automation Rule → webhook → orquestador LangGraph. | [x] | [ ] | [ ] | [ ] |
 | Definir la API JSON-2 como interfaz de acceso de los agentes a Odoo mediante el ORM y los permisos del ERP. | [x] | [x] | [ ] | [ ] |
-| Definir MCP como capa semántica y controlada entre los agentes y la API JSON-2. | [x] | [ ] | [ ] | [ ] |
+| Definir MCP como capa semántica y controlada entre los agentes y la API JSON-2. | [x] | [x] | [ ] | [ ] |
 | Definir el cliente común `OdooAPIClient` para centralizar las llamadas a la API JSON-2. | [x] | [ ] | [ ] | [ ] |
-| Definir un catálogo inicial de herramientas de consulta por dominio funcional. | [x] | [ ] | [ ] | [ ] |
+| Definir un catálogo inicial de herramientas de consulta por dominio funcional. | [x] | [x] | [ ] | [ ] |
 | 🟠 Contrastar el catálogo de herramientas MCP con los modelos, campos y relaciones reales de Odoo 19 y decidir qué herramientas serán compartidas o específicas de cada agente. | [ ] | [ ] | [ ] | [ ] |
+| Definir un único servidor MCP con herramientas agrupadas por dominio funcional y subconjuntos disponibles para cada agente. | [x] | [x] | [ ] | [ ] |
+| Definir Tools como único elemento MCP de la primera versión, dejando Resources y Prompts fuera del alcance inicial. | [x] | [x] | [ ] | [ ] |
+| Definir la integración de clientes MCP con LangGraph para descubrir y adaptar las herramientas al formato utilizado por los agentes. | [x] | [x] | [ ] | [ ] |
+| Definir como criterio de autorización la combinación de filtrado de herramientas en LangGraph y validación adicional en el servidor MCP, con los permisos de Odoo como barrera adicional. | [x] | [x] | [ ] | [ ] |
+| 🟠 Concretar un mecanismo fiable de identificación del agente en cada petición MCP y evitar que pueda falsificarse desde los argumentos o instrucciones del agente. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Verificar la integración del SDK MCP con LangGraph/LangChain y fijar versiones compatibles de las dependencias. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Implementar y probar el cliente MCP utilizado por los agentes y la adaptación de las herramientas al formato de LangGraph. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Configurar la autenticación y el control de acceso entre los clientes MCP y el servidor desplegado mediante Streamable HTTP. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Concretar los contratos de entrada y salida, validación de parámetros, modelos, campos, filtros, límites de resultados, errores y autorización por agente; garantizar que el catálogo expuesto sea de solo lectura y no incluya operaciones de escritura. | [ ] | [ ] | [ ] | [ ] |
-| 🟠 Seleccionar el SDK, transporte y modo de despliegue del servidor MCP, y definir la estrategia de versionado de los contratos de sus herramientas. | [ ] | [ ] | [ ] | [ ] |
-| 🟠 Implementar el servidor/capa MCP y las herramientas de consulta de Odoo. | [ ] | [ ] | [ ] | [ ] |
+| Seleccionar el SDK oficial MCP para Python, Streamable HTTP como transporte y el despliegue del servidor como proceso/contendor independiente. | [x] | [x] | [ ] | [ ] |\n| Definir la estrategia de versionado y compatibilidad de los contratos de las herramientas MCP. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Implementar el servidor MCP en Python mediante el SDK oficial y desplegarlo como servicio independiente con Streamable HTTP. | [ ] | [ ] | [ ] | [ ] |\n| 🟠 Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y probar `OdooAPIClient`. | [ ] | [ ] | [ ] | [ ] |
 | Definir LangGraph como orquestador central y gestor del flujo de investigación. | [x] | [ ] | [ ] | [ ] |
 | Definir la arquitectura en estrella: los agentes no se comunican directamente y devuelven sus resultados al orquestador. | [x] | [ ] | [ ] | [ ] |
@@ -348,7 +356,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 6. Concretar el manifiesto del escenario y el mecanismo reproducible del trigger.
 7. Implementar la generación y carga de datos sintéticos mediante API JSON-2/ORM.
 8. Validar en Odoo productos, variantes, BoM, lotes, caducidades, compras, inventario, fabricación y ventas.
-9. Concretar el catálogo MCP, sus contratos y permisos; implementar `OdooAPIClient` y las herramientas de consulta.
+9. Cerrar el catálogo y los contratos MCP, concretar la identificación y autorización de agentes, verificar la integración MCP–LangGraph e implementar el servidor, sus clientes, `OdooAPIClient` y las herramientas de consulta.
 10. Implementar el webhook, el orquestador LangGraph y los cuatro agentes.
 11. Concretar el estado y la persistencia de `IncidentAnalysis` y decidir el uso de `agentic_db` y checkpoints.
 12. Implementar Agent Harness, guardrails y OpenTelemetry.
