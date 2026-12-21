@@ -15,6 +15,8 @@ tags:
 
 ## Objetivo y enfoque
 
+Los cinco niveles de complejidad y sus recorridos de referencia se definen en [[Escenarios de evaluación - cinco niveles de complejidad]]. La construcción de los datos sintéticos en Odoo se documenta en [[Estrategia de datos de prueba]].
+
 La evaluación del sistema no debería limitarse a comprobar si los agentes recuperan correctamente los registros de Odoo o si identifican los módulos afectados. También debe determinar si son capaces de construir un diagnóstico coherente y formular propuestas operativas que se deriven de la información investigada.
 
 El aspecto central es la relación lógica y suficientemente fundamentada entre tres elementos:
