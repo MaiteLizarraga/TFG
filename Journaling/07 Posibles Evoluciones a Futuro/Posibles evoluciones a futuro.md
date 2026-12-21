@@ -8,13 +8,14 @@ tags:
   - evaluacion/ground-truth
   - odoo/api/json-2
   - evaluacion/reglas-deterministas
+  - arquitectura/orquestacion
 ---
 
 # Posibles evoluciones a futuro
 
 Este documento recoge posibles ampliaciones de la prueba de concepto que podrían abordarse en una fase posterior. Se trata de líneas de evolución, no de funcionalidades comprometidas para el alcance inicial del TFG.
 
-## 3. Evaluador determinista independiente para la validación factual
+## 1. Evaluador determinista independiente para la validación factual
 
 ### Objetivo
 
@@ -87,8 +88,7 @@ Este componente cubriría una dimensión distinta de las otras dos vías documen
 
 La validación factual ayudaría a detectar respuestas semánticamente convincentes que, sin embargo, contienen omisiones, relaciones incorrectas o cálculos erróneos. De este modo, podría reforzar la fiabilidad de la evaluación semántica sin sustituirla.
 
-
-## 4. Evaluación individual de las respuestas de los agentes
+## 2. Evaluación individual de las respuestas de los agentes
 
 ### Objetivo
 
@@ -116,9 +116,89 @@ Esta ampliación requeriría conservar y estructurar las respuestas intermedias 
 
 Por estos motivos, queda fuera del alcance inicial de la POC. La primera versión evaluará únicamente el resultado consolidado por el orquestador, tal como se describe en [[Detalle del LLM-as-a-Judge]]. La evaluación individual de agentes se plantea como una posible evolución posterior.
 
+## 3. Evolución hacia un loop agéntico como alternativa al orquestador basado en LangGraph
+
+### Objetivo
+
+Estudiar una arquitectura alternativa en la que la coordinación de la investigación no dependa de un grafo de ejecución definido explícitamente con LangGraph, sino de un **loop agéntico**. En este enfoque, un agente coordinador utilizaría un LLM para decidir de forma iterativa qué hacer a continuación, qué información necesita, qué agente especializado debe intervenir y cuándo considera que la investigación ha finalizado.
+
+Esta alternativa supondría sustituir la lógica de routing y control explícita del orquestador actual por un proceso de planificación y decisión más dinámico, guiado por el LLM. No implicaría necesariamente eliminar los cuatro agentes especializados ni modificar la capa MCP de acceso a Odoo.
+
+### Funcionamiento propuesto
+
+El loop agéntico recibiría el evento y el contexto inicial de la incidencia. A partir de ahí, el LLM del coordinador analizaría el estado disponible y seleccionaría la siguiente acción. Esta podría consistir en consultar información, invocar uno de los agentes especializados, solicitar una investigación adicional, contrastar resultados o finalizar el análisis.
+
+El proceso se repetiría hasta alcanzar una condición de finalización o alguno de los límites establecidos:
+
+1. Recibir el evento y construir el contexto inicial de la incidencia.
+2. Analizar la información disponible y determinar qué necesita investigar.
+3. Seleccionar una acción o delegar una tarea en uno de los agentes especializados.
+4. Recibir el resultado de la acción y actualizar el estado de la investigación.
+5. Comprobar si la información es suficiente o si quedan cuestiones pendientes.
+6. Si es necesario, planificar y ejecutar otra acción; en caso contrario, consolidar el resultado en `IncidentAnalysis`.
+7. Activar los evaluadores externos y presentar los resultados para su revisión humana.
+
+El coordinador podría invocar a los mismos PurchaseAgent, InventoryAgent, ManufacturingAgent y SalesAgent. Estos continuarían investigando sus respectivos dominios y utilizando herramientas MCP para consultar Odoo. La diferencia estaría en quién decide qué agente interviene y qué tarea debe realizar a continuación: en lugar de aplicar reglas y transiciones predefinidas, esa decisión se tomaría dinámicamente mediante el LLM coordinador.
+
+### Diferencias respecto al diseño actual
+
+| Aspecto | Orquestador con LangGraph | Loop agéntico |
+|---|---|---|
+| Coordinación | Grafo de ejecución con nodos y transiciones definidos explícitamente. | Ciclo iterativo en el que el LLM selecciona la siguiente acción. |
+| Routing | Reglas y funciones de decisión, con posibilidad de incorporar decisiones LLM puntuales. | Decisión dinámica del LLM a partir del estado y los resultados obtenidos. |
+| Planificación | Plan de investigación y condiciones de routing definidos por la lógica del sistema. | El LLM puede revisar y adaptar el plan durante la ejecución. |
+| Iteraciones | Ciclos previstos en el grafo y sujetos a condiciones de parada. | El loop decide si necesita continuar, dentro de los límites configurados. |
+| Control | Mayor control explícito sobre las transiciones y el recorrido posible. | Mayor flexibilidad, pero más dependencia del comportamiento del modelo. |
+| Trazabilidad | Es posible identificar las transiciones y los nodos ejecutados. | Es necesario registrar las decisiones del LLM, las acciones y sus justificaciones. |
+
+La distinción se refiere al modelo de coordinación, no a que LangGraph y los loops agénticos sean técnicamente incompatibles. LangGraph también permite implementar ciclos con decisiones tomadas por un LLM. Por tanto, un loop agéntico podría construirse sobre LangGraph; para sustituir realmente el diseño actual habría que prescindir de su grafo explícito como mecanismo principal de coordinación y utilizar otro runtime o una implementación propia del ciclo.
+
+### Ventajas potenciales
+
+- **Mayor adaptabilidad:** el coordinador podría modificar el plan de investigación a medida que aparecen nuevos hallazgos, sin tener que definir previamente todas las rutas posibles.
+- **Routing más flexible:** podría seleccionar agentes y formular tareas en función del contexto concreto de cada incidencia, incluyendo combinaciones no previstas inicialmente.
+- **Menor necesidad de enumerar transiciones:** parte de la lógica de decisión podría expresarse mediante instrucciones y herramientas disponibles para el agente coordinador.
+- **Investigación más dinámica:** el coordinador podría profundizar en una línea de investigación cuando detecte indicios relevantes y cambiar de estrategia cuando los resultados no sean concluyentes.
+
+### Riesgos y limitaciones
+
+Esta flexibilidad también introduce riesgos que habría que controlar:
+
+- **Menor previsibilidad:** el mismo contexto podría dar lugar a secuencias de acciones diferentes entre ejecuciones.
+- **Decisiones de routing incorrectas:** el LLM podría seleccionar un agente inadecuado, omitir un área funcional relevante o asignar una tarea demasiado amplia.
+- **Ciclos innecesarios:** podría repetir consultas o investigaciones sin obtener información nueva, o no identificar correctamente cuándo debe detenerse.
+- **Mayor coste y latencia:** cada decisión del coordinador puede requerir una inferencia adicional, además de las llamadas a los agentes especializados.
+- **Control más complejo:** los límites de iteraciones, llamadas, tiempo y coste tendrían que aplicarse externamente, sin depender únicamente de que el LLM decida finalizar.
+- **Evaluación más difícil:** habría que distinguir los errores de investigación de los errores de planificación y coordinación, y analizar si las decisiones tomadas por el coordinador eran adecuadas.
+
+El loop necesitaría mantener un estado estructurado y persistente, registrar las acciones y evidencias, y disponer de condiciones de parada verificables. También debería evitar que el coordinador trate las respuestas de los agentes como hechos confirmados cuando no estén respaldadas por evidencias.
+
+### Condiciones para valorar su adopción
+
+Antes de sustituir el modelo de coordinación actual, sería necesario implementar un prototipo y compararlo con la arquitectura basada en LangGraph utilizando los mismos escenarios y datos de prueba. La comparación debería considerar, al menos:
+
+- Calidad y completitud del análisis final.
+- Capacidad para seleccionar los agentes adecuados.
+- Omisiones y redundancias en las investigaciones.
+- Número de iteraciones y llamadas a modelos y herramientas.
+- Tiempo y coste por incidencia.
+- Reproducibilidad de las ejecuciones.
+- Trazabilidad y facilidad para identificar el origen de los errores.
+
+La evaluación debería mantener separados el resultado de la investigación, la calidad de las decisiones de coordinación y el coste de ejecución. Así se podría determinar si la flexibilidad adicional del loop agéntico aporta una mejora real o si introduce una complejidad que no compensa sus beneficios.
+
+### Alcance y relación con la arquitectura inicial
+
+Esta evolución no supone que el diseño actual con LangGraph sea inadecuado ni que deba sustituirse antes de completar la POC. La coordinación explícita permite controlar mejor el routing, las condiciones de parada y los ciclos de investigación, y facilita analizar de forma separada el comportamiento de los agentes y del orquestador.
+
+El loop agéntico se plantea como una alternativa que podría estudiarse cuando la POC permita disponer de escenarios de evaluación y resultados suficientes para comparar ambos enfoques. La decisión dependería de que la adaptabilidad y autonomía adicionales mejorasen de forma demostrable la investigación sin comprometer la trazabilidad, el control de ejecución y la supervisión humana.
+
+En cualquier caso, se mantendrían las restricciones arquitectónicas del proyecto: acceso a Odoo mediante API JSON-2 y MCP, herramientas de solo lectura en el alcance previsto, evaluación externa de los resultados y supervisión humana antes de cualquier decisión con impacto operativo.
+
 ## Enlaces relacionados
 
 - [[Evaluación]]
-- [[MOC - Trazabilidad y Evaluación]]
+- [[z_MOC - Trazabilidad y Evaluación]]
 - [[Estrategia de datos de prueba]]
 - [[Diseño de orquestación, Jev, agentes y evaluación]]
+- [[Funcionamiento del orquestador con LangGraph]]
