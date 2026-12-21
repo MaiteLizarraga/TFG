@@ -221,7 +221,7 @@ Contendrá la definición del grafo y la lógica que coordina la investigación.
 
 El orquestador coordina PurchaseAgent, InventoryAgent, ManufacturingAgent y SalesAgent. Los agentes no se llaman directamente entre sí: intercambian resultados a través del estado y de los mecanismos de coordinación de LangGraph.
 
-Jev Choice aporta una clasificación preliminar, pero no sustituye el routing. El orquestador conserva la responsabilidad de decidir qué agentes participan, si pueden trabajar en paralelo y si hacen falta nuevas iteraciones.
+Choice, ejecutado inicialmente mediante Laya, aporta una clasificación preliminar, pero no sustituye el routing. El orquestador conserva la responsabilidad de decidir qué agentes participan, si pueden trabajar en paralelo y si hacen falta nuevas iteraciones.
 
 ### 4.3. `agents/` — Agentes especializados
 
@@ -449,7 +449,7 @@ Streamlit no contendrá la lógica de los agentes, el acceso directo a Odoo ni l
 ### 4.14. `tests/` — Pruebas
 
 - `unit/`: pruebas de funciones, validadores, esquemas, clientes y lógica aislada.
-- `integration/`: pruebas de comunicación con Odoo, MCP, Jev, proveedores LLM y persistencia.
+- `integration/`: pruebas de comunicación con Odoo, MCP, el motor de decisión (Laya/Jev), proveedores LLM y persistencia.
 - `functional/`: pruebas de los flujos completos de investigación y de los cinco niveles de complejidad.
 - `evaluation/`: pruebas de las rúbricas del juez y de los modelos matemáticos del optimizador.
 
@@ -522,14 +522,14 @@ El flujo lógico previsto es:
 2. Odoo envía un evento al endpoint de FastAPI.
 3. FastAPI autentica y valida la petición, comprueba los datos del contrato y gestiona su identificación.
 4. La aplicación inicia la investigación mediante el flujo de LangGraph.
-5. El orquestador inicializa el estado y puede solicitar la clasificación preliminar a Jev Choice a través de `integrations/decision_engine/`, utilizando el motor de decisión seleccionado (inicialmente, Laya).
+5. El orquestador inicializa el estado y puede solicitar la clasificación preliminar mediante Choice a través de `integrations/decision_engine/`, utilizando el motor seleccionado (inicialmente, Laya).
 6. El orquestador determina qué agentes deben participar y crea sus tareas.
 7. El Harness prepara y controla la ejecución de cada agente.
 8. Los agentes utilizan `agents_llm` y solicitan información mediante las herramientas MCP autorizadas.
 9. El servidor MCP valida la operación y utiliza OdooAPIClient para consultar Odoo mediante JSON-2.
 10. Los resultados se validan, se incorporan al estado y se consolidan en el orquestador.
 11. Si hacen falta datos adicionales, LangGraph puede iniciar nuevas consultas dentro de los límites definidos.
-12. Cuando corresponde, el orquestador solicita estimaciones a Jev Score mediante el motor de decisión seleccionado (inicialmente, Laya).
+12. Cuando corresponde, el orquestador solicita estimaciones mediante Score al motor de decisión seleccionado (inicialmente, Laya).
 13. El orquestador construye el resultado `IncidentAnalysis`.
 14. El LLM-as-a-Judge evalúa el resultado utilizando `judge_llm`.
 15. El optimizador matemático evalúa las propuestas que puedan formalizarse.
