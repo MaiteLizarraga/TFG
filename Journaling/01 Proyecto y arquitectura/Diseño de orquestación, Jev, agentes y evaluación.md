@@ -41,21 +41,20 @@ La clasificación inicial de Choice es preliminar y no sustituye la evaluación 
 
 ## 1.1. Configuración de inferencia y asignación de modelos
 
-La POC contempla tres configuraciones de inferencia diferenciadas:
+La POC contempla dos configuraciones de LLM diferenciadas:
 
 | Identificador lógico | Consumidor | Función |
 |---|---|---|
 | `agents_llm` | PurchaseAgent, InventoryAgent, ManufacturingAgent y SalesAgent | Modelo LLM compartido por los cuatro agentes para investigar sus respectivos dominios y generar resultados estructurados. |
 | `judge_llm` | LLM-as-a-Judge | Modelo LLM independiente para evaluar la calidad semántica del resultado consolidado. |
-| `jev_laya` | Integración de Jev | Laya se utiliza en las funcionalidades de Jev Choice y Jev Score, mediante la integración específica de Jev. |
 
 `agents_llm` y `judge_llm` son configuraciones lógicas separadas. Esto permite seleccionar y configurar cada función de manera independiente, aunque finalmente podrían utilizar modelos de la misma familia o incluso del mismo proveedor. No se ha decidido todavía el proveedor, la familia ni la versión concreta de ninguno de los dos LLM convencionales.
 
 Se priorizarán alternativas open source siempre que sea posible y que cumplan los requisitos de calidad, capacidad, rendimiento y seguridad. Esta preferencia busca reducir el coste de inferencia y aumentar el control sobre los datos procesados. La elección entre inferencia local y un servicio alojado deberá considerar el coste total de operación, la infraestructura necesaria, la latencia, la escalabilidad, la licencia y las garantías de privacidad. La disponibilidad de los pesos de un modelo no se considerará por sí sola prueba suficiente de que su licencia sea open source.
 
-La integración de Jev y el uso de Laya se mantienen separados de la selección de los LLM convencionales. No se presupone que Laya sea el proveedor general de inferencia del sistema ni que pueda reemplazarse directamente por uno de los modelos seleccionados para los agentes o el juez.
+Jev es el servicio comercial de TypeSafe AI. Laya es una alternativa open source independiente, publicada bajo licencia Apache 2.0, que implementa el mismo enfoque de decisiones estructuradas y ofrece operaciones equivalentes a Choice y Score, además de Noul. No es el código ni los pesos de Jev liberados: es otro modelo, con una interfaz compatible con el contrato `/v1/systemone`. Para la POC se considera Laya como primera opción open source para estas decisiones, sin dar por demostrada su superioridad frente a Jev ni frente a otras alternativas.
 
-La selección técnica y la comparación de alternativas se desarrollarán en un documento específico sobre inferencia y modelos LLM.
+Laya no es un LLM generativo ni forma parte de las configuraciones `agents_llm` y `judge_llm`. Se tratará como un motor de decisión independiente y se encapsulará en su propia integración. La selección y comparación de alternativas se desarrollarán en el documento específico sobre inferencia y modelos LLM.
 
 ## 2. LangGraph Orchestrator
 
@@ -63,12 +62,12 @@ La selección técnica y la comparación de alternativas se desarrollarán en un
 
 - Recibir el trigger de Odoo mediante webhook.
 - Inicializar y mantener el estado global de la incidencia, incluido un identificador de correlación.
-- Solicitar a Jev Choice la clasificación inicial.
+- Solicitar la clasificación inicial mediante Choice al motor de decisión.
 - Determinar qué agentes deben intervenir mediante la lógica de routing de LangGraph y reglas de coordinación.
 - Asignar tareas delimitadas a los agentes con el contexto y los datos pertinentes.
 - Recibir y consolidar resultados, evidencias, hipótesis y propuestas.
 - Controlar iteraciones y decidir si se necesita información adicional de uno o varios agentes.
-- Preparar las preguntas de evaluación que se enviarán a Jev Score al finalizar la investigación.
+- Preparar las preguntas de evaluación que se enviarán a Score al finalizar la investigación.
 - Consolidar el resultado de la investigación en IncidentAnalysis.
 - Invocar, una vez consolidado el análisis, los componentes externos de evaluación semántica y operativa.
 - Entregar a Streamlit el análisis original y los dos resultados de evaluación, manteniéndolos diferenciados.
@@ -77,7 +76,7 @@ La selección técnica y la comparación de alternativas se desarrollarán en un
 
 - No realiza las investigaciones funcionales que corresponden a los agentes.
 - No sustituye a los LLM en la interpretación y análisis de información.
-- No delega en Jev la coordinación del flujo ni el routing principal.
+- No delega en el motor de decisión la coordinación del flujo ni el routing principal.
 - No permite comunicación directa entre agentes.
 - No ofrece acceso indiscriminado a todos los modelos y registros de Odoo.
 - No ejecuta modificaciones en Odoo en el alcance inicial.
@@ -86,11 +85,15 @@ La selección técnica y la comparación de alternativas se desarrollarán en un
 
 ### Routing y Choice
 
-La selección de agentes corresponde al orquestador y a la lógica de LangGraph, no a Jev Choice. El orquestador puede activar uno o varios agentes según el trigger, la clasificación preliminar, los hallazgos y las reglas de coordinación. Choice puede utilizarse opcionalmente para clasificar cuestiones cerradas, pero no es el mecanismo principal de routing.
+La selección de agentes corresponde al orquestador y a la lógica de LangGraph, no a Choice. El orquestador puede activar uno o varios agentes según el trigger, la clasificación preliminar, los hallazgos y las reglas de coordinación. Choice puede utilizarse para clasificar cuestiones cerradas, pero no es el mecanismo principal de routing.
 
-## 3. Jev
+## 3. Motor de decisión: Laya como alternativa open source a Jev
 
-Jev es una capa de evaluación y decisión estructurada. No es un agente de investigación, no consulta Odoo y no coordina agentes.
+Jev es el servicio comercial de TypeSafe AI. Laya es una implementación open source independiente del mismo enfoque de decisiones estructuradas (*System 1*), publicada bajo licencia Apache 2.0. No es el código ni los pesos de Jev liberados, pero ofrece operaciones equivalentes a `choice`, `score` y `noul`, además de una interfaz HTTP compatible con el contrato `/v1/systemone`.
+
+Para la POC se considera Laya como primera opción open source para cubrir las operaciones Choice y Score. La integración deberá permitir comparar esta implementación con Jev u otros motores de decisión si las pruebas muestran limitaciones. La versión 0.6.0 de Laya incorpora, además de los encoders clásicos, el motor Vega; la elección entre ambas vías y sus checkpoints deberá validarse con las tareas y los datos del escenario.
+
+Este componente no es un agente, no consulta Odoo y no coordina agentes. Tampoco es un LLM generativo: devuelve decisiones estructuradas y probabilidades para preguntas definidas.
 
 ### Choice: clasificación inicial
 
@@ -101,7 +104,7 @@ Jev es una capa de evaluación y decisión estructurada. No es un agente de inve
 
 ### Score: estimaciones probabilísticas al final
 
-Después de que los agentes hayan recopilado y estructurado la información, el orquestador prepara preguntas concretas sobre las consecuencias de la incidencia. Jev Score devuelve estimaciones probabilísticas que se incorporan al análisis final.
+Después de que los agentes hayan recopilado y estructurado la información, el orquestador prepara preguntas concretas sobre las consecuencias de la incidencia. El motor de decisión devuelve estimaciones probabilísticas que se incorporan al análisis final.
 
 Ejemplos de preguntas:
 - ¿Qué probabilidad hay de que el pedido de compra X no pueda entregarse a tiempo?
@@ -109,7 +112,7 @@ Ejemplos de preguntas:
 - ¿Qué probabilidad hay de que el pedido de venta Y incumpla su fecha comprometida?
 - ¿Qué probabilidad hay de que las existencias disponibles sean insuficientes para cubrir las necesidades previstas?
 
-Estas estimaciones no son certezas ni decisiones de ejecución. La semántica exacta, el formato de salida y la interpretación de Score deberán contrastarse con la documentación y la implementación de Jev antes de desarrollar la integración.
+Estas estimaciones no son certezas ni decisiones de ejecución. La semántica exacta, el formato de salida, la calibración y la interpretación de Score deberán contrastarse con la documentación de Laya y con pruebas sobre el escenario de la POC.
 
 ### Noul: fuera del flujo principal inicial
 
@@ -180,7 +183,7 @@ La distribución final de las tools entre agentes se definirá según los recorr
 
 ## 6. OdooAPIClient
 
-Se implementará un cliente común, `OdooAPIClient`, que encapsule la comunicación con Odoo mediante la API externa JSON-2. No es un agente ni una tool de Jev; es una capa de integración utilizada internamente por las herramientas MCP.
+Se implementará un cliente común, `OdooAPIClient`, que encapsule la comunicación con Odoo mediante la API externa JSON-2. No es un agente ni una herramienta del motor de decisión; es una capa de integración utilizada internamente por las herramientas MCP.
 
 Responsabilidades:
 - Gestionar la autenticación y las credenciales de integración.
@@ -219,7 +222,7 @@ La validación determinista de la corrección factual mediante referencias *grou
 El sistema investiga, analiza, propone y aporta evaluaciones complementarias. En el alcance inicial:
 - Los agentes disponen de herramientas de solo lectura.
 - No se crean ni modifican pedidos, movimientos, órdenes de fabricación ni otros registros de Odoo.
-- Las probabilidades de Jev, el veredicto del LLM-as-a-Judge y el resultado del optimizador no autorizan automáticamente acciones.
+- Las estimaciones probabilísticas del motor de decisión, el veredicto del LLM-as-a-Judge y el resultado del optimizador no autorizan automáticamente acciones.
 - Streamlit presenta por separado las recomendaciones de IncidentAnalysis, la evaluación semántica del Judge y la evaluación operativa del optimizador.
 - La persona puede consultar las evidencias, justificaciones y resultados detallados y conserva la decisión final de aceptar, rechazar o modificar las recomendaciones.
 - Los evaluadores no reescriben automáticamente las propuestas ni ejecutan acciones en Odoo.
@@ -230,7 +233,7 @@ El sistema investiga, analiza, propone y aporta evaluaciones complementarias. En
 
 1. Confirmar las denominaciones y criterios exactos de los cinco niveles y mantener separadas complejidad y gravedad cuando corresponda.
 2. Definir preguntas estándar de Jev Score y el procedimiento para contrastar sus estimaciones con resultados de referencia.
-3. Verificar la semántica, los tipos de salida y la integración real de Choice, Score y Noul en Jev.
+3. Verificar la semántica, los tipos de salida y la integración de Choice, Score y Noul en Laya, así como su compatibilidad con el contrato de Jev si se reutiliza el cliente.
 4. Contrastar el catálogo funcional de tools con los modelos, campos y relaciones de Odoo 19 Community.
 5. Definir qué herramientas MCP serán compartidas, cuáles serán específicas y cómo se aplicarán los permisos por agente.
 6. Concretar la propagación del identificador de incidencia y la instrumentación OpenTelemetry.
