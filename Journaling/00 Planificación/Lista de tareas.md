@@ -155,6 +155,8 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Definir los criterios funcionales de suficiencia de información, investigación adicional, cierre y tratamiento de resultados incompletos o contradictorios. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir los criterios de pertinencia, procedencia y suficiencia de las evidencias, así como el tratamiento de información sensible y discrepancias entre registros. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el ciclo de vida funcional de las investigaciones: estados, reapertura, versiones y conservación de análisis y evidencias. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Definir los criterios de aceptación y evaluabilidad de las propuestas por nivel, las consecuencias que consultará Score y la presentación de incertidumbre y discrepancias entre orquestador, juez y optimizador. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Decidir si la decisión humana se integra en `IncidentAnalysis` o se conserva como un registro asociado a la investigación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Actualizar el diagrama funcional una vez resueltas las preguntas abiertas sobre incidencia, inicio, coordinación, clasificación y supervisión humana. | [ ] | [ ] | [ ] | [ ] |
 | **Análisis técnico** | | | | |
 | Elaborar el documento de Análisis Técnico a partir del Análisis Funcional y de las decisiones arquitectónicas del proyecto. | [x] | [ ] | [ ] | [ ] |
@@ -183,6 +185,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir el cliente común `OdooAPIClient` para centralizar las llamadas a la API JSON-2. | [x] | [ ] | [ ] | [ ] |
 | Definir un catálogo inicial de herramientas de consulta por dominio funcional. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar los contratos de entrada y salida, validación de parámetros, modelos, campos, filtros, límites de resultados, errores, autorización y permisos de cada herramienta MCP; garantizar la separación entre herramientas de solo lectura y cualquier operación de escritura. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Seleccionar el SDK, transporte y modo de despliegue del servidor MCP, y definir la estrategia de versionado de los contratos de sus herramientas. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar el servidor/capa MCP y las herramientas de consulta de Odoo. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y probar `OdooAPIClient`. | [ ] | [ ] | [ ] | [ ] |
 | Definir LangGraph como orquestador central y gestor del flujo de investigación. | [x] | [ ] | [ ] | [ ] |
@@ -194,6 +197,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Diseñar e implementar InventoryAgent. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Diseñar e implementar ManufacturingAgent. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Diseñar e implementar SalesAgent. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Concretar los modelos por agente, el versionado y las pruebas de prompts, los contratos JSON de salida y el tratamiento de contradicciones entre agentes o consultas. | [ ] | [ ] | [ ] | [ ] |
 | Definir el objeto consolidado `IncidentAnalysis` como resultado de la investigación. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el esquema de `IncidentAnalysis`, sus bloques, relaciones y ciclo de vida. | [ ] | [ ] | [ ] | [ ] |
 | Definir el Agent Harness para gestionar contexto, ciclo de vida de agentes, interacciones LLM/tools, permisos, límites y condiciones de parada. | [x] | [ ] | [ ] | [ ] |
@@ -202,6 +206,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Implementar y probar los guardrails y las validaciones deterministas. | [ ] | [ ] | [ ] | [ ] |
 | Definir la gestión de errores, excepciones, límites de ejecución, iteraciones y reintentos. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el servicio definitivo de recepción del webhook, el papel de FastAPI y su despliegue. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Definir la identidad y los permisos del usuario técnico de Odoo, la consulta en tiempo real frente al uso de caché y el tratamiento de cambios en los datos durante una investigación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir cómo se separarán los procesos y servicios de FastAPI, LangGraph y el servidor MCP, incluyendo sus interfaces de comunicación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Especificar el evento concreto de Odoo que iniciará la investigación y el contrato del webhook: payload, validaciones, autenticación e identificador del evento. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir los criterios de routing de LangGraph, la selección de agentes, las condiciones de paralelismo y secuenciación, los límites de iteración y las condiciones de cierre. | [ ] | [ ] | [ ] | [ ] |
@@ -229,6 +234,9 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Evaluar documentalmente privacidad, residencia, retención, uso de datos, SLA y condiciones contractuales de cada alternativa. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Estimar el esfuerzo de operación y mantenimiento de las alternativas gestionadas y autogestionadas. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Validar técnicamente las integraciones y la semántica de Choice, Score y Noul en Laya y, si procede, su compatibilidad con el contrato de Jev. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Concretar los valores y descripciones de Choice, la revisión de la clasificación inicial y su versionado, así como las preguntas estándar de Score y la presentación de estimaciones inciertas. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Validar la compatibilidad de las versiones de Python, FastAPI, LangGraph y SDK MCP; fijar las versiones de las dependencias y generar el lockfile reproducible del proyecto. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Decidir si la inferencia se consumirá mediante APIs gestionadas o endpoints dedicados y si se necesita LiteLLM u otra capa de gateway desde la primera iteración. | [ ] | [ ] | [ ] | [ ] |
 | Definir el estado compartido de la investigación y la información que contiene. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el esquema técnico del estado de LangGraph, sus campos, estructura, transiciones y datos necesarios para reanudar una investigación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | [ ] | [ ] | [ ] | [ ] |
