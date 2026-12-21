@@ -23,17 +23,22 @@ En esta fase no se establece todavía una selección definitiva de modelos, prov
 
 ## 2. Arquitectura de inferencia
 
-La POC contempla tres configuraciones de inferencia diferenciadas:
+La POC contempla dos configuraciones de LLM:
 
 | Identificador lógico | Consumidor | Función |
 |---|---|---|
 | `agents_llm` | PurchaseAgent, InventoryAgent, ManufacturingAgent y SalesAgent | Modelo compartido por los cuatro agentes para investigar sus respectivos dominios, utilizar herramientas y generar resultados estructurados. |
 | `judge_llm` | LLM-as-a-Judge | Modelo independiente para evaluar la calidad semántica del resultado consolidado y de las propuestas. |
-| `jev_laya` | Integración de Jev | Laya se utiliza en las funcionalidades de Jev Choice y Jev Score mediante la integración específica de Jev. |
 
 Las configuraciones `agents_llm` y `judge_llm` son independientes desde el punto de vista funcional y de configuración. Esto permite seleccionar modelos, parámetros, endpoints y credenciales de forma separada. No implica necesariamente que deban utilizar proveedores o familias diferentes: esa decisión dependerá de los resultados de la comparación.
 
-La integración de Jev y el uso de Laya se mantienen separados de la selección de los LLM convencionales. No se presupone que Laya sea un proveedor general de inferencia ni que pueda sustituirse directamente por los modelos seleccionados para los agentes o el juez. Se respetarán la interfaz y las condiciones reales de integración de Jev.
+#### Motor de decisión para Choice y Score
+
+Jev es el servicio comercial de TypeSafe AI, accesible mediante API y con pesos no publicados. **Laya es una alternativa open source independiente**, desarrollada por otro equipo, que implementa el mismo enfoque de decisiones estructuradas (*System 1*) y ofrece operaciones equivalentes a `choice`, `score` y `noul`. Su licencia publicada es Apache 2.0 y dispone de ejecución local y de una interfaz HTTP compatible con el contrato `/v1/systemone` de Jev.
+
+Por tanto, Laya no es el código ni los pesos de Jev liberados como open source: es una implementación alternativa que permite cubrir el mismo tipo de necesidad y, en determinadas configuraciones, reutilizar el contrato de integración. Para la POC se considera Laya como primera opción open source para implementar Choice y Score, manteniendo Jev como referencia comercial de comparación y posible alternativa.
+
+Este motor de decisión no es un LLM generativo ni debe contabilizarse como una tercera configuración de LLM. Se mantendrá encapsulado en una integración específica, independiente de `agents_llm` y `judge_llm`.
 
 ## 3. Criterio de preferencia por alternativas open source
 
@@ -108,7 +113,22 @@ Los criterios podrán tener ponderaciones diferentes para agentes y juez, ya que
 
 ## 6. Alternativas de modelos y ecosistema open source
 
-La investigación deberá identificar familias de modelos que puedan cubrir las necesidades de `agents_llm` y `judge_llm`. La comparación no se limitará al rendimiento general o a benchmarks publicados: será necesario probar los modelos con tareas representativas del escenario de la POC.
+La investigación de alternativas tendrá dos líneas diferenciadas:
+
+- Modelos generativos para `agents_llm` y `judge_llm`.
+- Motores de decisión estructurada para las operaciones Choice y Score.
+
+Para los LLM convencionales, la comparación no se limitará al rendimiento general o a benchmarks publicados: será necesario probar los modelos con tareas representativas del escenario de la POC.
+
+### 6.1. Motores de decisión: Laya y alternativas a Jev
+
+La primera candidata open source es **Laya**, publicada bajo licencia Apache 2.0. La versión 0.6.0 incorpora dos vías de ejecución: los encoders clásicos de Laya y el motor Vega, que puede utilizar lectores LLM congelados y añade mecanismos como abstención, conjuntos de predicción y decisión de revisión. La configuración por defecto vuelve a utilizar el encoder clásico; Vega se activa de forma explícita o mediante el router para determinados tipos de entrada y tareas. Por tanto, no debe asumirse que la versión más reciente implica que todas las peticiones utilicen automáticamente el motor nuevo.
+
+También han aparecido otras alternativas open source, entre ellas **Kev**, **Decider** y **Cloudflare Clef**. Se incorporarán a la comparación si sus licencias, interfaces, disponibilidad de pesos y requisitos de despliegue encajan con la POC. La existencia de estas alternativas no demuestra que sean superiores a Laya.
+
+Los resultados publicados por los proyectos no son directamente comparables si utilizan datasets, idiomas, configuraciones o procedimientos de evaluación distintos. La selección deberá realizarse con las mismas preguntas de Choice y Score, los mismos datos del escenario y un conjunto de resultados de referencia. Se prestará especial atención al español, a la calibración de probabilidades, a la estabilidad frente al orden de las opciones, al comportamiento con información incompleta y a la capacidad de abstenerse cuando no exista evidencia suficiente.
+
+La versión de Laya y las alternativas consideradas deberán revisarse antes de cerrar la implementación, porque este ecosistema está evolucionando rápidamente.
 
 Para cada alternativa se documentarán, como mínimo:
 
@@ -213,7 +233,7 @@ Las decisiones deberán poder revisarse si cambian los requisitos, aparecen mode
 
 ## 12. Relación con otros componentes
 
-- [[Diseño de orquestación, Jev, agentes y evaluación]] — asignación funcional de `agents_llm`, `judge_llm` y Laya.
+- [[Diseño de orquestación, Jev, agentes y evaluación]] — asignación funcional de `agents_llm` y `judge_llm`, y uso de Laya como motor de decisión open source para Choice y Score.
 - [[Agentes especializados]] — responsabilidades y necesidades de inferencia de los agentes.
 - [[Funcionamiento del orquestador con LangGraph]] — coordinación, routing e iteraciones que condicionan el número de llamadas.
 - [[Observabilidad del sistema agentic]] — instrumentación de llamadas, tokens, latencia, errores y métricas de ejecución.
