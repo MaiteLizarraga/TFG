@@ -98,6 +98,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Revisar el libro Excel en LibreOffice Calc. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Completar el análisis de modelos, campos y relaciones de negocio necesarios para el generador de datos. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Determinar el orden de creación de registros y las relaciones que deben validarse durante la carga de datos sintéticos. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Completar las verificaciones pendientes del inventario de módulos: dependencias directas y transitivas, origen de `api_doc` y configuración de la localización de la compañía. | [ ] | [ ] | [ ] | [ ] |
 
 ### 4. Escenario experimental y datos sintéticos
 
@@ -149,6 +150,12 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Especificar la supervisión humana: información presentada al usuario y decisiones que permanecen bajo su responsabilidad. | [x] | [x] | [ ] | [ ] |
 | Describir los casos de uso y escenarios correspondientes a los cinco niveles de complejidad de la incidencia de suministro de salmón. | [x] | [x] | [ ] | [ ] |
 | Revisar y cerrar las preguntas abiertas del Análisis Funcional, contrastando las decisiones con el diseño y la implementación. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Resolver el alcance funcional de cada investigación: incidencia y producto únicos o agrupados, niveles preconfigurados y tratamiento de incidencias que combinen varios niveles. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Concretar el inicio manual y automático, el usuario funcional, los perfiles de acceso y la información que se registrará sobre las decisiones humanas. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Definir los criterios funcionales de suficiencia de información, investigación adicional, cierre y tratamiento de resultados incompletos o contradictorios. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Definir los criterios de pertinencia, procedencia y suficiencia de las evidencias, así como el tratamiento de información sensible y discrepancias entre registros. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Concretar el ciclo de vida funcional de las investigaciones: estados, reapertura, versiones y conservación de análisis y evidencias. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Actualizar el diagrama funcional una vez resueltas las preguntas abiertas sobre incidencia, inicio, coordinación, clasificación y supervisión humana. | [ ] | [ ] | [ ] | [ ] |
 | **Análisis técnico** | | | | |
 | Elaborar el documento de Análisis Técnico a partir del Análisis Funcional y de las decisiones arquitectónicas del proyecto. | [x] | [ ] | [ ] | [ ] |
 | Definir la arquitectura técnica: componentes, responsabilidades, dependencias e interfaces. | [x] | [ ] | [ ] | [ ] |
@@ -162,6 +169,8 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir las interfaces de los evaluadores: contrato del LLM-as-a-Judge, rúbrica y formulación del optimizador matemático. | [x] | [ ] | [ ] | [ ] |
 | Diseñar la interfaz Streamlit y la presentación de los resultados de la investigación y de los evaluadores. | [x] | [ ] | [ ] | [ ] |
 | Revisar la coherencia entre los análisis funcional y técnico, la arquitectura documentada y los requisitos de la POC. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Resolver las preguntas abiertas restantes del Análisis Técnico y reflejar las decisiones resultantes en la especificación y los diagramas técnicos. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Cerrar las decisiones pendientes sobre la estructura del proyecto de desarrollo: procesos, persistencia, contratos entre componentes, configuración y exposición de interfaces. | [ ] | [ ] | [ ] | [ ] |
 
 ### 6. Arquitectura de integración y sistema multiagente
 
@@ -173,7 +182,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir MCP como capa semántica y controlada entre los agentes y la API JSON-2. | [x] | [ ] | [ ] | [ ] |
 | Definir el cliente común `OdooAPIClient` para centralizar las llamadas a la API JSON-2. | [x] | [ ] | [ ] | [ ] |
 | Definir un catálogo inicial de herramientas de consulta por dominio funcional. | [x] | [ ] | [ ] | [ ] |
-| 🟠 Concretar los contratos de entrada y salida, modelos, campos, filtros, límites, errores y permisos de cada herramienta MCP. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Concretar los contratos de entrada y salida, validación de parámetros, modelos, campos, filtros, límites de resultados, errores, autorización y permisos de cada herramienta MCP; garantizar la separación entre herramientas de solo lectura y cualquier operación de escritura. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar el servidor/capa MCP y las herramientas de consulta de Odoo. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y probar `OdooAPIClient`. | [ ] | [ ] | [ ] | [ ] |
 | Definir LangGraph como orquestador central y gestor del flujo de investigación. | [x] | [ ] | [ ] | [ ] |
@@ -219,7 +228,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Comparar latencia, disponibilidad observada, límites de uso y comportamiento ante errores bajo condiciones equivalentes. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Evaluar documentalmente privacidad, residencia, retención, uso de datos, SLA y condiciones contractuales de cada alternativa. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Estimar el esfuerzo de operación y mantenimiento de las alternativas gestionadas y autogestionadas. | [x] | [ ] | [ ] | [ ] |
-| 🟠 Validar técnicamente las integraciones y semántica de Jev Choice y Jev Score. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Validar técnicamente las integraciones y la semántica de Choice, Score y Noul en Laya y, si procede, su compatibilidad con el contrato de Jev. | [ ] | [ ] | [ ] | [ ] |
 | Definir el estado compartido de la investigación y la información que contiene. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el esquema técnico del estado de LangGraph, sus campos, estructura, transiciones y datos necesarios para reanudar una investigación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | [ ] | [ ] | [ ] | [ ] |
@@ -247,6 +256,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Incorporar métricas de cuotas, rate limits, disponibilidad observada y errores de proveedor, según la información expuesta por cada API. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Definir un procedimiento homogéneo para contrastar métricas observadas con los SLA, cuotas y condiciones contractuales de cada proveedor. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Definir y aplicar un procedimiento de evaluación de privacidad y tratamiento de datos para las plataformas candidatas. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Concretar la instrumentación de Odoo, MCP y los clientes LLM, incluidos los atributos y eventos disponibles en cada integración y la propagación del contexto de correlación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y validar la instrumentación OpenTelemetry. | [ ] | [ ] | [ ] | [ ] |
 | Definir Streamlit como interfaz de la POC. | [x] | [ ] | [ ] | [ ] |
 | Diseñar la presentación del estado de investigación, evidencias, consultas, conclusiones y propuestas. | [x] | [ ] | [ ] | [ ] |
@@ -272,15 +282,18 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir la rúbrica inicial de 0 a 2 puntos por dimensión, máximo 10 y sin ponderaciones diferenciadas. | [x] | [ ] | [ ] | [ ] |
 | Definir la salida del juez con puntuaciones, justificaciones, omisiones, contradicciones y afirmaciones insuficientemente fundamentadas. | [x] | [ ] | [ ] | [ ] |
 | Definir el contraste de la rúbrica con revisión humana. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Determinar el número de ejecuciones por escenario y el procedimiento de revisión humana para analizar la estabilidad y el acuerdo con las evaluaciones del juez. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Seleccionar y concretar la tecnología del LLM-as-a-Judge y del optimizador matemático, incluidos modelo, proveedor o solver/biblioteca, interfaces y formatos de intercambio. | [ ] | [ ] | [ ] | [ ] |
 | Diseñar el optimizador matemático como evaluador externo e independiente de las propuestas del orquestador. | [x] | [ ] | [ ] | [ ] |
 | Definir el enfoque de optimización jerárquica/lexicográfica, sin reducir prioridades a una suma ponderada única. | [x] | [ ] | [ ] | [ ] |
 | Definir objetivos operativos iniciales: minimizar incumplimientos/retrasos comerciales, costes adicionales y desviaciones de fabricación, por orden de prioridad. | [x] | [ ] | [ ] | [ ] |
 | Identificar las restricciones previstas: balance de stock, recepciones, consumo de fabricación, BoM, capacidad, pedidos y fechas. | [x] | [ ] | [ ] | [ ] |
 | Definir que solo se evaluarán mediante optimización las propuestas formalizables; las demás se clasificarán como no evaluables, no como inviables. | [x] | [ ] | [ ] | [ ] |
-| Concretar variables, restricciones, horizonte temporal, datos de entrada y formulación matemática definitiva. | [ ] | [ ] | [ ] | [ ] |
+| Concretar la formulación matemática: distinguir producción planificada y capacidad máxima, fijar cantidades y fechas de pedidos, plazos/costes/límites de proveedores, disponibilidad de salmón por periodo, horizonte temporal y medida de incumplimientos y retrasos. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y validar el LLM-as-a-Judge. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y validar el modelo de optimización matemática. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Concretar el flujo HITL de los evaluadores: invocaciones, contratos de entrada y salida entre `IncidentAnalysis`, juez, optimizador y Streamlit, y presentación diferenciada de resultados no evaluables. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Definir cómo se persistirán y correlacionarán los resultados del juez y del optimizador con la investigación, la incidencia de origen y las trazas. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Ejecutar pruebas técnicas de extremo a extremo. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Analizar resultados técnicos, semánticos y operativos, así como errores, omisiones, discrepancias y limitaciones. | [x] | [ ] | [ ] | [ ] |
