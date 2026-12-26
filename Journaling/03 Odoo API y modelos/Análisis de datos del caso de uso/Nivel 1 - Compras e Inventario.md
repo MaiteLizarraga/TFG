@@ -83,6 +83,200 @@ La relación más importante para nuestro objetivo es `purchase_line_ids`, porqu
 | Registro real | Todavía tenemos que recuperar el registro de Atlántico Fresh Foods mediante JSON-2 y verificar sus valores. |
 
 
+### 2. Materia prima: TFG-MP-001 — salmón fresco
+
+**Modelos**
+
+Para investigar el producto debemos considerar dos modelos relacionados:
+
+- `product.template` representa la plantilla o ficha general del producto. Contiene la información común y buena parte de su configuración.
+- `product.product` representa la variante concreta del producto. Es especialmente importante porque las líneas de compra, los movimientos de inventario y los quants se relacionan con la variante.
+
+La relación entre ambos modelos se establece mediante:
+
+- `product.template.product_variant_ids` → `product.product`, relación uno a muchos mediante el campo inverso `product_tmpl_id`.
+- `product.product.product_tmpl_id` → `product.template`, relación muchos a uno.
+
+Por tanto, no debemos asumir que la plantilla y la variante son el mismo registro ni que existe una única variante. Debemos comprobar cuántas variantes tiene la plantilla y cuál corresponde al salmón fresco del escenario.
+
+**Campos de `product.template`**
+
+Este modelo permite localizar el producto y consultar su configuración general.
+
+| Campo | Para qué sirve en esta investigación |
+|---|---|
+| `id` | Identificar la plantilla mediante el ID interno de Odoo. |
+| `name` | Localizar el producto por su nombre. |
+| `default_code` | Comprobar si contiene la referencia interna del producto, incluida la posible referencia TFG-MP-001. |
+| `active` | Comprobar que el producto está activo. |
+| `display_name` | Consultar el nombre mostrado por Odoo, que puede ayudar a distinguir el producto. |
+| `product_variant_ids` | Recuperar las variantes asociadas a la plantilla. |
+| `product_variant_id` | Consultar la variante principal expuesta por este campo; no sustituye la comprobación de todas las variantes. |
+| `product_variant_count` | Comprobar cuántas variantes tiene la plantilla. |
+| `uom_id` | Identificar la unidad de medida del producto. |
+| `type` | Consultar el tipo de producto configurado. |
+| `is_storable` | Comprobar si el producto se gestiona como almacenable. |
+| `purchase_ok` | Comprobar si el producto está habilitado para la compra. |
+| `tracking` | Consultar el método de seguimiento: por número de serie, por lote o sin seguimiento. |
+| `use_expiration_date` | Comprobar si está activada la gestión de fechas de caducidad. |
+| `expiration_time` | Consultar el plazo de caducidad configurado. |
+| `use_time` | Consultar el plazo de uso configurado. |
+| `removal_time` | Consultar el plazo de retirada configurado. |
+| `alert_time` | Consultar el plazo de aviso previo a la caducidad. |
+| `seller_ids` | Consultar la información de proveedores asociada a la plantilla. |
+| `variant_seller_ids` | Consultar la información de proveedores asociada a sus variantes. |
+| `qty_available` | Obtener el indicador de cantidad disponible calculado por Odoo. |
+| `free_qty` | Obtener el indicador de cantidad libre, teniendo en cuenta las reservas, cuando esté disponible en el modelo consultado. |
+| `incoming_qty` | Consultar la cantidad entrante prevista. |
+| `outgoing_qty` | Consultar la cantidad saliente prevista. |
+| `virtual_available` | Consultar la disponibilidad virtual calculada por Odoo. |
+| `nbr_moves_in` | Consultar el indicador del número de movimientos de entrada. |
+| `nbr_moves_out` | Consultar el indicador del número de movimientos de salida. |
+| `categ_id` | Identificar la categoría del producto. |
+| `route_ids` | Consultar las rutas logísticas configuradas directamente en el producto. |
+| `route_from_categ_ids` | Consultar las rutas heredadas de la categoría. |
+| `warehouse_id` | Consultar el almacén asociado, si está configurado. |
+| `location_id` | Consultar la ubicación asociada, si está configurada. |
+| `property_stock_inventory` | Consultar la ubicación de inventario configurada como propiedad del producto. |
+| `property_stock_production` | Consultar la ubicación de producción configurada como propiedad del producto. |
+| `responsible_id` | Identificar al usuario responsable del producto. |
+| `reordering_min_qty` | Consultar el mínimo de reposición configurado. |
+| `reordering_max_qty` | Consultar el máximo de reposición configurado. |
+| `nbr_reordering_rules` | Consultar el número de reglas de reabastecimiento asociadas. |
+| `bom_ids` | Acceder a las listas de materiales asociadas a la plantilla. |
+| `bom_line_ids` | Acceder a las líneas de listas de materiales relacionadas con la plantilla. |
+
+Los campos de identidad (`name`, `default_code`, `id` y `display_name`) ayudan a localizar el producto. Los campos `product_variant_ids` y `product_variant_count` permiten determinar qué variantes existen. Los campos de configuración (`uom_id`, `type`, `is_storable`, `purchase_ok` y `tracking`) permiten comprobar cómo está configurado el producto para compras e inventario. Los campos de caducidad son relevantes para interpretar qué existencias de salmón pueden considerarse utilizables.
+
+Los indicadores de cantidades (`qty_available`, `free_qty`, `incoming_qty`, `outgoing_qty` y `virtual_available`) son valores calculados y dependientes del contexto de consulta. No deben utilizarse como única evidencia de disponibilidad: tendremos que contrastarlos con las existencias, reservas, ubicaciones, lotes y movimientos reales.
+
+**Campos de `product.product`**
+
+Este modelo permite identificar la variante concreta que utilizan los procesos operativos y seguir sus relaciones con compras e inventario.
+
+| Campo | Para qué sirve en esta investigación |
+|---|---|
+| `id` | Identificar la variante mediante el ID interno de Odoo. |
+| `product_tmpl_id` | Recuperar la plantilla a la que pertenece la variante. |
+| `name` | Consultar el nombre de la variante; es un campo relacionado con el nombre de la plantilla. |
+| `default_code` | Comprobar si contiene la referencia interna de la variante o la referencia TFG-MP-001. |
+| `active` | Comprobar que la variante está activa. |
+| `display_name` | Consultar el nombre mostrado por Odoo. |
+| `uom_id` | Identificar la unidad de medida de la variante. |
+| `type` | Consultar el tipo de producto. |
+| `is_storable` | Comprobar si la variante se gestiona como almacenable. |
+| `purchase_ok` | Comprobar si está habilitada para la compra. |
+| `tracking` | Comprobar el seguimiento por lote, número de serie o ausencia de seguimiento. |
+| `use_expiration_date` | Comprobar si se gestionan fechas de caducidad. |
+| `expiration_time` | Consultar el plazo de caducidad configurado. |
+| `use_time` | Consultar el plazo de uso configurado. |
+| `removal_time` | Consultar el plazo de retirada configurado. |
+| `alert_time` | Consultar el plazo de aviso previo a la caducidad. |
+| `purchase_order_line_ids` | Recuperar las líneas de pedido de compra que utilizan esta variante. |
+| `stock_move_ids` | Recuperar los movimientos de inventario asociados a la variante. |
+| `stock_quant_ids` | Recuperar los registros de existencias asociados a la variante. |
+| `bom_line_ids` | Recuperar las líneas de listas de materiales en las que aparece la variante como componente. |
+| `variant_bom_ids` | Recuperar las listas de materiales asociadas directamente a la variante. |
+| `bom_ids` | Consultar las listas de materiales relacionadas con la plantilla. |
+| `seller_ids` | Consultar la información de proveedores asociada a la plantilla de la variante. |
+| `variant_seller_ids` | Consultar la información de proveedores asociada a la variante. |
+| `incoming_qty` | Consultar la cantidad entrante prevista. |
+| `outgoing_qty` | Consultar la cantidad saliente prevista. |
+| `qty_available` | Consultar la cantidad disponible calculada por Odoo. |
+| `free_qty` | Consultar la cantidad libre calculada por Odoo. |
+| `virtual_available` | Consultar la disponibilidad virtual calculada por Odoo. |
+| `purchased_product_qty` | Consultar el indicador de cantidad comprada. |
+| `mrp_product_qty` | Consultar el indicador de cantidad relacionada con fabricación. |
+| `orderpoint_ids` | Recuperar las reglas de reabastecimiento asociadas a la variante. |
+| `uom_ids` | Consultar las unidades de medida adicionales asociadas. |
+| `product_uom_ids` | Consultar los registros de unidades de medida y códigos de barras asociados. |
+| `route_ids` | Consultar las rutas logísticas configuradas directamente en la variante. |
+| `route_from_categ_ids` | Consultar las rutas heredadas de la categoría. |
+| `warehouse_id` | Consultar el almacén asociado, si está configurado. |
+| `location_id` | Consultar la ubicación asociada, si está configurada. |
+| `property_stock_inventory` | Consultar la ubicación de inventario configurada como propiedad del producto. |
+| `property_stock_production` | Consultar la ubicación de producción configurada como propiedad del producto. |
+| `categ_id` | Identificar la categoría del producto. |
+
+Para reconstruir la incidencia, los campos más importantes de la variante son `purchase_order_line_ids`, `stock_move_ids` y `stock_quant_ids`: permiten conectar el producto con las compras, los movimientos y las existencias. Los campos de seguimiento y caducidad también son relevantes para determinar qué cantidad de salmón puede utilizarse realmente.
+
+**Relaciones**
+
+En `product.template` hemos identificado las siguientes relaciones:
+
+| Relación | Modelo relacionado | Relevancia para la investigación |
+|---|---|---|
+| `product_variant_ids` | `product.product` | **Directa.** Permite recuperar todas las variantes de la plantilla y localizar la que se utiliza en los procesos operativos. |
+| `product_variant_id` | `product.product` | **Complementaria.** Permite consultar la variante expuesta por este campo, pero debemos comprobar también `product_variant_ids`. |
+| `seller_ids` y `variant_seller_ids` | `product.supplierinfo` | **Complementaria.** Permiten investigar los proveedores configurados para el producto. No demuestran por sí solas qué proveedor está asociado al pedido afectado. |
+| `bom_ids` | `mrp.bom` | **Complementaria para niveles posteriores.** Permite localizar las listas de materiales en las que se utiliza el producto. |
+| `bom_line_ids` | `mrp.bom.line` | **Complementaria para niveles posteriores.** Permite investigar su presencia en líneas de listas de materiales. |
+| `uom_id` | `uom.uom` | **Directa.** Permite identificar la unidad de medida del producto. |
+| `categ_id` | `product.category` | **Complementaria.** Aporta contexto sobre la clasificación del producto. |
+| `route_ids` y `route_from_categ_ids` | `stock.route` | **Complementaria.** Permiten conocer las rutas logísticas configuradas. |
+| `warehouse_id` | `stock.warehouse` | **Complementaria.** Aporta contexto sobre el almacén asociado. |
+| `location_id`, `property_stock_inventory` y `property_stock_production` | `stock.location` | **Complementaria.** Permiten consultar ubicaciones configuradas para el producto. |
+| `responsible_id` | `res.users` | **Potencial.** Identifica al responsable del producto, pero no es necesaria para reconstruir el retraso. |
+| `activity_ids` | `mail.activity` | **Potencial.** Podría aportar información si las actividades relacionadas con el producto se utilizan para registrar seguimiento. |
+| `message_ids` | `mail.message` | **Potencial.** Podría aportar comunicaciones o notas si se registran en el producto. |
+
+En `product.product` hemos identificado estas relaciones:
+
+| Relación | Modelo relacionado | Relevancia para la investigación |
+|---|---|---|
+| `product_tmpl_id` | `product.template` | **Directa.** Permite recuperar la plantilla de la variante y consultar su configuración general. |
+| `purchase_order_line_ids` | `purchase.order.line` | **Directa.** Permite localizar las líneas de compra que contienen la variante y reconstruir su relación con el pedido. |
+| `stock_move_ids` | `stock.move` | **Directa.** Permite investigar los movimientos de entrada y salida del producto. |
+| `stock_quant_ids` | `stock.quant` | **Directa.** Permite consultar las existencias registradas para la variante. |
+| `bom_line_ids` | `mrp.bom.line` | **Complementaria para niveles posteriores.** Permite comprobar en qué listas de materiales aparece como componente. |
+| `variant_bom_ids` | `mrp.bom` | **Complementaria para niveles posteriores.** Permite localizar listas de materiales asociadas directamente a la variante. |
+| `bom_ids` | `mrp.bom` | **Complementaria para niveles posteriores.** Da acceso a las listas de materiales relacionadas con la plantilla. |
+| `seller_ids` y `variant_seller_ids` | `product.supplierinfo` | **Complementaria.** Permiten consultar los proveedores configurados para la plantilla o variante, sin sustituir la comprobación del proveedor del pedido. |
+| `orderpoint_ids` | `stock.warehouse.orderpoint` | **Complementaria.** Permite investigar las reglas de reabastecimiento del producto. |
+| `uom_id` | `uom.uom` | **Directa.** Permite interpretar correctamente las cantidades del pedido y de las existencias. |
+| `uom_ids` | `uom.uom` | **Potencial.** Permite consultar unidades de medida adicionales. |
+| `product_uom_ids` | `product.uom` | **Potencial.** Puede aportar información adicional sobre unidades y códigos de barras. |
+| `route_ids` y `route_from_categ_ids` | `stock.route` | **Complementaria.** Permiten conocer las rutas logísticas configuradas. |
+| `warehouse_id` | `stock.warehouse` | **Complementaria.** Aporta contexto sobre el almacén asociado. |
+| `location_id`, `property_stock_inventory` y `property_stock_production` | `stock.location` | **Complementaria.** Permiten consultar ubicaciones configuradas para el producto. |
+| `categ_id` | `product.category` | **Complementaria.** Aporta contexto sobre la clasificación del producto. |
+
+No hemos identificado una relación directa desde `product.product` hacia `stock.lot`. Para reconstruir la trazabilidad por lotes tendremos que seguir las relaciones de los modelos de inventario, especialmente `stock.quant` y `stock.move`, y comprobar dónde se enlazan con los lotes.
+
+**Cómo utilizaremos esta información**
+
+La investigación del producto seguirá este recorrido:
+
+1. Consultar `product.template` para localizar la ficha del salmón fresco y comprobar su configuración.
+2. Recuperar sus variantes mediante `product_variant_ids` y comprobar cuál corresponde a TFG-MP-001.
+3. Consultar la variante `product.product` para recuperar sus líneas de compra, movimientos y existencias.
+4. Seguir las líneas de compra hasta `purchase.order` para comprobar su relación con TFG-PO-001 y con el proveedor.
+5. Seguir los movimientos y quants para reconstruir las entradas, salidas y existencias del producto.
+6. Investigar los lotes y sus fechas de caducidad a través de las relaciones de inventario que se confirmen en el esquema.
+
+Los campos de cantidades calculadas servirán como indicadores de contraste, pero la conclusión sobre el stock utilizable deberá fundamentarse en los registros de inventario, las reservas, las ubicaciones, los lotes, las fechas de caducidad y los movimientos que existan realmente en Odoo.
+
+**Qué queda pendiente**
+
+| Elemento | Conclusión |
+|---|---|
+| Modelos | `product.template` contiene la ficha general y `product.product` representa la variante operativa. |
+| Identificación | Disponemos de `name`, `default_code`, `display_name` e `id` en los modelos correspondientes. |
+| Referencia lógica | No hemos confirmado si TFG-MP-001 está almacenada en `default_code`, en otro campo o únicamente en el manifiesto. |
+| Plantilla y variante | Tenemos que recuperar la plantilla, consultar sus variantes y confirmar cuál se utiliza en el escenario. |
+| Unidad de medida | Disponemos de `uom_id`; debemos comprobar su valor y la unidad utilizada en el pedido y en inventario. |
+| Configuración de inventario | Tenemos que comprobar `is_storable`, `purchase_ok` y `tracking` en el registro real. |
+| Caducidad | Tenemos que comprobar si está activada y recuperar la configuración efectiva de fechas de caducidad. |
+| Proveedores del producto | `seller_ids` y `variant_seller_ids` permiten consultar proveedores configurados, pero debemos contrastarlos con el proveedor real de TFG-PO-001. |
+| Relación con compras | `purchase_order_line_ids` permite localizar líneas de compra; tenemos que comprobar su relación con TFG-PO-001. |
+| Relación con inventario | `stock_move_ids` y `stock_quant_ids` permiten investigar movimientos y existencias. |
+| Relación con lotes | No hay una relación directa con `stock.lot` identificada en estos modelos; debemos comprobar el recorrido desde `stock.quant` y `stock.move`. |
+| Relación con fabricación | `bom_line_ids`, `variant_bom_ids` y `bom_ids` permitirán investigar el uso del producto en fabricación en los niveles posteriores. |
+| Registro real | Tenemos que recuperar la plantilla y la variante mediante JSON-2 y verificar sus valores y relaciones en Odoo 19. |
+
+No debemos dar por supuesto que `default_code` contiene TFG-MP-001 ni que la plantilla tiene una única variante. Tampoco debemos considerar que los indicadores calculados de disponibilidad bastan para determinar el stock utilizable.
+
+
 ## Trigger y condiciones de entrada
 
 - El escenario base debe partir de stock suficiente de todos los ingredientes, equivalente a dos días de consumo de referencia.
