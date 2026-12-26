@@ -20,13 +20,13 @@ La complejidad aumenta tanto por la cantidad de información como por las relaci
 
 ## Instanciación concreta del escenario
 
-La instanciación de los cinco niveles se concreta en [[Estrategia de datos de prueba]], que es la fuente de referencia para las entidades, cantidades, lotes, caducidades, documentos y configuración de los experimentos.
+La definición de las entidades, cantidades, lotes, caducidades, documentos y condiciones de cada experimento se encuentra en [[Caso de Uso a Implementar]]. Los cinco niveles se desarrollan también en sus notas individuales dentro de la carpeta de análisis del caso de uso.
 
 El caso de prueba representa una empresa fabricante y distribuidora de sushi que produce 10.000 bandejas diarias: 5.000 de 10 piezas y 5.000 de 15 piezas. Se utiliza una receta lógica común para ambos formatos, con cinco ingredientes: salmón fresco, arroz para sushi, alga nori, aguacate y queso crema. La receta consume por bandeja 0,30 kg de salmón, 0,25 kg de arroz, 2 unidades de nori, 0,20 kg de aguacate y 0,10 kg de queso crema.
 
 El escenario base parte de una situación estable, con stock inicial suficiente para dos días de consumo de todos los ingredientes. La reducción inesperada de disponibilidad del salmón se introduce mediante un trigger reproducible durante los experimentos; no se parte de un retraso de proveedor ni de un déficit inicial. Se utiliza trazabilidad por lotes y fechas de caducidad para ingredientes y productos terminados.
 
-La red de negocio incluye dos proveedores y cinco clientes. El segundo proveedor se incorpora como alternativa únicamente en el nivel 5. La definición detallada de cantidades, pedidos, órdenes de fabricación, lotes y stock inicial se mantiene en [[Estrategia de datos de prueba]] para evitar duplicar y desincronizar la especificación.
+La red de negocio incluye dos proveedores y cinco clientes. El segundo proveedor se incorpora como alternativa únicamente en el nivel 5. La definición detallada de cantidades, pedidos, órdenes de fabricación, lotes y stock inicial se mantiene en [[Caso de Uso a Implementar]] para evitar duplicar y desincronizar la especificación.
 
 ## Incidencia de referencia
 
@@ -164,7 +164,7 @@ Esta comparación permite evaluar el comportamiento del sistema frente a una ref
 ## Enlaces relacionados
 
 - [[Contexto y alcance del TFG]]
-- [[Estrategia de datos de prueba]]
+- [[Caso de Uso a Implementar]]
 - [[Decisiones arquitectónicas del sistema]]
 - [[Diseño de orquestación, Jev, agentes y evaluación]]
 - [[Evaluación]]
