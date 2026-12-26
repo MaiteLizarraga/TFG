@@ -5,30 +5,88 @@ project: TFG Odoo Agentic AI
 status: pending
 tags:
   - datos/caso-de-uso
-  - odoo/compras
+  - evaluacion/escenarios
 ---
 
 # Nivel 5 — Alternativas de suministro
 
-## Objetivo
+## Situación del escenario
 
-Ampliar el análisis con la evaluación de un proveedor alternativo y las posibles opciones de aprovisionamiento para mitigar la incidencia.
+La reducción de disponibilidad compromete la cobertura de las necesidades de fabricación y afecta a varios pedidos de clientes. Además, el ERP contiene una alternativa de aprovisionamiento mediante un segundo proveedor, que debe investigarse y compararse con la situación actual. Esta alternativa solo se incorpora en este nivel.
 
-## Alcance funcional
+## Objetivo del nivel
 
-- Proveedores alternativos.
-- Información de aprovisionamiento por producto.
-- Condiciones y plazos de suministro.
-- Disponibilidad y viabilidad de las alternativas.
+Investigar una alternativa de aprovisionamiento ya representada en los datos de Odoo y comparar sus posibles consecuencias sobre inventario, fabricación y compromisos comerciales, sin ejecutar la decisión.
 
-## Análisis del esquema
+## Datos que incorpora el nivel
 
-Pendiente de definir modelos, campos y relaciones.
+Toda la información de los niveles 1 a 4, ampliada con el segundo proveedor y una oferta o propuesta alternativa de suministro de salmón, con cantidad, precio, plazo y condiciones cuando esos datos estén disponibles y validados.
 
-## Datos de prueba
+Este nivel es acumulativo: conserva los datos y las relaciones de los niveles anteriores y añade únicamente la complejidad indicada aquí. Los cinco niveles parten del mismo escenario base estable; el trigger de reducción de disponibilidad de salmón se configura para cada variante experimental.
 
-Pendiente de definir y validar.
+## Información que debe recuperar
+
+Proveedor alternativo; producto y cantidad ofertada; precio; plazo de suministro; condiciones; estado del documento; fechas posibles de disponibilidad; efecto potencial sobre el déficit, la planificación de fabricación y los pedidos de clientes.
+
+## Módulos y procesos que debe investigar
+
+Los cuatro módulos: Compras, Inventario, Fabricación y Ventas. Ampliar la investigación a las relaciones entre proveedores, aprovisionamiento, disponibilidad global, producción, planificación y compromisos comerciales.
+
+## Relaciones que debe identificar
+
+Dependencias entre proveedor principal y alternativo; cantidades de salmón disponibles, reservadas u ofrecidas; documento alternativo y su estado; órdenes de fabricación afectadas; pedidos de venta y fechas comprometidas.
+
+## Evidencias que debe obtener
+
+Toda la evidencia de los niveles anteriores, más el registro del proveedor alternativo, la oferta o propuesta TFG-PO-002, cantidad, precio, plazo y condiciones documentadas. Distinguir claramente datos confirmados, condiciones pendientes y supuestos.
+
+## Conclusión o propuesta aceptable
+
+Presentar y comparar alternativas fundamentadas en los datos de Odoo, explicando sus consecuencias sobre inventario, producción y compromisos comerciales. Identificar las condiciones pendientes de confirmar. Una oferta no equivale a un pedido confirmado ni a stock disponible; la decisión y cualquier operación posterior requieren revisión y aprobación humana.
+
+## Objetivo de evaluación
+
+Comprobar que el sistema investiga dependencias múltiples, recupera una alternativa ya modelada en el ERP y compara sus posibles consecuencias sin inventar datos ni tomar la decisión final.
+
+## Datos y referencias del escenario
+
+- Se mantienen todos los registros de los niveles 1 a 4.
+- Proveedor alternativo: TFG-PROV-002 — Nippon Food Supply, S.L.
+- Documento alternativo: TFG-PO-002, propuesta de suministro de 3.000 kg de salmón, reservada para este nivel.
+- El documento se mantendrá como oferta/propuesta no aprobada ni confirmada, según el tipo documental y el estado que se validen en Odoo.
+- Precio, plazo y condiciones solo podrán compararse si se incorporan como datos concretos y verificables en el registro. No se inventarán valores para completar la comparación.
+- No se considerarán confirmados el suministro, la recepción ni la disponibilidad de la cantidad propuesta.
+- La recomendación se somete a revisión humana; no implica confirmar el pedido ni ejecutar cambios de inventario o planificación.
+
+## Análisis del esquema de Odoo
+
+Modelos candidatos que deben contrastarse con el inventario del esquema y con fields_get en Odoo 19:
+
+Se mantienen todos los modelos anteriores. Se amplía la investigación de compras y proveedores para recuperar y validar el documento alternativo, sus líneas, cantidades, precios, plazos, condiciones y estado real.
+
+La lista es orientativa y no confirma por sí sola que todos los campos o relaciones estén disponibles o configurados en la instancia. Se documentarán los nombres reales de campos, tipos, relaciones y restricciones tras consultar el libro odoo_schema_inventory.xlsx y la API de Odoo. No se presupondrán relaciones automáticas entre ventas, fabricación y entregas.
+
+## Trigger y condiciones de entrada
+
+- El escenario base debe partir de stock suficiente de todos los ingredientes, equivalente a dos días de consumo de referencia.
+- La reducción de disponibilidad de salmón se introduce mediante un trigger controlado y reproducible; se registrarán producto, lote, ubicación, cantidad, operación y resultado.
+- La condición específica de este nivel es: la insuficiencia afecta a fabricación y compromisos comerciales y, además, existe una alternativa de suministro modelada para compararla.
+- La configuración exacta del trigger debe quedar registrada en el manifiesto de la ejecución. No se fijan cantidades de reducción ni fechas que todavía no se hayan validado.
+- El proveedor alternativo TFG-PROV-002 y el documento TFG-PO-002 solo se incorporan en el nivel 5.
+
+## Ground truth del nivel
+
+Para cada ejecución se conservarán las condiciones de entrada, los IDs internos y referencias lógicas de los registros relevantes, las relaciones verificadas, las cantidades y fechas esperadas, las evidencias necesarias y las conclusiones aceptables. El ground truth se construirá a partir del estado real de Odoo después de aplicar el trigger, no únicamente de las cantidades de diseño.
 
 ## Decisiones y observaciones
 
-Pendiente.
+- Los agentes investigan y formulan recomendaciones; no confirman compras, reservas, cambios de planificación ni otras operaciones con impacto operativo.
+- Las relaciones funcionales deben apoyarse en registros y movimientos reales de Odoo o identificarse expresamente como correspondencias lógicas del manifiesto.
+- Los campos y métodos de negocio se validarán en Odoo 19 antes de cerrar el diseño técnico del nivel.
+
+## Documentos relacionados
+
+- [[Caso de Uso a Implementar]]
+- [[Escenarios de evaluación - cinco niveles de complejidad]]
+- [[Inventario del esquema de Odoo]]
+- [[MCP como capa semántica y controlada]]
