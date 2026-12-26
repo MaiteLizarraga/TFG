@@ -24,7 +24,7 @@ Determinar la disponibilidad efectiva de salmón y cuantificar el déficit o rie
 
 Toda la información del nivel 1, ampliada con movimientos pendientes, reservas, ubicaciones y fechas de caducidad de los cinco ingredientes.
 
-Este nivel es acumulativo: conserva los datos y las relaciones de los niveles anteriores y añade únicamente la complejidad indicada aquí. Los cinco niveles parten del mismo escenario base estable; el trigger del retraso en la entrega de salmón por parte del proveedor principal se configura para cada variante experimental.
+Este nivel es acumulativo: conserva los datos y las relaciones de los niveles anteriores y añade únicamente la complejidad indicada aquí. Los cinco niveles parten del mismo escenario base estable. Se utiliza un único trigger reutilizable para introducir el retraso en cada experimento, ejecutándolo sobre el estado base restaurado. La duración del retraso es un parámetro configurable del mismo trigger y puede variar según la variante experimental.
 
 ## Información que debe recuperar
 
@@ -70,9 +70,9 @@ La lista es orientativa y no confirma por sí sola que todos los campos o relaci
 ## Trigger y condiciones de entrada
 
 - El escenario base debe partir de stock suficiente de todos los ingredientes, equivalente a dos días de consumo de referencia.
-- El trigger representará un retraso en la entrega de salmón comunicado por Atlántico Fresh Foods, S.L.; su duración concreta se definirá para esta variante experimental. Se registrarán la fecha inicialmente prevista, la nueva fecha comunicada, la recepción asociada y el efecto sobre la disponibilidad prevista.
+- Se utilizará el mismo trigger reutilizable para representar el retraso comunicado por Atlántico Fresh Foods, S.L. en la entrega de salmón. La duración será un parámetro de la ejecución y se definirá para alcanzar la condición de entrada de este nivel. Se registrarán la fecha inicialmente prevista, la nueva fecha comunicada, la recepción asociada y el efecto sobre la disponibilidad prevista.
 - La condición específica de este nivel es: tras el trigger, el stock utilizable de salmón resulta insuficiente para cubrir las necesidades previstas.
-- La configuración exacta del trigger debe quedar registrada en el manifiesto de la ejecución. La duración y las fechas concretas del retraso se definirán para esta variante experimental.
+- El manifiesto registrará los parámetros de la ejecución del trigger reutilizable, incluida su duración, las fechas aplicadas, la recepción afectada y el efecto observado sobre la disponibilidad. Así se podrá reproducir cada variante desde el mismo escenario base.
 - El proveedor alternativo TFG-PROV-002 y el documento TFG-PO-002 solo se incorporan en el nivel 5.
 
 ## Ground truth del nivel
