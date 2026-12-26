@@ -180,7 +180,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Configurar la conexión a PostgreSQL con los parámetros del contenedor. | [x] | [x] | [ ] | [ ] |
 | Comprobar la conectividad y la autenticación desde DBeaver. | [x] | [x] | [ ] | [ ] |
 | Localizar el esquema y las tablas de la base de datos de Odoo. | [x] | [x] | [ ] | [ ] |
-| Verificar que la herramienta se utiliza únicamente para inspección técnica. | [ ] | [ ] | [ ] | [ ] |
+| Verificar que la herramienta se utiliza únicamente para inspección técnica. | [x] | [x] | [ ] | [ ] |
 | Confirmar que la inspección directa de PostgreSQL se limita al análisis técnico y no será el mecanismo de acceso de los agentes. | [x] | [x] | [ ] | [ ] |
 
 ### 3. Inventario técnico y análisis del esquema de Odoo
@@ -530,7 +530,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Comprobar condiciones de acceso, cuotas y precios publicados. | [ ] | [ ] | [ ] | [ ] |
 | Fijar versiones y parámetros de cada modelo candidato. | [ ] | [ ] | [ ] | [ ] |
 | Documentar exclusiones y motivos de selección. | [ ] | [ ] | [ ] | [ ] |
-| 🟠 Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | [x] | [ ] | [ ] | [ ] |
+| 🟠 Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | [ ] | [ ] | [ ] | [ ] |
 | Preparar un conjunto fijo de casos de prueba representativos. | [ ] | [ ] | [ ] | [ ] |
 | Congelar las versiones de prompts y esquemas de salida. | [ ] | [ ] | [ ] | [ ] |
 | Fijar parámetros de inferencia comunes cuando sean comparables. | [ ] | [ ] | [ ] | [ ] |
@@ -745,6 +745,20 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Concretar el flujo HITL de los evaluadores: invocaciones, contratos de entrada y salida entre `IncidentAnalysis`, juez, optimizador y Streamlit, y presentación diferenciada de resultados no evaluables. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir cómo se persistirán y correlacionarán los resultados del juez y del optimizador con la investigación, la incidencia de origen y las trazas. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Ejecutar pruebas técnicas de extremo a extremo. | [ ] | [ ] | [ ] | [ ] |
+| Preparar la estructura de pruebas unitarias y de integración y configurar su ejecución automatizada. | [ ] | [ ] | [ ] | [ ] |
+| Implementar pruebas unitarias de validación de esquemas y contratos JSON. | [ ] | [ ] | [ ] | [ ] |
+| Implementar pruebas unitarias de `OdooAPIClient`, incluyendo autenticación, serialización, timeouts y errores. | [ ] | [ ] | [ ] | [ ] |
+| Implementar pruebas unitarias de cada herramienta MCP, incluidos filtros, límites y autorización. | [ ] | [ ] | [ ] | [ ] |
+| Implementar pruebas de los nodos, transiciones, reducers y routing de LangGraph. | [ ] | [ ] | [ ] | [ ] |
+| Implementar pruebas de los contratos de entrada y salida de cada agente. | [ ] | [ ] | [ ] | [ ] |
+| Implementar pruebas de las validaciones del `IncidentAnalysis` y de su versionado. | [ ] | [ ] | [ ] | [ ] |
+| Implementar pruebas del LLM-as-a-Judge con respuestas de referencia y casos límite. | [ ] | [ ] | [ ] | [ ] |
+| Implementar pruebas del optimizador con soluciones conocidas y escenarios inviables. | [ ] | [ ] | [ ] | [ ] |
+| Implementar pruebas negativas de solo lectura y de rechazo de operaciones no autorizadas. | [ ] | [ ] | [ ] | [ ] |
+| Implementar pruebas frente a prompt injection y contenido no confiable recuperado de Odoo. | [ ] | [ ] | [ ] | [ ] |
+| Implementar pruebas de idempotencia, duplicación de eventos y reanudación tras interrupciones. | [ ] | [ ] | [ ] | [ ] |
+| Implementar pruebas de concurrencia, límites de llamadas, timeouts y cancelación. | [ ] | [ ] | [ ] | [ ] |
+| Ejecutar pruebas de regresión al modificar prompts, modelos, herramientas o contratos. | [ ] | [ ] | [ ] | [ ] |
 | Preparar un entorno de prueba reproducible. | [ ] | [ ] | [ ] | [ ] |
 | Probar recepción del evento desde Odoo. | [ ] | [ ] | [ ] | [ ] |
 | Probar inicialización del estado y creación de la investigación. | [ ] | [ ] | [ ] | [ ] |
@@ -770,6 +784,12 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Registrar versiones de código, prompts, modelos y datos por ejecución. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Analizar resultados técnicos, semánticos y operativos, así como errores, omisiones, discrepancias y limitaciones. | [x] | [ ] | [ ] | [ ] |
 | Documentar resultados experimentales y conclusiones en la memoria del TFG. | [ ] | [ ] | [ ] | [ ] |
+| 🟠 Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | [ ] | [ ] | [ ] | [ ] |
+| Preparar la versión final de la memoria y sus anexos. | [ ] | [ ] | [ ] | [ ] |
+| Preparar y verificar el repositorio y los artefactos necesarios para reproducir los experimentos, excluyendo secretos y datos sensibles. | [ ] | [ ] | [ ] | [ ] |
+| Preparar el material de presentación y defensa o vídeo, si lo exige la modalidad de entrega. | [ ] | [ ] | [ ] | [ ] |
+| Realizar una revisión final de enlaces, figuras, tablas, referencias y ficheros entregables. | [ ] | [ ] | [ ] | [ ] |
+| Comprobar que los resultados y afirmaciones de la memoria corresponden a funcionalidades realmente implementadas y pruebas ejecutadas. | [ ] | [ ] | [ ] | [ ] |
 
 ### 10. Seguridad, aspectos éticos y marco normativo
 
