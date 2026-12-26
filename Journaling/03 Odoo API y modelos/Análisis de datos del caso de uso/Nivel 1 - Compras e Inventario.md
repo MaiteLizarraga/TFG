@@ -277,6 +277,141 @@ Los campos de cantidades calculadas servirán como indicadores de contraste, per
 No debemos dar por supuesto que `default_code` contiene TFG-MP-001 ni que la plantilla tiene una única variante. Tampoco debemos considerar que los indicadores calculados de disponibilidad bastan para determinar el stock utilizable.
 
 
+
+### 3. Pedido de compra: TFG-PO-001 — 3.000 kg de salmón
+
+**Alcance del análisis**
+
+En este nivel nos centramos en reconstruir el aprovisionamiento asociado al pedido TFG-PO-001 y en identificar el retraso de un día comunicado por el proveedor. Necesitamos saber qué cantidad de salmón se pidió, a qué proveedor, cuándo estaba prevista su recepción, cuánto se ha recibido y qué información acredita el retraso.
+
+El análisis de las existencias, reservas, lotes y caducidades se desarrolla en el apartado correspondiente al inventario. En este punto solo seguiremos las recepciones y los movimientos vinculados al pedido para poder trazar el suministro. No analizaremos todavía las implicaciones para fabricación, ventas ni las alternativas de suministro.
+
+**Modelos**
+
+Para investigar el pedido debemos considerar dos modelos principales:
+
+- `purchase.order` representa la cabecera del pedido de compra. Contiene la información general del documento, el proveedor, el estado, las fechas y las relaciones con sus líneas y recepciones.
+- `purchase.order.line` representa cada línea del pedido. Permite identificar el producto comprado, la cantidad solicitada, la unidad de medida, la fecha prevista y la cantidad recibida.
+
+La relación entre ambos modelos se establece mediante:
+
+- `purchase.order.order_line` → `purchase.order.line`, relación uno a muchos.
+- `purchase.order.line.order_id` → `purchase.order`, relación muchos a uno.
+
+Por tanto, consultaremos primero la cabecera para localizar TFG-PO-001 y después sus líneas para comprobar que una de ellas corresponde a la variante de salmón del escenario y que la cantidad solicitada es de 3.000 kg.
+
+**Campos de `purchase.order`**
+
+Estos campos permiten recuperar la información general del pedido y seguir su estado de aprovisionamiento.
+
+| Campo | Para qué sirve en esta investigación |
+|---|---|
+| `id` | Identificar el registro mediante el ID interno de Odoo. |
+| `name` | Consultar la referencia del pedido y comprobar si corresponde a TFG-PO-001. |
+| `partner_id` | Identificar el proveedor asociado al pedido. |
+| `state` | Consultar el estado del pedido, por ejemplo, si está en borrador, enviado, confirmado o cerrado. |
+| `date_order` | Consultar la fecha del pedido y comprobar el momento en que se inició el proceso de compra. |
+| `date_approve` | Consultar la fecha de aprobación o confirmación del pedido, si existe. |
+| `date_planned` | Consultar la fecha prevista a nivel de pedido, si está informada. Debemos contrastarla con la fecha de las líneas. |
+| `order_line` | Recuperar las líneas que componen el pedido. |
+| `currency_id` | Identificar la moneda del pedido. Aporta contexto documental, aunque no es necesaria para determinar el retraso. |
+| `picking_ids` | Recuperar las recepciones vinculadas al pedido. |
+| `picking_type_id` | Identificar el tipo de operación asociado a la recepción, normalmente una operación de entrada. |
+| `receipt_status` | Consultar el estado agregado de recepción del pedido, por ejemplo, si está pendiente, parcialmente recibido o recibido. |
+| `message_ids` | Recuperar los mensajes asociados al pedido y comprobar si existe una comunicación del proveedor sobre el retraso. |
+
+Los campos `name`, `id`, `partner_id` y `order_line` permiten identificar el pedido, su proveedor y las líneas que contiene. Los campos `state`, `date_order`, `date_approve` y `date_planned` aportan información sobre su estado y planificación. Por su parte, `picking_ids`, `picking_type_id` y `receipt_status` permiten seguir la recepción del suministro.
+
+El campo `message_ids` puede aportar evidencia de la comunicación del retraso si esta se ha registrado en el chatter del pedido. No debemos asumir que la comunicación estará almacenada en Odoo: si procede de una fuente externa, conservaremos la fecha comunicada y su evidencia como datos de la incidencia, diferenciándolos de los campos recuperados del ERP.
+
+**Campos de `purchase.order.line`**
+
+Este modelo permite comprobar el detalle del suministro solicitado y contrastar las cantidades pedidas y recibidas.
+
+| Campo | Para qué sirve en esta investigación |
+|---|---|
+| `id` | Identificar la línea mediante el ID interno de Odoo. |
+| `order_id` | Recuperar la cabecera del pedido al que pertenece la línea. |
+| `product_id` | Identificar la variante concreta del producto comprado y comprobar que corresponde al salmón fresco. |
+| `product_qty` | Consultar la cantidad solicitada en la línea. |
+| `product_uom_id` | Identificar la unidad de medida utilizada en la línea. |
+| `product_uom_qty` | Consultar la cantidad expresada en la unidad de medida del producto, cuando corresponda. Debemos contrastarla con `product_qty` y con la unidad de la línea para evitar errores de conversión. |
+| `date_planned` | Consultar la fecha prevista de llegada de esta línea. Es especialmente relevante para establecer la planificación inicial del suministro. |
+| `qty_received` | Consultar la cantidad recibida calculada por Odoo. |
+| `qty_received_manual` | Consultar la cantidad recibida introducida manualmente, si se utiliza ese método. |
+| `qty_received_method` | Identificar cómo se calcula la cantidad recibida, por ejemplo, a partir de movimientos de inventario o mediante actualización manual. |
+| `move_ids` | Recuperar los movimientos de inventario vinculados a la línea de compra. |
+| `state` | Consultar el estado de la línea dentro del proceso de compra. |
+
+Los campos `product_id`, `product_qty`, `product_uom_id` y `date_planned` permiten caracterizar el suministro solicitado. Para conocer cuánto se ha recibido, consultaremos `qty_received` y comprobaremos `qty_received_method` y, cuando corresponda, `qty_received_manual`. La relación `move_ids` permitirá contrastar la cantidad recibida con los movimientos que Odoo haya generado.
+
+No debemos asumir que `product_qty` y `product_uom_qty` representan siempre el mismo valor sin comprobar las unidades y la conversión aplicada. La cantidad de referencia del escenario es de 3.000 kg, por lo que debemos verificar que la línea está expresada en kilogramos o convertirla correctamente.
+
+**Relaciones**
+
+En `purchase.order` hemos identificado las siguientes relaciones:
+
+| Relación | Modelo relacionado | Relevancia para la investigación |
+|---|---|---|
+| `partner_id` | `res.partner` | **Directa.** Permite identificar al proveedor del pedido y comprobar que es Atlántico Fresh Foods, S.L. |
+| `order_line` | `purchase.order.line` | **Directa.** Permite recuperar las líneas y localizar la correspondiente al salmón. |
+| `picking_ids` | `stock.picking` | **Directa.** Permite localizar las recepciones vinculadas al pedido y consultar su estado. |
+| `picking_type_id` | `stock.picking.type` | **Complementaria.** Permite identificar el tipo de operación asociado a la recepción. |
+| `message_ids` | `mail.message` | **Potencial.** Permite comprobar si la comunicación del retraso o alguna nota de seguimiento se ha registrado en el chatter del pedido. |
+
+En `purchase.order.line` hemos identificado las siguientes relaciones:
+
+| Relación | Modelo relacionado | Relevancia para la investigación |
+|---|---|---|
+| `order_id` | `purchase.order` | **Directa.** Permite volver desde la línea hasta la cabecera del pedido. |
+| `product_id` | `product.product` | **Directa.** Permite identificar la variante concreta de salmón incluida en la línea. |
+| `move_ids` | `stock.move` | **Directa.** Permite seguir los movimientos de inventario vinculados a la línea y contrastar las cantidades recibidas. |
+| `product_uom_id` | `uom.uom` | **Directa.** Permite interpretar la cantidad solicitada y comprobar su unidad de medida. |
+| `location_final_id` | `stock.location` | **Complementaria.** Permite consultar la ubicación final prevista, si está informada. |
+| `company_id` | `res.company` | **Contextual.** Identifica la compañía a la que pertenece la línea. |
+| `currency_id` | `res.currency` | **Contextual.** Identifica la moneda utilizada en la línea. |
+| `orderpoint_id` | `stock.warehouse.orderpoint` | **Potencial.** Permite comprobar si la línea se originó a partir de una regla de reabastecimiento. |
+| `product_no_variant_attribute_value_ids` | `product.template.attribute.value` | **Condicional.** Solo será relevante si los atributos sin variante ayudan a distinguir el producto comprado. |
+| `product_template_attribute_value_ids` | `product.template.attribute.value` | **Condicional.** Solo será relevante si los atributos de la plantilla permiten identificar la variante o configuración del producto. |
+| `invoice_lines` | `account.move.line` | **Fuera del alcance de este nivel.** Está relacionada con la facturación, que no es necesaria para investigar el retraso de la entrega. |
+| `sale_line_id` | `sale.order.line` | **Fuera del alcance de este nivel.** La relación con líneas de venta se analizará en el nivel correspondiente a ventas. |
+| `sale_order_id` | `sale.order` | **Fuera del alcance de este nivel.** La relación con pedidos de venta se analizará en el nivel correspondiente a ventas. |
+
+La relación con `stock.picking` permite localizar las recepciones del pedido desde su cabecera. La relación con `stock.move` permite seguir los movimientos desde cada línea de compra. Debemos comprobar en los registros reales cómo se conectan ambos recorridos y no presuponer que todas las recepciones o movimientos tienen el mismo estado o están completados.
+
+**Cómo utilizaremos esta información**
+
+La investigación del pedido seguirá este recorrido:
+
+1. Localizar en `purchase.order` el registro correspondiente a TFG-PO-001 y comprobar su referencia, proveedor y estado.
+2. Recuperar sus líneas mediante `order_line` y localizar la línea cuyo `product_id` corresponde a la variante de salmón TFG-MP-001.
+3. Comprobar la cantidad solicitada, su unidad de medida y la fecha inicialmente prevista de recepción, dando prioridad a la fecha de la línea cuando sea la que planifica el suministro concreto.
+4. Consultar `qty_received` y `qty_received_method` para conocer la cantidad recibida según el mecanismo utilizado por Odoo.
+5. Seguir `picking_ids` y `move_ids` para identificar las recepciones y los movimientos de entrada realmente asociados al pedido y a su línea.
+6. Consultar `message_ids` para comprobar si existe evidencia del retraso en el chatter. Si la comunicación no está registrada en Odoo, utilizar la información externa de la incidencia y mantenerla diferenciada de los datos del ERP.
+7. Comparar la fecha inicialmente prevista con la nueva fecha comunicada y calcular el retraso de un día establecido para este nivel.
+
+La nueva fecha comunicada no debe confundirse con la fecha originalmente planificada en Odoo. Si Odoo no dispone de un registro que recoja esa comunicación, la nueva fecha se conservará como dato externo de la incidencia en el manifiesto de la ejecución. El trigger no debe modificar artificialmente las existencias ni dar por recibida o cancelada una cantidad que no lo esté.
+
+**Qué queda pendiente**
+
+| Elemento | Conclusión |
+|---|---|
+| Identificación del pedido | Recuperar el registro de `purchase.order` y comprobar si `name` corresponde a TFG-PO-001 o si la referencia lógica se conserva en otro campo o en el manifiesto. |
+| Proveedor | Comprobar que `partner_id` apunta al registro de Atlántico Fresh Foods, S.L. identificado en el apartado 1. |
+| Línea de salmón | Recuperar `order_line` y comprobar qué línea contiene la variante identificada como TFG-MP-001. |
+| Cantidad solicitada | Verificar que la cantidad equivale a 3.000 kg y comprobar la unidad y cualquier conversión entre `product_qty` y `product_uom_qty`. |
+| Fechas | Recuperar `date_order`, `date_approve` y las fechas planificadas de cabecera y línea; determinar cuál representa la fecha inicial prevista de recepción. |
+| Cantidad recibida | Consultar `qty_received`, `qty_received_manual` y `qty_received_method`, y contrastar el resultado con los movimientos vinculados. |
+| Recepciones | Recuperar `picking_ids` y comprobar qué recepciones pertenecen realmente al pedido y cuál es su estado. |
+| Movimientos | Recuperar `move_ids` desde la línea y verificar sus vínculos con las recepciones y las cantidades del suministro. |
+| Comunicación del retraso | Comprobar si existe un mensaje relevante en `message_ids`. Si no existe, conservar la comunicación como evidencia externa de la incidencia. |
+| Nueva fecha comunicada | Confirmar la fecha comunicada por el proveedor y calcular el retraso respecto a la fecha inicialmente prevista. No asumir que esta fecha está almacenada en Odoo. |
+| Registro real | Recuperar el pedido, sus líneas, recepciones y movimientos mediante JSON-2 y verificar sus valores y relaciones en Odoo 19. |
+
+La conclusión de este apartado debe basarse en los registros reales del pedido y de su línea, las cantidades y fechas recuperadas, y las recepciones y movimientos efectivamente vinculados. La comunicación del retraso se tratará como evidencia de Odoo únicamente si se encuentra registrada allí; en caso contrario, se identificará expresamente como información externa de la incidencia.
+
+
 ## Trigger y condiciones de entrada
 
 - El escenario base debe partir de stock suficiente de todos los ingredientes, equivalente a dos días de consumo de referencia.
