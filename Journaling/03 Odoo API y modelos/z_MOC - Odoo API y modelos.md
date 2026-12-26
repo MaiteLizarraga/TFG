@@ -20,7 +20,14 @@ tags:
 ## Modelos y estructura de Odoo
 - [[Modelos de compras - purchase.order]]
 - [[Dependencias de módulos Odoo y datos de negocio]]
-- [[Inventario del esquema de Odoo]]
+- [[Análisis de datos del caso de uso/Inventario del esquema de Odoo]]
+
+## Análisis del caso de uso
+- [[Análisis de datos del caso de uso/Nivel 1 - Compras e Inventario]]
+- [[Análisis de datos del caso de uso/Nivel 2 - Disponibilidad de Inventario]]
+- [[Análisis de datos del caso de uso/Nivel 3 - Fabricación]]
+- [[Análisis de datos del caso de uso/Nivel 4 - Ventas y compromisos]]
+- [[Análisis de datos del caso de uso/Nivel 5 - Alternativas de suministro]]
 
 ## Datos de prueba
 - [[Estrategia de datos de prueba]]
