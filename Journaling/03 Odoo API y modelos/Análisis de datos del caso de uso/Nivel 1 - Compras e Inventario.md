@@ -18,17 +18,17 @@ tags:
 
 ## Objetivo del nivel
 
-Identificar y caracterizar la reducción de disponibilidad de salmón, reconstruyendo su contexto de aprovisionamiento y comprobando si el stock restante permite mantener la operativa.
+Identificar y caracterizar el retraso de un día comunicado por el proveedor principal, reconstruyendo su contexto de aprovisionamiento y comprobando si el stock utilizable restante permite mantener la operativa.
 
 ## Datos que incorpora el nivel
 
-Proveedor principal, pedido de compra TFG-PO-001, línea de salmón, recepción prevista o asociada, movimientos de entrada, existencias y lotes de salmón.
+Proveedor principal, pedido de compra TFG-PO-001, línea de salmón, fecha de entrega prevista, nueva fecha comunicada por el proveedor, recepción asociada, movimientos de entrada, existencias y lotes de salmón.
 
 Este nivel es acumulativo: conserva los datos y las relaciones de los niveles anteriores y añade únicamente la complejidad indicada aquí. Los cinco niveles parten del mismo escenario base estable; el trigger de reducción de disponibilidad de salmón se configura para cada variante experimental.
 
 ## Información que debe recuperar
 
-pedido de compra principal, proveedor, producto, cantidad solicitada, cantidad recibida o pendiente, fechas previstas y existencias actuales de salmón.
+pedido de compra principal, proveedor, producto, cantidad solicitada, cantidad recibida o pendiente, fecha de entrega inicialmente prevista, retraso comunicado de un día, nueva fecha prevista y existencias actuales de salmón.
 
 ## Módulos y procesos que debe investigar
 
@@ -36,15 +36,15 @@ Compras, para consultar el pedido y sus líneas; e Inventario, para comprobar la
 
 ## Relaciones que debe identificar
 
-correspondencia entre el pedido de compra, el producto afectado, los movimientos de entrada y la disponibilidad actual.
+correspondencia entre el pedido de compra, el producto afectado, la recepción cuyo plazo se retrasa, los movimientos de entrada y la disponibilidad actual.
 
 ## Evidencias que debe obtener
 
-pedido de compra, línea de salmón, estado de recepción, movimientos relacionados y cantidades disponibles.
+pedido de compra, línea de salmón, fecha inicialmente prevista y fecha comunicada por el proveedor, estado de recepción, movimientos relacionados y cantidades disponibles.
 
 ## Conclusión o propuesta aceptable
 
-identificar la reducción de disponibilidad y explicar que, con las existencias actuales, no se aprecia todavía un impacto operativo sobre la fabricación o las entregas. Debe evitar presentar como real una ruptura de stock que no se ha producido.
+identificar el retraso de un día y explicar que, con las existencias utilizables actuales, no se aprecia todavía un impacto operativo sobre la fabricación o las entregas. Debe evitar presentar como real una ruptura de stock que no se ha producido.
 
 ## Objetivo de evaluación
 
@@ -54,7 +54,7 @@ comprobar que el sistema identifica una incidencia localizada y distingue entre 
 
 - Proveedor principal: TFG-PROV-001 — Atlántico Fresh Foods, S.L.
 - Materia prima: TFG-MP-001 — salmón fresco.
-- Pedido de compra: TFG-PO-001 — 3.000 kg de salmón, equivalente a un día de consumo de referencia.
+- Pedido de compra: TFG-PO-001 — 3.000 kg de salmón, equivalente a un día de consumo de referencia. En el nivel 1, Atlántico Fresh Foods, S.L. comunica un retraso de un día respecto a la fecha de entrega inicialmente prevista.
 - Recepción y movimientos de entrada asociados al pedido, según el flujo efectivamente generado en Odoo.
 - Lotes de salmón y sus cantidades, ubicaciones y fechas de caducidad.
 - El proveedor alternativo y TFG-PO-002 todavía no forman parte de este nivel.
