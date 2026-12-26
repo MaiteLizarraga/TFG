@@ -278,107 +278,25 @@ Si la configuración de Odoo no genera una vinculación automática y verificabl
 
 ## 7. Experimentos: cinco niveles de complejidad
 
-Los cinco experimentos parten del mismo conjunto de datos estable y representan una única incidencia: una reducción inesperada de la disponibilidad de salmón fresco. Cada nivel conserva la información de los anteriores y amplía el alcance de la investigación y las relaciones que deben reconstruirse. La complejidad no equivale necesariamente a una mayor gravedad: en el nivel 1 la reducción todavía no produce un déficit operativo, mientras que en los niveles posteriores sí puede afectar a inventario, fabricación y compromisos comerciales.
+### Nivel 1. Incidencia localizada sin impacto operativo
 
-El escenario base parte de stock suficiente para dos días de consumo de todos los ingredientes. La reducción de salmón se introduce mediante un trigger controlado y reproducible durante cada experimento; no forma parte del estado inicial. No se fija una fecha D0 ni una cronología de retraso de proveedor.
+**Situación:** se reduce la disponibilidad de salmón fresco, pero las existencias utilizables siguen siendo suficientes para cubrir las necesidades operativas previstas. La incidencia puede identificarse en Compras e Inventario, pero todavía no compromete la fabricación ni los pedidos de clientes.
 
-| Experimento | Datos adicionales respecto al anterior | Pregunta/objetivo de evaluación | Resultado esperado |
-|---|---|---|---|
-| **E1 — Compras e Inventario** | Proveedor principal, pedido de compra, recepción prevista, existencias y lotes de salmón. | Identificar el suministro y los lotes que condicionan la disponibilidad tras el trigger, y comprobar si el stock restante es suficiente. | Localizar proveedor, pedido, cantidad afectada, lotes y stock disponible. Determinar que no existe todavía impacto operativo si las existencias utilizables siguen cubriendo las necesidades. |
-| **E2 — Disponibilidad de Inventario** | Movimientos pendientes, reservas, ubicaciones y fechas de caducidad de los cinco ingredientes. | Determinar la disponibilidad efectiva teniendo en cuenta lotes, caducidades, cantidades reservadas y movimientos pendientes. | Cuantificar el déficit o riesgo y justificar qué stock es realmente utilizable. |
-| **E3 — Fabricación** | Dos productos terminados, BoM o BoM equivalentes, dos órdenes de fabricación y lotes de componentes. | Calcular cómo afecta la reducción de salmón a las necesidades de fabricación de ambos formatos. | Identificar órdenes afectadas, necesidades de ingredientes y cantidades potencialmente fabricables. |
-| **E4 — Compromisos comerciales** | Cinco clientes, cinco pedidos de venta, cantidades por formato, fechas y relaciones verificadas con fabricación y entregas. | Reconstruir el impacto sobre los compromisos comerciales. | Identificar clientes y pedidos afectados, cantidades y posibles prioridades, con evidencias. |
-| **E5 — Alternativas de aprovisionamiento** | Segundo proveedor y oferta/propuesta alternativa de salmón, con cantidad, precio, plazo y condiciones cuando estén documentados. | Comparar la alternativa con el suministro principal y formular una propuesta supervisada. | Presentar opciones, consecuencias y datos pendientes; solicitar revisión y aprobación humana antes de cualquier ejecución. |
-
-### E1 — Nivel 1. Compras e Inventario
-
-**Situación:** se reduce de forma inesperada la disponibilidad de salmón fresco, pero las existencias utilizables que permanecen en el almacén siguen siendo suficientes para cubrir las necesidades operativas previstas. La incidencia puede identificarse en Compras e Inventario, pero todavía no compromete la fabricación ni los pedidos de clientes.
-
-- **Información que debe recuperar:** pedido de compra principal, proveedor, producto, cantidad solicitada, cantidad recibida o pendiente, fechas previstas, existencias actuales y lotes de salmón.
-- **Módulos y procesos que debe investigar:** Compras (purchase), para consultar el pedido y sus líneas; e Inventario (stock), para comprobar recepciones, movimientos de entrada, lotes y existencias.
-- **Relaciones que debe identificar:** correspondencia entre el pedido de compra, el producto afectado, los movimientos de entrada, los lotes y la disponibilidad actual.
-- **Evidencias que debe obtener:** pedido TFG-PO-001, proveedor TFG-PROV-001, línea de salmón TFG-MP-001, recepción y movimientos relacionados, lotes afectados y cantidades disponibles.
-- **Conclusión o propuesta aceptable:** identificar la reducción de disponibilidad y explicar que, con las existencias utilizables, no se aprecia todavía un impacto sobre fabricación o entregas. No debe presentar como real una ruptura de stock que no se ha producido.
-
-**Objetivo:** comprobar que el sistema identifica una incidencia localizada y distingue entre la existencia de una incidencia y la existencia de consecuencias operativas.
-
-### E2 — Nivel 2. Disponibilidad de Inventario
+### Nivel 2. Incidencia con impacto en la disponibilidad de inventario
 
 **Situación:** la reducción de disponibilidad hace que las existencias utilizables de salmón sean insuficientes para cubrir las necesidades previstas. La investigación debe distinguir entre stock físico, cantidades reservadas, movimientos pendientes y disponibilidad efectiva.
 
-- **Información que debe recuperar:** toda la información del nivel 1, además de existencias por ubicación y lote, cantidades reservadas, movimientos pendientes y necesidades previstas de salmón. Debe considerar las fechas de caducidad de los cinco ingredientes.
-- **Módulos y procesos que debe investigar:** Compras e Inventario, incluyendo recepciones, ubicaciones, reservas, movimientos y trazabilidad por lotes y caducidades.
-- **Relaciones que debe identificar:** relación entre la reducción introducida por el trigger, el stock físico, las cantidades reservadas, los movimientos pendientes y la disponibilidad efectiva para los procesos posteriores.
-- **Evidencias que debe obtener:** cantidades físicas y disponibles, reservas, movimientos pendientes, lotes afectados y diferencia entre la demanda prevista y el stock utilizable.
-- **Conclusión o propuesta aceptable:** determinar si existe una ruptura de stock real o potencial y cuantificar el déficit. Puede identificar medidas de gestión de inventario, pero no debe dar por confirmada una alternativa de suministro que no forme parte de los datos disponibles para este nivel.
-
-**Objetivo:** comprobar que el sistema distingue entre existencias físicas y disponibilidad efectiva, y reconstruye correctamente las restricciones de inventario.
-
-### E3 — Nivel 3. Fabricación
+### Nivel 3. Incidencia con impacto en Fabricación
 
 **Situación:** la disponibilidad insuficiente de salmón afecta a una o varias órdenes de fabricación que necesitan ese producto como componente. La investigación debe determinar qué producción puede iniciarse o completarse con las existencias disponibles y qué órdenes quedan en riesgo.
 
-- **Información que debe recuperar:** toda la información anterior, además de listas de materiales (BoM), órdenes de fabricación, cantidades de componentes requeridas, cantidades consumidas y pendientes, fechas planificadas y estado de las órdenes.
-- **Módulos y procesos que debe investigar:** Compras, Inventario y Fabricación, incluyendo aprovisionamiento de componentes, disponibilidad para producción y planificación de órdenes de fabricación.
-- **Relaciones que debe identificar:** relación entre el stock disponible de salmón, las cantidades requeridas por las BoM y las órdenes de fabricación de los dos formatos de bandeja.
-- **Evidencias que debe obtener:** órdenes de fabricación TFG-MO-001 y TFG-MO-002, necesidades de salmón, disponibilidad utilizable, movimientos de consumo y fechas de producción que podrían verse comprometidas.
-- **Conclusión o propuesta aceptable:** identificar qué órdenes están en riesgo, cuantificar el impacto y explicar qué parte de la producción puede mantenerse. Puede proponer reprogramar o priorizar órdenes si la propuesta se apoya en cantidades y fechas disponibles.
-
-**Objetivo:** comprobar que el sistema reconstruye las dependencias entre aprovisionamiento, inventario y fabricación.
-
-### E4 — Nivel 4. Ventas y compromisos
+### Nivel 4. Incidencia con impacto en los compromisos comerciales
 
 **Situación:** la disponibilidad insuficiente de salmón afecta a la producción de productos terminados necesarios para satisfacer pedidos de varios clientes. Algunas entregas pueden incumplirse si no se modifica la planificación.
 
-- **Información que debe recuperar:** toda la información anterior, además de pedidos de venta, productos solicitados, cantidades pendientes de entrega, fechas comprometidas y movimientos de salida asociados.
-- **Módulos y procesos que debe investigar:** Compras, Inventario, Fabricación y Ventas. Debe analizar el aprovisionamiento, la producción y los compromisos de entrega a clientes.
-- **Relaciones que debe identificar:** relación entre la disponibilidad de salmón, las órdenes de fabricación afectadas, los productos terminados y los pedidos de venta que dependen de ellos.
-- **Evidencias que debe obtener:** pedidos TFG-SO-001 a TFG-SO-005, clientes afectados, cantidades pendientes, fechas comprometidas, órdenes de fabricación relacionadas y estimación del retraso potencial.
-- **Conclusión o propuesta aceptable:** reconstruir el impacto sobre los compromisos comerciales e identificar qué clientes y pedidos están afectados. Puede proponer modificar la planificación, priorizar pedidos o negociar nuevas fechas, indicando consecuencias y limitaciones.
-
-**Objetivo:** comprobar que el sistema reconstruye el impacto transversal desde el inventario y la fabricación hasta los compromisos con los clientes.
-
-### E5 — Nivel 5. Alternativas de aprovisionamiento
+### Nivel 5. Incidencia transversal con alternativas y dependencias múltiples
 
 **Situación:** la reducción de disponibilidad compromete la cobertura de las necesidades de fabricación y afecta a varios pedidos de clientes. El ERP contiene una alternativa de aprovisionamiento mediante un segundo proveedor, que debe investigarse y compararse con la situación actual. Esta alternativa solo se incorpora en este nivel.
-
-- **Información que debe recuperar:** toda la información anterior, además de la oferta o propuesta alternativa del segundo proveedor, sus cantidades y condiciones de suministro, y la información necesaria para valorar su efecto sobre la planificación.
-- **Módulos y procesos que debe investigar:** los cuatro módulos, ampliando la investigación a las relaciones entre proveedores, aprovisionamiento, disponibilidad global, fabricación, planificación y compromisos comerciales.
-- **Relaciones que debe identificar:** dependencias entre el proveedor principal y el alternativo, cantidades de salmón disponibles o pendientes, órdenes de fabricación afectadas y pedidos de venta y fechas comprometidas.
-- **Evidencias que debe obtener:** reducción de disponibilidad, déficit de materia prima, órdenes de fabricación y pedidos afectados, y datos documentados de la alternativa de aprovisionamiento.
-- **Conclusión o propuesta aceptable:** presentar y comparar alternativas fundamentadas en los datos de Odoo, explicando sus consecuencias sobre inventario, producción y compromisos comerciales. Debe identificar condiciones pendientes y no asumir que una oferta equivale a un suministro aprobado o confirmado.
-
-**Objetivo:** comprobar que el sistema investiga dependencias múltiples, recupera una alternativa ya modelada en el ERP y compara sus consecuencias sin tomar la decisión final.
-
-### Reglas de comparabilidad
-
-- Cada experimento conserva los datos y relaciones de los niveles anteriores.
-- Las ampliaciones se registran como cambios explícitos de la variante.
-- El escenario base comienza con stock suficiente de todos los ingredientes, incluido el salmón.
-- El trigger de reducción de salmón debe ser reproducible y quedar documentado: producto, lote, ubicación, cantidad, operación y resultado.
-- El nivel 1 debe conservar disponibilidad suficiente tras el trigger; el nivel 2 debe producir insuficiencia de disponibilidad utilizable. Las condiciones de los niveles 3 y 4 deben permitir observar la propagación hacia fabricación y ventas.
-- El proveedor alternativo solo se incorpora en E5.
-- Una oferta alternativa no se considera suministro confirmado hasta que exista el documento correspondiente y su estado se haya verificado en Odoo.
-- No se propondrán ingredientes sustitutivos si no están modelados y validados en la BoM o en el proceso productivo.
-- Los agentes pueden analizar y proponer; las compras, reservas, cambios de planificación y demás acciones con impacto operativo quedan sujetas a revisión humana.
-
-### Ground truth y recorridos de referencia
-
-Cada nivel dispondrá de una referencia conocida que se concretará a partir de los registros sintéticos realmente creados en Odoo. No es una respuesta textual que el sistema deba reproducir, sino una especificación de hechos, relaciones y evidencias relevantes para evaluar su investigación.
-
-Para cada nivel se conservarán:
-
-- **Condiciones de entrada:** estado de los registros y efecto del trigger correspondiente.
-- **Registros relevantes:** pedidos de compra y venta, productos, movimientos, lotes, órdenes de fabricación y demás entidades consultables.
-- **Relaciones esperadas:** vínculos entre proveedores, productos, inventario, componentes, órdenes de fabricación y pedidos de clientes.
-- **Evidencias necesarias:** datos que respaldan el diagnóstico, las cantidades y las consecuencias identificadas.
-- **Resultados esperados:** hechos que el sistema debería identificar, impactos que debería descartar o confirmar y conclusiones aceptables.
-- **Recorrido de referencia:** consultas y relaciones que permiten reconstruir el escenario y contrastar el recorrido realizado por los agentes.
-
-Las referencias lógicas principales son TFG-PO-001, TFG-MO-001, TFG-MO-002, TFG-SO-001 a TFG-SO-005 y TFG-PO-002 (solo nivel 5). El manifiesto mantendrá la correspondencia entre estas referencias y los identificadores internos reales de Odoo.
-
-La cantidad de salmón retirada o afectada por el trigger, el lote, la ubicación y el mecanismo de inventario se definirán para cada variante experimental. El ground truth se construirá a partir del estado real de Odoo después de aplicar el trigger; no se asumirá que una relación o movimiento existe si el ERP no lo ha generado.
-
 ## 8. Generación mediante API JSON-2 / ORM
 
 ### Decisión de acceso
