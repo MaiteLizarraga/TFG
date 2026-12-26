@@ -24,7 +24,7 @@ Reconstruir la dependencia entre la disponibilidad de salmón, las listas de mat
 
 Toda la información de los niveles 1 y 2, además de los dos productos terminados, la lista de materiales (BoM) o las BoM equivalentes, las órdenes de fabricación y los movimientos de consumo de componentes.
 
-Este nivel es acumulativo: conserva los datos y las relaciones de los niveles anteriores y añade únicamente la complejidad indicada aquí. Los cinco niveles parten del mismo escenario base estable; el trigger de reducción de disponibilidad de salmón se configura para cada variante experimental.
+Este nivel es acumulativo: conserva los datos y las relaciones de los niveles anteriores y añade únicamente la complejidad indicada aquí. Los cinco niveles parten del mismo escenario base estable; el trigger del retraso en la entrega de salmón por parte del proveedor principal se configura para cada variante experimental.
 
 ## Información que debe recuperar
 
@@ -72,7 +72,7 @@ La lista es orientativa y no confirma por sí sola que todos los campos o relaci
 - El escenario base debe partir de stock suficiente de todos los ingredientes, equivalente a dos días de consumo de referencia.
 - El trigger representará un retraso en la entrega de salmón comunicado por Atlántico Fresh Foods, S.L.; su duración concreta se definirá para esta variante experimental. Se registrarán la fecha inicialmente prevista, la nueva fecha comunicada, la recepción asociada y el efecto sobre la disponibilidad prevista.
 - La condición específica de este nivel es: la insuficiencia de salmón compromete al menos una necesidad de fabricación que debe determinarse a partir de las BoM y las órdenes reales.
-- La configuración exacta del trigger debe quedar registrada en el manifiesto de la ejecución. No se fijan cantidades de reducción ni fechas que todavía no se hayan validado.
+- La configuración exacta del trigger debe quedar registrada en el manifiesto de la ejecución. La duración y las fechas concretas del retraso se definirán para esta variante experimental.
 - El proveedor alternativo TFG-PROV-002 y el documento TFG-PO-002 solo se incorporan en el nivel 5.
 
 ## Ground truth del nivel
