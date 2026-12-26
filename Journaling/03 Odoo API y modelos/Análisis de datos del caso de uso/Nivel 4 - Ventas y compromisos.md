@@ -14,7 +14,7 @@ tags:
 
 ### Nivel 4. Incidencia con impacto en los compromisos comerciales
 
-**Situación:** el retraso comunicado por Atlántico Fresh Foods, S.L. reduce la disponibilidad prevista de salmón y la disponibilidad insuficiente de salmón afecta a la producción de productos terminados necesarios para satisfacer pedidos de varios clientes. Algunas entregas pueden incumplirse si no se modifica la planificación.
+**Situación:** el retraso comunicado por Atlántico Fresh Foods, S.L. reduce la disponibilidad prevista de salmón y afecta a la producción de productos terminados necesarios para satisfacer pedidos de varios clientes. Algunas entregas pueden incumplirse si no se modifica la planificación.
 
 ## Objetivo del nivel
 
