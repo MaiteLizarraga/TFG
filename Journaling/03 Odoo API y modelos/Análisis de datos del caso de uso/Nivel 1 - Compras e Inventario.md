@@ -24,7 +24,7 @@ Identificar y caracterizar el retraso de un día comunicado por el proveedor pri
 
 Proveedor principal, pedido de compra TFG-PO-001, línea de salmón, fecha de entrega prevista, nueva fecha comunicada por el proveedor, recepción asociada, movimientos de entrada, existencias y lotes de salmón.
 
-Este nivel es acumulativo: conserva los datos y las relaciones de los niveles anteriores y añade únicamente la complejidad indicada aquí. Los cinco niveles parten del mismo escenario base estable; el trigger de reducción de disponibilidad de salmón se configura para cada variante experimental.
+Este nivel es acumulativo: conserva los datos y las relaciones de los niveles anteriores y añade únicamente la complejidad indicada aquí. Los cinco niveles parten del mismo escenario base estable; el trigger del retraso en la entrega de salmón por parte del proveedor principal se configura para cada variante experimental.
 
 ## Información que debe recuperar
 
