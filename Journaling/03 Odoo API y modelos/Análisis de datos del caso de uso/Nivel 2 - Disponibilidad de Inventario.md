@@ -12,7 +12,9 @@ tags:
 
 ## Situación del escenario
 
-La reducción de disponibilidad de salmón hace que las existencias utilizables sean insuficientes para cubrir las necesidades previstas. La investigación debe distinguir entre stock físico, cantidades reservadas, movimientos pendientes y disponibilidad efectiva, teniendo en cuenta ubicaciones, lotes y caducidades.
+### Nivel 2. Incidencia con impacto en la disponibilidad de inventario
+
+**Situación:** la reducción de disponibilidad hace que las existencias utilizables de salmón sean insuficientes para cubrir las necesidades previstas. La investigación debe distinguir entre stock físico, cantidades reservadas, movimientos pendientes y disponibilidad efectiva.
 
 ## Objetivo del nivel
 
@@ -26,27 +28,27 @@ Este nivel es acumulativo: conserva los datos y las relaciones de los niveles an
 
 ## Información que debe recuperar
 
-Existencias por producto, ubicación y lote; cantidades reservadas; entradas y salidas pendientes; stock previsto; fechas de caducidad; necesidades previstas de salmón; cantidades físicas y realmente utilizables; diferencia entre disponibilidad y necesidad.
+toda la información del nivel 1, además de existencias por ubicación y lote, cantidades reservadas, movimientos de inventario pendientes y necesidades previstas de salmón.
 
 ## Módulos y procesos que debe investigar
 
-Compras e Inventario (purchase, stock). Investigar recepciones, ubicaciones internas, reservas, movimientos de entrada y salida, lotes, caducidades y disponibilidad para los procesos posteriores.
+Compras e Inventario, incluyendo recepciones, ubicaciones, reservas, movimientos y trazabilidad por lotes y caducidades.
 
 ## Relaciones que debe identificar
 
-Relación entre el trigger y los lotes/ubicaciones afectados; relación entre stock físico, cantidades reservadas, movimientos pendientes y disponibilidad efectiva; correspondencia entre necesidades previstas y existencias utilizables.
+relación entre la reducción introducida por el trigger, el stock físico, las cantidades reservadas y la disponibilidad efectiva para los procesos posteriores.
 
 ## Evidencias que debe obtener
 
-Toda la evidencia del nivel 1, más cantidades por ubicación y lote, reservas, movimientos pendientes, fechas de caducidad y cálculo del déficit de salmón. Debe quedar claro qué cantidades se consideran utilizables y por qué.
+cantidades físicas y disponibles, reservas existentes, movimientos pendientes, lotes afectados y diferencia entre la demanda prevista y el stock utilizable.
 
 ## Conclusión o propuesta aceptable
 
-Determinar si existe una ruptura de stock real o potencial y cuantificar el déficit, explicando las diferencias entre stock físico y disponible. Puede señalar medidas de gestión de inventario, pero no considerar confirmada una alternativa de suministro que no está incluida en este nivel.
+determinar si existe una ruptura de stock real o potencial y cuantificar el déficit. Puede identificar medidas de gestión de inventario, pero no debe dar por confirmada una alternativa de suministro que no forme parte de los datos disponibles para este nivel.
 
 ## Objetivo de evaluación
 
-Comprobar que el sistema distingue entre existencias físicas y disponibilidad efectiva, interpreta las restricciones de lotes y caducidades y reconstruye correctamente el déficit de inventario.
+comprobar que el sistema distingue entre existencias físicas y disponibilidad efectiva, y que reconstruye correctamente las restricciones de inventario.
 
 ## Datos y referencias del escenario
 
