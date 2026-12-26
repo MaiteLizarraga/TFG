@@ -34,7 +34,7 @@ Referencia: [[Carga de datos dummy]].
 
 El escenario representa una empresa ficticia **fabricante y distribuidora de sushi**. Compra ingredientes frescos, fabrica bandejas de sushi en dos formatos y distribuye los productos terminados a varios clientes.
 
-La incidencia que se evaluará es una **reducción inesperada de la disponibilidad de salmón fresco**, materia prima crítica para la fabricación. El escenario base parte de una situación estable: todos los ingredientes están disponibles en cantidad suficiente para atender el plan de fabricación. La reducción de existencias de salmón se introducirá posteriormente mediante el trigger del experimento, no como una condición inicial.
+La incidencia que se evaluará es un **retraso en la entrega de salmón fresco por parte del proveedor principal, Atlántico Fresh Foods, S.L.**, que reduce temporalmente la disponibilidad prevista de esta materia prima crítica para la fabricación. En el nivel 1, el retraso será de un día respecto a la fecha de entrega prevista. En los niveles siguientes se concretará la duración y el alcance del retraso según la complejidad evaluada. El escenario base parte de una situación estable: todos los ingredientes están disponibles en cantidad suficiente para atender el plan de fabricación. El retraso se introducirá mediante el trigger de cada experimento, no como una condición inicial.
 
 El escenario recorre los cuatro módulos funcionales del TFG:
 
@@ -43,7 +43,7 @@ El escenario recorre los cuatro módulos funcionales del TFG:
 3. Fabricación (`mrp`): listas de materiales y órdenes de fabricación.
 4. Ventas (`sale_management`): pedidos de clientes y compromisos de entrega.
 
-No se fija por ahora una cronología de retraso de proveedor ni una fecha D0. Las fechas operativas que Odoo necesite se definirán al preparar cada ejecución, manteniendo el escenario reproducible mediante el manifiesto.
+El nivel 1 representa un retraso de un día en la entrega del pedido principal. Para los niveles posteriores, la duración y las fechas concretas del retraso se definirán al preparar cada variante experimental. Las fechas operativas que Odoo necesite se registrarán en el manifiesto para mantener la reproducibilidad.
 
 ### 2.2. Magnitud de la operación
 
@@ -138,14 +138,14 @@ Para la primera versión se asignarán 1.000 bandejas de cada formato a cada cli
 
 | Referencia lógica | Documento Odoo | Contenido de referencia |
 |---|---|---|
-| `TFG-PO-001` | Pedido de compra principal | Compra de 3.000 kg de salmón fresco al proveedor principal, equivalente a un día de consumo de referencia. No se considera retrasado en el escenario base. |
+| `TFG-PO-001` | Pedido de compra principal | Compra de 3.000 kg de salmón fresco al proveedor principal, equivalente a un día de consumo de referencia. No está retrasado en el escenario base; el trigger del nivel 1 introducirá un retraso de un día. |
 | `TFG-SO-001` a `TFG-SO-005` | Pedidos de venta | Un pedido por cliente, con 1.000 bandejas de 10 piezas y 1.000 bandejas de 15 piezas por pedido. |
 | `TFG-MO-001` | Orden de fabricación | 5.000 bandejas de 10 piezas. |
 | `TFG-MO-002` | Orden de fabricación | 5.000 bandejas de 15 piezas. |
 | `TFG-BOM-001` | BoM lógica | Receta común de cinco ingredientes; técnicamente podrá materializarse en una o dos BoM según las restricciones verificadas en Odoo. |
 | `TFG-PO-002` | Oferta/pedido alternativo | Solo en el nivel 5: propuesta de suministro de salmón por el proveedor alternativo, todavía no aprobada ni confirmada. |
 
-Las cantidades de los documentos se corresponden con el volumen diario de referencia. La compra principal de 3.000 kg representa un día de consumo de salmón; no se presupone que su recepción esté retrasada. La propuesta alternativa se reservará para el experimento de nivel 5.
+Las cantidades de los documentos se corresponden con el volumen diario de referencia. La compra principal de 3.000 kg representa un día de consumo de salmón. En el escenario base su recepción no está retrasada; el retraso de un día se introducirá en el nivel 1 mediante el trigger. La propuesta alternativa se reservará para el experimento de nivel 5.
 
 Las referencias `TFG-PO-...`, `TFG-SO-...`, `TFG-MO-...` y `TFG-BOM-...` son IDs lógicos del conjunto de prueba. No implican que Odoo permita asignar esos valores directamente a los nombres secuenciales de los documentos. El manifiesto guardará la correspondencia entre cada referencia lógica y los IDs internos reales.
 
@@ -167,7 +167,7 @@ Se propone mantener un stock inicial equivalente a dos días de consumo:
 
 Los productos terminados pueden partir de cero o de una cantidad explícita que se defina para cada experimento. Para la primera versión se recomienda partir de cero para que la producción diaria y los pedidos de venta sean trazables.
 
-El trigger del escenario modificará posteriormente la disponibilidad de salmón mediante una operación de inventario coherente con Odoo. El volumen y el mecanismo exactos de la reducción se definirán en el diseño del trigger y quedarán registrados como parte de la variante experimental. El estado inicial del resto de ingredientes permanecerá estable, salvo que un experimento indique expresamente lo contrario.
+El trigger representará el retraso comunicado por Atlántico Fresh Foods, S.L. en la entrega del pedido TFG-PO-001. En el nivel 1, la recepción prevista se desplazará un día respecto a la fecha inicialmente acordada. El retraso reduce la disponibilidad de suministro prevista, pero no implica por sí mismo eliminar existencias físicas del almacén. El mecanismo para representar la nueva fecha o la comunicación del proveedor se concretará según los campos y flujos disponibles en Odoo 19; si la nueva fecha es información externa, se conservará como dato de la incidencia y no se asumirá que Odoo la registra automáticamente. La duración y el mecanismo de los niveles posteriores se definirán en sus respectivas variantes experimentales y quedarán registrados en el manifiesto. El estado inicial del resto de ingredientes permanecerá estable, salvo que un experimento indique expresamente lo contrario.
 
 ### 4.2. Trazabilidad por lotes y caducidad
 
@@ -280,7 +280,7 @@ Si la configuración de Odoo no genera una vinculación automática y verificabl
 
 ### Nivel 1. Incidencia localizada sin impacto operativo
 
-**Situación:** se reduce la disponibilidad de salmón fresco, pero las existencias utilizables siguen siendo suficientes para cubrir las necesidades operativas previstas. La incidencia puede identificarse en Compras e Inventario, pero todavía no compromete la fabricación ni los pedidos de clientes.
+**Situación:** Atlántico Fresh Foods, S.L. comunica un retraso de un día en la entrega del pedido principal de salmón fresco. Aunque este retraso reduce la disponibilidad de suministro prevista, las existencias utilizables siguen siendo suficientes para cubrir las necesidades operativas previstas. La incidencia puede identificarse en Compras e Inventario, pero todavía no compromete la fabricación ni los pedidos de clientes.
 
 ### Nivel 2. Incidencia con impacto en la disponibilidad de inventario
 
