@@ -227,7 +227,7 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Auditar los CSV y el libro Excel para revisar recuentos y posibles duplicidades en restricciones e índices. | Revisar el libro Excel en LibreOffice Calc. | [ ] | [ ] | [ ] | [ ] |
 | Completar el análisis de modelos, campos y relaciones de negocio necesarios para el generador de datos. | — | [x] | [ ] | [ ] | [ ] |
 | Completar el análisis de modelos, campos y relaciones de negocio necesarios para el generador de datos. | Determinar el orden de creación de registros y las relaciones que deben validarse durante la carga de datos sintéticos. | [x] | [ ] | [ ] | [ ] |
-| Completar el análisis de modelos, campos y relaciones de negocio necesarios para el generador de datos. | Completar las verificaciones pendientes del inventario de módulos: dependencias directas y transitivas, origen de `api_doc` y configuración de la localización de la compañía. | [ ] | [ ] | [ ] | [ ] |
+| Completar las verificaciones pendientes del inventario de módulos: dependencias directas y transitivas, origen de `api_doc` y configuración de la localización de la compañía. | — | [ ] | [ ] | [ ] | [ ] |
 
 ### 4. Escenario experimental y datos sintéticos
 
