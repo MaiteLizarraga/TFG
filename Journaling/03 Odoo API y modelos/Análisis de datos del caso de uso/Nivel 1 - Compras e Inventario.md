@@ -12,7 +12,9 @@ tags:
 
 ## Situación del escenario
 
-Se reduce de forma inesperada la disponibilidad de salmón fresco, pero las existencias utilizables que permanecen en el almacén siguen siendo suficientes para cubrir las necesidades operativas previstas. La incidencia se identifica en Compras e Inventario, sin que exista todavía un impacto sobre la fabricación ni sobre los pedidos de clientes.
+### Nivel 1. Incidencia localizada sin impacto operativo
+
+**Situación:** se reduce la disponibilidad de salmón fresco, pero las existencias utilizables siguen siendo suficientes para cubrir las necesidades operativas previstas. La incidencia puede identificarse en Compras e Inventario, pero todavía no compromete la fabricación ni los pedidos de clientes.
 
 ## Objetivo del nivel
 
@@ -26,27 +28,27 @@ Este nivel es acumulativo: conserva los datos y las relaciones de los niveles an
 
 ## Información que debe recuperar
 
-Proveedor y producto afectados; cantidad solicitada, recibida y pendiente; fechas previstas disponibles en Odoo; estado de la recepción; movimientos de entrada; cantidades físicas, reservadas y disponibles de salmón; lotes y caducidades relevantes.
+pedido de compra principal, proveedor, producto, cantidad solicitada, cantidad recibida o pendiente, fechas previstas y existencias actuales de salmón.
 
 ## Módulos y procesos que debe investigar
 
-Compras (purchase) e Inventario (stock). Consultar el pedido y sus líneas, la recepción y los movimientos de entrada, así como las existencias y los lotes del producto afectado.
+Compras, para consultar el pedido y sus líneas; e Inventario, para comprobar las recepciones, los movimientos y las existencias.
 
 ## Relaciones que debe identificar
 
-Correspondencia entre proveedor, pedido de compra, línea de salmón, producto, recepción, movimientos de entrada, lotes y disponibilidad actual. Las relaciones deben verificarse en los registros de Odoo.
+correspondencia entre el pedido de compra, el producto afectado, los movimientos de entrada y la disponibilidad actual.
 
 ## Evidencias que debe obtener
 
-Pedido TFG-PO-001; proveedor TFG-PROV-001 (Atlántico Fresh Foods, S.L.); producto TFG-MP-001 (salmón fresco); línea de compra; recepción y movimientos relacionados; lotes afectados; cantidades físicas, reservadas y disponibles tras el trigger.
+pedido de compra, línea de salmón, estado de recepción, movimientos relacionados y cantidades disponibles.
 
 ## Conclusión o propuesta aceptable
 
-Identificar la reducción de disponibilidad y explicar, con las cantidades recuperadas, que las existencias utilizables siguen siendo suficientes. No afirmar que existe una ruptura de stock ni atribuir consecuencias a fabricación o ventas cuando los datos no las respaldan.
+identificar la reducción de disponibilidad y explicar que, con las existencias actuales, no se aprecia todavía un impacto operativo sobre la fabricación o las entregas. Debe evitar presentar como real una ruptura de stock que no se ha producido.
 
 ## Objetivo de evaluación
 
-Comprobar que el sistema identifica una incidencia localizada y distingue entre la existencia de una incidencia de suministro y la existencia de consecuencias operativas.
+comprobar que el sistema identifica una incidencia localizada y distingue entre la existencia de una incidencia y la existencia de consecuencias operativas.
 
 ## Datos y referencias del escenario
 
