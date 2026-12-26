@@ -113,120 +113,121 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Tarea | Subtarea | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF |
 |---|---|:---:|:---:|:---:|:---:|
 | Preparar el entorno local Ubuntu para el TFG. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar la versión de Ubuntu y actualizar los paquetes del sistema. | — | [x] | [x] | [ ] | [ ] |
-| Instalar y verificar Git. | — | [x] | [x] | [ ] | [ ] |
-| Configurar la identidad de Git y la autenticación con GitHub. | — | [x] | [x] | [ ] | [ ] |
-| Clonar el repositorio del TFG en el entorno Ubuntu. | — | [x] | [x] | [ ] | [ ] |
-| Crear y verificar la estructura local de directorios del proyecto. | — | [x] | [x] | [ ] | [ ] |
-| Instalar Docker Engine y el complemento Docker Compose. | — | [x] | [x] | [ ] | [ ] |
-| Añadir el usuario de trabajo al grupo docker y comprobar los permisos. | — | [x] | [x] | [ ] | [ ] |
-| Verificar que Docker puede ejecutar contenedores y que Docker Compose está operativo. | — | [x] | [x] | [ ] | [ ] |
-| Instalar Python y comprobar la versión disponible. | — | [x] | [x] | [ ] | [ ] |
-| Preparar el entorno virtual Python para las herramientas auxiliares del proyecto. | — | [x] | [x] | [ ] | [ ] |
-| Instalar y verificar las herramientas de edición y administración necesarias. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar la conectividad entre el host Ubuntu, los contenedores y los servicios publicados. | — | [x] | [x] | [ ] | [ ] |
-| Documentar los comandos de arranque, parada, inspección de logs y recuperación del entorno. | — | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Comprobar la versión de Ubuntu y actualizar los paquetes del sistema. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Instalar y verificar Git. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Configurar la identidad de Git y la autenticación con GitHub. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Clonar el repositorio del TFG en el entorno Ubuntu. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Crear y verificar la estructura local de directorios del proyecto. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Instalar Docker Engine y el complemento Docker Compose. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Añadir el usuario de trabajo al grupo docker y comprobar los permisos. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Verificar que Docker puede ejecutar contenedores y que Docker Compose está operativo. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Instalar Python y comprobar la versión disponible. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Preparar el entorno virtual Python para las herramientas auxiliares del proyecto. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Instalar y verificar las herramientas de edición y administración necesarias. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Comprobar la conectividad entre el host Ubuntu, los contenedores y los servicios publicados. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno local Ubuntu para el TFG. | Documentar los comandos de arranque, parada, inspección de logs y recuperación del entorno. | [x] | [x] | [ ] | [ ] |
 | Desplegar Odoo 19 Community Edition mediante Docker Compose. | — | [x] | [x] | [ ] | [ ] |
-| Definir el servicio de Odoo en el fichero Docker Compose. | — | [x] | [x] | [ ] | [ ] |
-| Seleccionar y fijar la imagen/versión Odoo 19.0. | — | [x] | [x] | [ ] | [ ] |
-| Configurar el puerto HTTP publicado y comprobar su accesibilidad. | — | [x] | [x] | [ ] | [ ] |
-| Configurar las variables de entorno y parámetros de arranque de Odoo. | — | [x] | [x] | [ ] | [ ] |
-| Configurar el volumen persistente de datos y addons, cuando corresponda. | — | [x] | [x] | [ ] | [ ] |
-| Arrancar el servicio y comprobar que el contenedor permanece operativo. | — | [x] | [x] | [ ] | [ ] |
-| Revisar los logs de inicio y resolver errores de arranque. | — | [x] | [x] | [ ] | [ ] |
-| Acceder a la interfaz web y completar la configuración inicial. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar el reinicio del contenedor y la persistencia de los datos. | — | [x] | [x] | [ ] | [ ] |
+| Desplegar Odoo 19 Community Edition mediante Docker Compose. | Definir el servicio de Odoo en el fichero Docker Compose. | [x] | [x] | [ ] | [ ] |
+| Desplegar Odoo 19 Community Edition mediante Docker Compose. | Seleccionar y fijar la imagen/versión Odoo 19.0. | [x] | [x] | [ ] | [ ] |
+| Desplegar Odoo 19 Community Edition mediante Docker Compose. | Configurar el puerto HTTP publicado y comprobar su accesibilidad. | [x] | [x] | [ ] | [ ] |
+| Desplegar Odoo 19 Community Edition mediante Docker Compose. | Configurar las variables de entorno y parámetros de arranque de Odoo. | [x] | [x] | [ ] | [ ] |
+| Desplegar Odoo 19 Community Edition mediante Docker Compose. | Configurar el volumen persistente de datos y addons, cuando corresponda. | [x] | [x] | [ ] | [ ] |
+| Desplegar Odoo 19 Community Edition mediante Docker Compose. | Arrancar el servicio y comprobar que el contenedor permanece operativo. | [x] | [x] | [ ] | [ ] |
+| Desplegar Odoo 19 Community Edition mediante Docker Compose. | Revisar los logs de inicio y resolver errores de arranque. | [x] | [x] | [ ] | [ ] |
+| Desplegar Odoo 19 Community Edition mediante Docker Compose. | Acceder a la interfaz web y completar la configuración inicial. | [x] | [x] | [ ] | [ ] |
+| Desplegar Odoo 19 Community Edition mediante Docker Compose. | Comprobar el reinicio del contenedor y la persistencia de los datos. | [x] | [x] | [ ] | [ ] |
 | Desplegar PostgreSQL 17 como contenedor independiente. | — | [x] | [x] | [ ] | [ ] |
-| Definir el servicio PostgreSQL en Docker Compose. | — | [x] | [x] | [ ] | [ ] |
-| Fijar la versión mayor PostgreSQL 17. | — | [x] | [x] | [ ] | [ ] |
-| Configurar usuario, contraseña y base de datos inicial. | — | [x] | [x] | [ ] | [ ] |
-| Configurar el volumen persistente de PostgreSQL. | — | [x] | [x] | [ ] | [ ] |
-| Definir la red interna compartida entre Odoo y PostgreSQL. | — | [x] | [x] | [ ] | [ ] |
-| Configurar la dependencia y el orden de arranque de Odoo respecto a PostgreSQL. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar la resolución del servicio PostgreSQL desde el contenedor Odoo. | — | [x] | [x] | [ ] | [ ] |
-| Verificar la conexión y la disponibilidad de PostgreSQL. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar la persistencia de la base de datos tras reiniciar los contenedores. | — | [x] | [x] | [ ] | [ ] |
+| Desplegar PostgreSQL 17 como contenedor independiente. | Definir el servicio PostgreSQL en Docker Compose. | [x] | [x] | [ ] | [ ] |
+| Desplegar PostgreSQL 17 como contenedor independiente. | Fijar la versión mayor PostgreSQL 17. | [x] | [x] | [ ] | [ ] |
+| Desplegar PostgreSQL 17 como contenedor independiente. | Configurar usuario, contraseña y base de datos inicial. | [x] | [x] | [ ] | [ ] |
+| Desplegar PostgreSQL 17 como contenedor independiente. | Configurar el volumen persistente de PostgreSQL. | [x] | [x] | [ ] | [ ] |
+| Desplegar PostgreSQL 17 como contenedor independiente. | Definir la red interna compartida entre Odoo y PostgreSQL. | [x] | [x] | [ ] | [ ] |
+| Desplegar PostgreSQL 17 como contenedor independiente. | Configurar la dependencia y el orden de arranque de Odoo respecto a PostgreSQL. | [x] | [x] | [ ] | [ ] |
+| Desplegar PostgreSQL 17 como contenedor independiente. | Comprobar la resolución del servicio PostgreSQL desde el contenedor Odoo. | [x] | [x] | [ ] | [ ] |
+| Desplegar PostgreSQL 17 como contenedor independiente. | Verificar la conexión y la disponibilidad de PostgreSQL. | [x] | [x] | [ ] | [ ] |
+| Desplegar PostgreSQL 17 como contenedor independiente. | Comprobar la persistencia de la base de datos tras reiniciar los contenedores. | [x] | [x] | [ ] | [ ] |
 | Configurar la base de datos de trabajo `Odoo-tfg`. | — | [x] | [x] | [ ] | [ ] |
-| Crear la base de datos de trabajo. | — | [x] | [x] | [ ] | [ ] |
-| Completar el asistente inicial de configuración de Odoo. | — | [x] | [x] | [ ] | [ ] |
-| Configurar idioma, zona horaria y datos básicos de la compañía. | — | [x] | [x] | [ ] | [ ] |
-| Verificar el acceso con el usuario administrador. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar que la base de datos se mantiene disponible tras reiniciar Odoo. | — | [x] | [x] | [ ] | [ ] |
+| Configurar la base de datos de trabajo `Odoo-tfg`. | Crear la base de datos de trabajo. | [x] | [x] | [ ] | [ ] |
+| Configurar la base de datos de trabajo `Odoo-tfg`. | Completar el asistente inicial de configuración de Odoo. | [x] | [x] | [ ] | [ ] |
+| Configurar la base de datos de trabajo `Odoo-tfg`. | Configurar idioma, zona horaria y datos básicos de la compañía. | [x] | [x] | [ ] | [ ] |
+| Configurar la base de datos de trabajo `Odoo-tfg`. | Verificar el acceso con el usuario administrador. | [x] | [x] | [ ] | [ ] |
+| Configurar la base de datos de trabajo `Odoo-tfg`. | Comprobar que la base de datos se mantiene disponible tras reiniciar Odoo. | [x] | [x] | [ ] | [ ] |
 | Instalar los módulos funcionales `sale_management`, `purchase`, `stock` y `mrp`. | — | [x] | [x] | [ ] | [ ] |
-| Localizar los módulos funcionales en el catálogo de aplicaciones. | — | [x] | [x] | [ ] | [ ] |
-| Instalar el módulo de Compras. | — | [x] | [x] | [ ] | [ ] |
-| Instalar el módulo de Inventario. | — | [x] | [x] | [ ] | [ ] |
-| Instalar el módulo de Fabricación. | — | [x] | [x] | [ ] | [ ] |
-| Instalar el módulo de Ventas. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar que las dependencias se instalan correctamente. | — | [x] | [x] | [ ] | [ ] |
-| Verificar que los menús y modelos funcionales están disponibles. | — | [x] | [x] | [ ] | [ ] |
-| Activar y explorar los datos de demostración de Odoo para pruebas técnicas iniciales. | — | [x] | [x] | [ ] | [ ] |
+| Instalar los módulos funcionales `sale_management`, `purchase`, `stock` y `mrp`. | Localizar los módulos funcionales en el catálogo de aplicaciones. | [x] | [x] | [ ] | [ ] |
+| Instalar los módulos funcionales `sale_management`, `purchase`, `stock` y `mrp`. | Instalar el módulo de Compras. | [x] | [x] | [ ] | [ ] |
+| Instalar los módulos funcionales `sale_management`, `purchase`, `stock` y `mrp`. | Instalar el módulo de Inventario. | [x] | [x] | [ ] | [ ] |
+| Instalar los módulos funcionales `sale_management`, `purchase`, `stock` y `mrp`. | Instalar el módulo de Fabricación. | [x] | [x] | [ ] | [ ] |
+| Instalar los módulos funcionales `sale_management`, `purchase`, `stock` y `mrp`. | Instalar el módulo de Ventas. | [x] | [x] | [ ] | [ ] |
+| Instalar los módulos funcionales `sale_management`, `purchase`, `stock` y `mrp`. | Comprobar que las dependencias se instalan correctamente. | [x] | [x] | [ ] | [ ] |
+| Instalar los módulos funcionales `sale_management`, `purchase`, `stock` y `mrp`. | Verificar que los menús y modelos funcionales están disponibles. | [x] | [x] | [ ] | [ ] |
+| Instalar los módulos funcionales `sale_management`, `purchase`, `stock` y `mrp`. | Activar y explorar los datos de demostración de Odoo para pruebas técnicas iniciales. | [x] | [x] | [ ] | [ ] |
 | Configurar el acceso a la API externa JSON-2 y la autenticación mediante API key. | — | [x] | [x] | [ ] | [ ] |
-| Identificar el endpoint JSON-2 de la instancia Odoo 19. | — | [x] | [x] | [ ] | [ ] |
-| Identificar el mecanismo de autenticación requerido por JSON-2. | — | [x] | [x] | [ ] | [ ] |
-| Generar una API key para el usuario técnico de pruebas. | — | [x] | [x] | [ ] | [ ] |
-| Configurar la API key fuera del código fuente y evitar su inclusión en Git. | — | [x] | [x] | [ ] | [ ] |
-| Preparar una petición HTTP autenticada contra el endpoint JSON-2. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar el tratamiento de respuestas HTTP satisfactorias y errores de autenticación. | — | [x] | [x] | [ ] | [ ] |
+| Configurar el acceso a la API externa JSON-2 y la autenticación mediante API key. | Identificar el endpoint JSON-2 de la instancia Odoo 19. | [x] | [x] | [ ] | [ ] |
+| Configurar el acceso a la API externa JSON-2 y la autenticación mediante API key. | Identificar el mecanismo de autenticación requerido por JSON-2. | [x] | [x] | [ ] | [ ] |
+| Configurar el acceso a la API externa JSON-2 y la autenticación mediante API key. | Generar una API key para el usuario técnico de pruebas. | [x] | [x] | [ ] | [ ] |
+| Configurar el acceso a la API externa JSON-2 y la autenticación mediante API key. | Configurar la API key fuera del código fuente y evitar su inclusión en Git. | [x] | [x] | [ ] | [ ] |
+| Configurar el acceso a la API externa JSON-2 y la autenticación mediante API key. | Preparar una petición HTTP autenticada contra el endpoint JSON-2. | [x] | [x] | [ ] | [ ] |
+| Configurar el acceso a la API externa JSON-2 y la autenticación mediante API key. | Comprobar el tratamiento de respuestas HTTP satisfactorias y errores de autenticación. | [x] | [x] | [ ] | [ ] |
 | Ejecutar una consulta real `purchase.order/search_read` mediante JSON-2 y recuperar registros de compra. | — | [x] | [x] | [ ] | [ ] |
-| Construir el payload de una llamada `search_read` para `purchase.order`. | — | [x] | [x] | [ ] | [ ] |
-| Seleccionar campos de compra que puedan recuperarse con los permisos disponibles. | — | [x] | [x] | [ ] | [ ] |
-| Ejecutar la petición contra la instancia local. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar el código HTTP y la estructura de la respuesta JSON. | — | [x] | [x] | [ ] | [ ] |
-| Verificar que los registros devueltos corresponden a datos existentes en Odoo. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar el flujo JSON-2 → método del modelo → ORM → PostgreSQL → respuesta JSON. | — | [x] | [x] | [ ] | [ ] |
+| Ejecutar una consulta real `purchase.order/search_read` mediante JSON-2 y recuperar registros de compra. | Construir el payload de una llamada `search_read` para `purchase.order`. | [x] | [x] | [ ] | [ ] |
+| Ejecutar una consulta real `purchase.order/search_read` mediante JSON-2 y recuperar registros de compra. | Seleccionar campos de compra que puedan recuperarse con los permisos disponibles. | [x] | [x] | [ ] | [ ] |
+| Ejecutar una consulta real `purchase.order/search_read` mediante JSON-2 y recuperar registros de compra. | Ejecutar la petición contra la instancia local. | [x] | [x] | [ ] | [ ] |
+| Ejecutar una consulta real `purchase.order/search_read` mediante JSON-2 y recuperar registros de compra. | Comprobar el código HTTP y la estructura de la respuesta JSON. | [x] | [x] | [ ] | [ ] |
+| Ejecutar una consulta real `purchase.order/search_read` mediante JSON-2 y recuperar registros de compra. | Verificar que los registros devueltos corresponden a datos existentes en Odoo. | [x] | [x] | [ ] | [ ] |
+| Ejecutar una consulta real `purchase.order/search_read` mediante JSON-2 y recuperar registros de compra. | Comprobar el flujo JSON-2 → método del modelo → ORM → PostgreSQL → respuesta JSON. | [x] | [x] | [ ] | [ ] |
 | Instalar y conectar DBeaver para inspeccionar el esquema físico de PostgreSQL. | — | [x] | [x] | [ ] | [ ] |
-| Instalar DBeaver en el entorno de trabajo. | — | [x] | [x] | [ ] | [ ] |
-| Configurar la conexión a PostgreSQL con los parámetros del contenedor. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar la conectividad y la autenticación desde DBeaver. | — | [x] | [x] | [ ] | [ ] |
-| Localizar el esquema y las tablas de la base de datos de Odoo. | — | [x] | [x] | [ ] | [ ] |
-| Verificar que la herramienta se utiliza únicamente para inspección técnica. | — | [x] | [x] | [ ] | [ ] |
-| Confirmar que la inspección directa de PostgreSQL se limita al análisis técnico y no será el mecanismo de acceso de los agentes. | — | [x] | [x] | [ ] | [ ] |
+| Instalar y conectar DBeaver para inspeccionar el esquema físico de PostgreSQL. | Instalar DBeaver en el entorno de trabajo. | [x] | [x] | [ ] | [ ] |
+| Instalar y conectar DBeaver para inspeccionar el esquema físico de PostgreSQL. | Configurar la conexión a PostgreSQL con los parámetros del contenedor. | [x] | [x] | [ ] | [ ] |
+| Instalar y conectar DBeaver para inspeccionar el esquema físico de PostgreSQL. | Comprobar la conectividad y la autenticación desde DBeaver. | [x] | [x] | [ ] | [ ] |
+| Instalar y conectar DBeaver para inspeccionar el esquema físico de PostgreSQL. | Localizar el esquema y las tablas de la base de datos de Odoo. | [x] | [x] | [ ] | [ ] |
+| Instalar y conectar DBeaver para inspeccionar el esquema físico de PostgreSQL. | Verificar que la herramienta se utiliza únicamente para inspección técnica. | [x] | [x] | [ ] | [ ] |
+| Instalar y conectar DBeaver para inspeccionar el esquema físico de PostgreSQL. | Confirmar que la inspección directa de PostgreSQL se limita al análisis técnico y no será el mecanismo de acceso de los agentes. | [x] | [x] | [ ] | [ ] |
 
 ### 3. Inventario técnico y análisis del esquema de Odoo
 
 | Tarea | Subtarea | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF |
 |---|---|:---:|:---:|:---:|:---:|
-| Definir el alcance de módulos para el análisis del escenario de Supply Chain. | — | [x] | [x] | [ ] | [ ] |
-| Identificar los cuatro módulos funcionales principales: Compras, Inventario, Fabricación y Ventas. | — | [x] | [x] | [ ] | [ ] |
-| Ampliar el inventario técnico a 16 módulos funcionales y extensiones relacionadas, incluyendo dependencias de Compras, Inventario, Fabricación, Ventas, productos, unidades de medida y caducidades. | — | [x] | [x] | [ ] | [ ] |
-| Diferenciar los 16 módulos seleccionados de los cuatro módulos funcionales principales y de las dependencias técnicas transitivas. | — | [x] | [x] | [ ] | [ ] |
-| Extraer los módulos instalados y sus dependencias desde los metadatos de Odoo. | — | [x] | [x] | [ ] | [ ] |
-| Extraer los modelos y campos registrados mediante los modelos técnicos del ORM (`ir.model`, `ir.model.fields`, `ir.module.module` y dependencias). | — | [x] | [x] | [ ] | [ ] |
-| Exportar los metadatos del ORM a ficheros JSON. | — | [x] | [x] | [ ] | [ ] |
-| Inspeccionar tablas, columnas, claves primarias, claves foráneas, restricciones e índices de PostgreSQL. | — | [x] | [x] | [ ] | [ ] |
-| Inspeccionar 27 tablas principales relacionadas con el alcance funcional. | — | [x] | [x] | [ ] | [ ] |
-| Definir una selección acotada de modelos principales y modelos relacionados directamente, sin expandir recursivamente todo el grafo. | — | [x] | [x] | [ ] | [ ] |
+| Inventariar la estructura funcional y técnica de Odoo para el escenario. | — | [x] | [x] | [ ] | [ ] |
+| Inventariar la estructura funcional y técnica de Odoo para el escenario. | Definir el alcance de módulos para el análisis del escenario de Supply Chain. | [x] | [x] | [ ] | [ ] |
+| Inventariar la estructura funcional y técnica de Odoo para el escenario. | Identificar los cuatro módulos funcionales principales: Compras, Inventario, Fabricación y Ventas. | [x] | [x] | [ ] | [ ] |
+| Inventariar la estructura funcional y técnica de Odoo para el escenario. | Ampliar el inventario técnico a 16 módulos funcionales y extensiones relacionadas, incluyendo dependencias de Compras, Inventario, Fabricación, Ventas, productos, unidades de medida y caducidades. | [x] | [x] | [ ] | [ ] |
+| Inventariar la estructura funcional y técnica de Odoo para el escenario. | Diferenciar los 16 módulos seleccionados de los cuatro módulos funcionales principales y de las dependencias técnicas transitivas. | [x] | [x] | [ ] | [ ] |
+| Inventariar la estructura funcional y técnica de Odoo para el escenario. | Extraer los módulos instalados y sus dependencias desde los metadatos de Odoo. | [x] | [x] | [ ] | [ ] |
+| Inventariar la estructura funcional y técnica de Odoo para el escenario. | Extraer los modelos y campos registrados mediante los modelos técnicos del ORM (`ir.model`, `ir.model.fields`, `ir.module.module` y dependencias). | [x] | [x] | [ ] | [ ] |
+| Inventariar la estructura funcional y técnica de Odoo para el escenario. | Exportar los metadatos del ORM a ficheros JSON. | [x] | [x] | [ ] | [ ] |
+| Inventariar la estructura funcional y técnica de Odoo para el escenario. | Inspeccionar tablas, columnas, claves primarias, claves foráneas, restricciones e índices de PostgreSQL. | [x] | [x] | [ ] | [ ] |
+| Inventariar la estructura funcional y técnica de Odoo para el escenario. | Inspeccionar 27 tablas principales relacionadas con el alcance funcional. | [x] | [x] | [ ] | [ ] |
+| Inventariar la estructura funcional y técnica de Odoo para el escenario. | Definir una selección acotada de modelos principales y modelos relacionados directamente, sin expandir recursivamente todo el grafo. | [x] | [x] | [ ] | [ ] |
 | Desarrollar `analyze_scope.py` para explorar módulos, modelos y campos. | — | [x] | [x] | [ ] | [ ] |
-| Definir los parámetros de entrada y el alcance del análisis. | — | [x] | [x] | [ ] | [ ] |
-| Consultar los módulos instalados y sus metadatos. | — | [x] | [x] | [ ] | [ ] |
-| Consultar los modelos registrados en el ORM. | — | [x] | [x] | [ ] | [ ] |
-| Consultar los campos registrados para cada modelo. | — | [x] | [x] | [ ] | [ ] |
-| Extraer dependencias y relaciones relevantes. | — | [x] | [x] | [ ] | [ ] |
-| Serializar los resultados en JSON. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar que la ejecución es repetible y que los ficheros se generan correctamente. | — | [x] | [x] | [ ] | [ ] |
+| Desarrollar `analyze_scope.py` para explorar módulos, modelos y campos. | Definir los parámetros de entrada y el alcance del análisis. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `analyze_scope.py` para explorar módulos, modelos y campos. | Consultar los módulos instalados y sus metadatos. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `analyze_scope.py` para explorar módulos, modelos y campos. | Consultar los modelos registrados en el ORM. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `analyze_scope.py` para explorar módulos, modelos y campos. | Consultar los campos registrados para cada modelo. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `analyze_scope.py` para explorar módulos, modelos y campos. | Extraer dependencias y relaciones relevantes. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `analyze_scope.py` para explorar módulos, modelos y campos. | Serializar los resultados en JSON. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `analyze_scope.py` para explorar módulos, modelos y campos. | Comprobar que la ejecución es repetible y que los ficheros se generan correctamente. | [x] | [x] | [ ] | [ ] |
 | Desarrollar `reduce_scope.py` para reducir el alcance a módulos, modelos principales y relaciones directas. | — | [x] | [x] | [ ] | [ ] |
-| Definir los módulos funcionales incluidos en el alcance. | — | [x] | [x] | [ ] | [ ] |
-| Identificar los modelos principales de cada dominio. | — | [x] | [x] | [ ] | [ ] |
-| Identificar los modelos relacionados directamente con los modelos principales. | — | [x] | [x] | [ ] | [ ] |
-| Evitar la expansión recursiva indiscriminada del grafo de relaciones. | — | [x] | [x] | [ ] | [ ] |
-| Generar los ficheros reducidos de módulos, modelos, campos y relaciones. | — | [x] | [x] | [ ] | [ ] |
-| Verificar que la reducción conserva las dependencias necesarias para el escenario. | — | [x] | [x] | [ ] | [ ] |
+| Desarrollar `reduce_scope.py` para reducir el alcance a módulos, modelos principales y relaciones directas. | Definir los módulos funcionales incluidos en el alcance. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `reduce_scope.py` para reducir el alcance a módulos, modelos principales y relaciones directas. | Identificar los modelos principales de cada dominio. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `reduce_scope.py` para reducir el alcance a módulos, modelos principales y relaciones directas. | Identificar los modelos relacionados directamente con los modelos principales. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `reduce_scope.py` para reducir el alcance a módulos, modelos principales y relaciones directas. | Evitar la expansión recursiva indiscriminada del grafo de relaciones. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `reduce_scope.py` para reducir el alcance a módulos, modelos principales y relaciones directas. | Generar los ficheros reducidos de módulos, modelos, campos y relaciones. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `reduce_scope.py` para reducir el alcance a módulos, modelos principales y relaciones directas. | Verificar que la reducción conserva las dependencias necesarias para el escenario. | [x] | [x] | [ ] | [ ] |
 | Desarrollar `generate_workbook.py` para consolidar los metadatos del ORM y las exportaciones SQL. | — | [x] | [x] | [ ] | [ ] |
-| Definir las fuentes JSON y SQL que consume el generador. | — | [x] | [x] | [ ] | [ ] |
-| Normalizar identificadores y nombres de módulos, modelos y campos. | — | [x] | [x] | [ ] | [ ] |
-| Consolidar metadatos del ORM con tablas y columnas físicas. | — | [x] | [x] | [ ] | [ ] |
-| Incorporar relaciones, restricciones e índices disponibles. | — | [x] | [x] | [ ] | [ ] |
-| Generar las hojas del libro Excel. | — | [x] | [x] | [ ] | [ ] |
-| Comprobar nombres de hojas, encabezados, tipos y recuentos. | — | [x] | [x] | [ ] | [ ] |
-| Generar `odoo_schema_inventory.xlsx` con ocho hojas de inventario. | — | [x] | [x] | [ ] | [ ] |
-| Documentar los recuentos obtenidos: 77 módulos instalados, 469 modelos y 9.205 campos registrados en la instalación; 117 modelos y 4.539 campos en la selección documentada. | — | [x] | [x] | [ ] | [ ] |
-| Documentar el inventario, el alcance, los scripts y la estructura de los ficheros generados. | — | [x] | [x] | [ ] | [ ] |
+| Desarrollar `generate_workbook.py` para consolidar los metadatos del ORM y las exportaciones SQL. | Definir las fuentes JSON y SQL que consume el generador. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `generate_workbook.py` para consolidar los metadatos del ORM y las exportaciones SQL. | Normalizar identificadores y nombres de módulos, modelos y campos. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `generate_workbook.py` para consolidar los metadatos del ORM y las exportaciones SQL. | Consolidar metadatos del ORM con tablas y columnas físicas. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `generate_workbook.py` para consolidar los metadatos del ORM y las exportaciones SQL. | Incorporar relaciones, restricciones e índices disponibles. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `generate_workbook.py` para consolidar los metadatos del ORM y las exportaciones SQL. | Generar las hojas del libro Excel. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `generate_workbook.py` para consolidar los metadatos del ORM y las exportaciones SQL. | Comprobar nombres de hojas, encabezados, tipos y recuentos. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `generate_workbook.py` para consolidar los metadatos del ORM y las exportaciones SQL. | Generar `odoo_schema_inventory.xlsx` con ocho hojas de inventario. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `generate_workbook.py` para consolidar los metadatos del ORM y las exportaciones SQL. | Documentar los recuentos obtenidos: 77 módulos instalados, 469 modelos y 9.205 campos registrados en la instalación; 117 modelos y 4.539 campos en la selección documentada. | [x] | [x] | [ ] | [ ] |
+| Desarrollar `generate_workbook.py` para consolidar los metadatos del ORM y las exportaciones SQL. | Documentar el inventario, el alcance, los scripts y la estructura de los ficheros generados. | [x] | [x] | [ ] | [ ] |
 | Auditar los CSV y el libro Excel para revisar recuentos y posibles duplicidades en restricciones e índices. | — | [ ] | [ ] | [ ] | [ ] |
-| Revisar el libro Excel en LibreOffice Calc. | — | [ ] | [ ] | [ ] | [ ] |
+| Auditar los CSV y el libro Excel para revisar recuentos y posibles duplicidades en restricciones e índices. | Revisar el libro Excel en LibreOffice Calc. | [ ] | [ ] | [ ] | [ ] |
 | Completar el análisis de modelos, campos y relaciones de negocio necesarios para el generador de datos. | — | [x] | [ ] | [ ] | [ ] |
-| Determinar el orden de creación de registros y las relaciones que deben validarse durante la carga de datos sintéticos. | — | [x] | [ ] | [ ] | [ ] |
-| Completar las verificaciones pendientes del inventario de módulos: dependencias directas y transitivas, origen de `api_doc` y configuración de la localización de la compañía. | — | [ ] | [ ] | [ ] | [ ] |
+| Completar el análisis de modelos, campos y relaciones de negocio necesarios para el generador de datos. | Determinar el orden de creación de registros y las relaciones que deben validarse durante la carga de datos sintéticos. | [x] | [ ] | [ ] | [ ] |
+| Completar el análisis de modelos, campos y relaciones de negocio necesarios para el generador de datos. | Completar las verificaciones pendientes del inventario de módulos: dependencias directas y transitivas, origen de `api_doc` y configuración de la localización de la compañía. | [ ] | [ ] | [ ] | [ ] |
 
 ### 4. Escenario experimental y datos sintéticos
 
