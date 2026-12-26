@@ -14,7 +14,7 @@ tags:
 
 ### Nivel 4. Incidencia con impacto en los compromisos comerciales
 
-**Situación:** la disponibilidad insuficiente de salmón afecta a la producción de productos terminados necesarios para satisfacer pedidos de varios clientes. Algunas entregas pueden incumplirse si no se modifica la planificación.
+**Situación:** el retraso comunicado por Atlántico Fresh Foods, S.L. reduce la disponibilidad prevista de salmón y la disponibilidad insuficiente de salmón afecta a la producción de productos terminados necesarios para satisfacer pedidos de varios clientes. Algunas entregas pueden incumplirse si no se modifica la planificación.
 
 ## Objetivo del nivel
 
@@ -70,7 +70,7 @@ La lista es orientativa y no confirma por sí sola que todos los campos o relaci
 ## Trigger y condiciones de entrada
 
 - El escenario base debe partir de stock suficiente de todos los ingredientes, equivalente a dos días de consumo de referencia.
-- La reducción de disponibilidad de salmón se introduce mediante un trigger controlado y reproducible; se registrarán producto, lote, ubicación, cantidad, operación y resultado.
+- El trigger representará un retraso en la entrega de salmón comunicado por Atlántico Fresh Foods, S.L.; su duración concreta se definirá para esta variante experimental. Se registrarán la fecha inicialmente prevista, la nueva fecha comunicada, la recepción asociada y el efecto sobre la disponibilidad prevista.
 - La condición específica de este nivel es: la insuficiencia de salmón repercute en la producción necesaria para atender uno o varios pedidos de clientes, según las relaciones y fechas verificadas.
 - La configuración exacta del trigger debe quedar registrada en el manifiesto de la ejecución. No se fijan cantidades de reducción ni fechas que todavía no se hayan validado.
 - El proveedor alternativo TFG-PROV-002 y el documento TFG-PO-002 solo se incorporan en el nivel 5.
