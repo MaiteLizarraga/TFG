@@ -203,7 +203,7 @@ El objetivo no es analizar los 117 modelos seleccionados con el mismo nivel de d
 
 ### 11.1. Escenario de referencia
 
-El caso de uso se sitúa en una empresa que fabrica y distribuye bandejas de sushi. Se produce una incidencia en el suministro de salmón: un proveedor comunica un retraso o incumplimiento en la entrega de un pedido de compra confirmado.
+El caso de uso se sitúa en una empresa que fabrica y distribuye bandejas de sushi. Se produce una incidencia en el suministro de salmón: el proveedor principal, Atlántico Fresh Foods, S.L., comunica un retraso en la entrega de un pedido de compra confirmado. En el nivel 1, el retraso es de un día; la duración y el alcance de los niveles posteriores se concretarán en cada variante experimental.
 
 El escenario global contempla:
 
@@ -230,7 +230,7 @@ Estos datos describen el escenario global. No todos deben intervenir necesariame
 
 | Nivel | Ámbito funcional | Análisis que se incorpora |
 |---|---|---|
-| 1 | Compras e Inventario | Proveedor, pedido de compra, salmón y recepción pendiente. Detección del retraso y delimitación del suministro afectado. |
+| 1 | Compras e Inventario | Proveedor, pedido de compra, salmón y recepción pendiente. Detección de un retraso de un día en la entrega y delimitación del suministro afectado. |
 | 2 | Inventario y disponibilidad | Existencias, movimientos y necesidades de material. Evaluación del déficit o de la cobertura disponible. |
 | 3 | Fabricación | Productos terminados, listas de materiales y órdenes de fabricación. Análisis de la repercusión sobre la producción. |
 | 4 | Ventas y compromisos | Pedidos de venta, clientes y fechas comprometidas. Análisis de los pedidos que podrían verse afectados. |
@@ -240,7 +240,7 @@ Cada nivel amplía el contexto disponible para investigar la misma incidencia. L
 
 ### 11.3. Primer análisis: nivel 1 — Compras e Inventario
 
-El primer nivel se limita a detectar y caracterizar una incidencia de suministro. Se parte de un pedido de compra confirmado de salmón cuya entrega está pendiente y cuyo proveedor comunica un retraso de una semana.
+El primer nivel se limita a detectar y caracterizar una incidencia de suministro. Se parte de un pedido de compra confirmado de salmón cuya entrega está pendiente y cuyo proveedor principal, Atlántico Fresh Foods, S.L., comunica un retraso de un día respecto a la fecha prevista.
 
 La investigación debe permitir responder, como mínimo, a estas preguntas:
 
