@@ -40,22 +40,72 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Justificar el interés por tecnologías abiertas, integración con sistemas existentes y barreras de adopción de soluciones tradicionales. | [x] | [x] | [ ] | [ ] |
 | Definir alcance, delimitaciones y funcionalidades fuera de alcance. | [x] | [x] | [ ] | [ ] |
 | Definir objetivo general y objetivos específicos. | [x] | [x] | [ ] | [ ] |
+| Desglosar el objetivo general en resultados verificables. | [x] | [ ] | [ ] | [ ] |
+| Comprobar que cada objetivo específico responde a una necesidad del problema. | [x] | [ ] | [ ] | [ ] |
+| Relacionar cada objetivo específico con una fase y un entregable. | [x] | [ ] | [ ] | [ ] |
+| Comprobar que los objetivos son alcanzables dentro del alcance y calendario. | [x] | [ ] | [ ] | [ ] |
 | Definir impacto potencial en el negocio. | [x] | [x] | [ ] | [ ] |
 | Definir impacto tecnológico. | [x] | [x] | [ ] | [ ] |
 | Definir impacto social y organizativo. | [x] | [x] | [ ] | [ ] |
 | Definir criterios de aceptación y éxito del proyecto. | [x] | [x] | [ ] | [ ] |
+| Definir criterios de aceptación funcionales de la investigación. | [x] | [ ] | [ ] | [ ] |
+| Definir criterios de aceptación de la integración con Odoo. | [x] | [ ] | [ ] | [ ] |
+| Definir criterios de aceptación de seguridad y solo lectura. | [x] | [ ] | [ ] | [ ] |
+| Definir criterios de aceptación de la evaluación semántica. | [x] | [ ] | [ ] | [ ] |
+| Definir criterios de aceptación del optimizador matemático. | [x] | [ ] | [ ] | [ ] |
+| Definir criterios de aceptación de reproducibilidad experimental. | [x] | [ ] | [ ] | [ ] |
+| Definir evidencias observables para verificar cada criterio. | [x] | [ ] | [ ] | [ ] |
 | Definir entregables principales. | [x] | [x] | [ ] | [ ] |
 | Definir el enfoque de evaluación sin utilizar los KPI iniciales, que han sido descartados. | [x] | [x] | [ ] | [ ] |
 | Definir la metodología de investigación documental y los criterios de selección de fuentes. | [x] | [x] | [ ] | [ ] |
+| Identificar las áreas temáticas que requieren revisión bibliográfica. | [x] | [ ] | [ ] | [ ] |
+| Definir bases de datos, repositorios y documentación técnica de referencia. | [x] | [ ] | [ ] | [ ] |
+| Definir palabras clave y combinaciones de búsqueda. | [x] | [ ] | [ ] | [ ] |
+| Definir criterios de inclusión y exclusión de fuentes. | [x] | [ ] | [ ] | [ ] |
+| Priorizar documentación oficial, artículos revisados y publicaciones recientes. | [x] | [ ] | [ ] | [ ] |
+| Registrar autoría, fecha, versión y URL de cada fuente. | [x] | [ ] | [ ] | [ ] |
+| Contrastar afirmaciones técnicas relevantes con documentación primaria. | [x] | [ ] | [ ] | [ ] |
 | Definir la metodología iterativa de diseño, desarrollo y evaluación de la POC. | [x] | [x] | [ ] | [ ] |
+| Definir las iteraciones de trabajo y sus objetivos. | [x] | [ ] | [ ] | [ ] |
+| Definir los artefactos de entrada y salida de cada iteración. | [x] | [ ] | [ ] | [ ] |
+| Establecer criterios para pasar de diseño a implementación. | [x] | [ ] | [ ] | [ ] |
+| Establecer criterios para pasar de implementación a pruebas. | [x] | [ ] | [ ] | [ ] |
+| Definir cómo se registrarán incidencias, cambios y decisiones técnicas. | [x] | [ ] | [ ] | [ ] |
+| Definir cómo se incorporarán los resultados de las pruebas a la siguiente iteración. | [x] | [ ] | [ ] | [ ] |
 | Definir recursos, conocimientos técnicos, recursos bibliográficos y dependencias externas. | [x] | [x] | [ ] | [ ] |
 | Identificar y clasificar riesgos; integrar el análisis DAFO como herramienta auxiliar. | [x] | [x] | [ ] | [ ] |
+| Identificar riesgos técnicos de integración y compatibilidad. | [x] | [ ] | [ ] | [ ] |
+| Identificar riesgos de calidad y disponibilidad de datos sintéticos. | [x] | [ ] | [ ] | [ ] |
+| Identificar riesgos de inferencia, coste y dependencia de proveedores. | [x] | [ ] | [ ] | [ ] |
+| Identificar riesgos de seguridad, privacidad y uso de herramientas. | [x] | [ ] | [ ] | [ ] |
+| Identificar riesgos de planificación y disponibilidad de recursos. | [x] | [ ] | [ ] | [ ] |
+| Valorar probabilidad e impacto de cada riesgo. | [x] | [ ] | [ ] | [ ] |
+| Definir medidas preventivas y señales tempranas. | [x] | [ ] | [ ] | [ ] |
+| Definir medidas correctivas y contingencias. | [x] | [ ] | [ ] | [ ] |
 | Definir criterios cualitativos de probabilidad e impacto de riesgos. | [x] | [x] | [ ] | [ ] |
 | Definir medidas preventivas, correctivas y estrategia de contingencia. | [x] | [x] | [ ] | [ ] |
 | Estructurar las fases de trabajo del proyecto. | [x] | [x] | [ ] | [ ] |
 | Preparar la estructura de apéndices para planificación, datos/escenario y evaluación. | [x] | [x] | [ ] | [ ] |
 | 🟠 Integrar y revisar todos los apartados en el documento académico definitivo. | [ ] | [ ] | [ ] | [ ] |
+| Consolidar la introducción y el contexto del problema. | [ ] | [ ] | [ ] | [ ] |
+| Consolidar objetivos, alcance y justificación. | [ ] | [ ] | [ ] | [ ] |
+| Consolidar antecedentes y marco conceptual. | [ ] | [ ] | [ ] | [ ] |
+| Consolidar metodología y diseño de la POC. | [ ] | [ ] | [ ] | [ ] |
+| Consolidar arquitectura, implementación y decisiones técnicas. | [ ] | [ ] | [ ] | [ ] |
+| Consolidar escenario experimental y datos. | [ ] | [ ] | [ ] | [ ] |
+| Consolidar evaluación, resultados y discusión. | [ ] | [ ] | [ ] | [ ] |
+| Redactar conclusiones, limitaciones y posibles evoluciones. | [ ] | [ ] | [ ] | [ ] |
+| Revisar consistencia terminológica, figuras, tablas y referencias cruzadas. | [ ] | [ ] | [ ] | [ ] |
+| Comprobar correspondencia entre objetivos, resultados y conclusiones. | [ ] | [ ] | [ ] | [ ] |
+| Realizar una revisión ortográfica y de formato de la memoria completa. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | [ ] | [ ] | [ ] | [ ] |
+| Reunir las referencias citadas en todos los apartados. | [ ] | [ ] | [ ] | [ ] |
+| Completar metadatos bibliográficos de artículos y libros. | [ ] | [ ] | [ ] | [ ] |
+| Registrar versión y fecha de consulta de documentación técnica. | [ ] | [ ] | [ ] | [ ] |
+| Comprobar que toda cita en el texto tiene su entrada bibliográfica. | [ ] | [ ] | [ ] | [ ] |
+| Comprobar que no hay entradas bibliográficas sin cita. | [ ] | [ ] | [ ] | [ ] |
+| Normalizar las referencias según el estilo exigido por la UOC. | [ ] | [ ] | [ ] | [ ] |
+| Verificar enlaces y disponibilidad de las fuentes. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Revisar la coherencia final entre objetivos, alcance, metodología, entregables, criterios de aceptación y resultados. | [ ] | [ ] | [ ] | [ ] |
 
 ### 2. Entorno Odoo e integración básica ya comprobada
@@ -259,8 +309,27 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Describir los casos de uso y escenarios correspondientes a los cinco niveles de complejidad de la incidencia de suministro de salmón. | [x] | [x] | [ ] | [ ] |
 | Revisar y cerrar las preguntas abiertas del Análisis Funcional, contrastando las decisiones con el diseño y la implementación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Resolver el alcance funcional de cada investigación: incidencia y producto únicos o agrupados, niveles preconfigurados y tratamiento de incidencias que combinen varios niveles. | [ ] | [ ] | [ ] | [ ] |
+| Definir qué entidad representa una incidencia. | [ ] | [ ] | [ ] | [ ] |
+| Definir si una investigación puede incluir varios productos. | [ ] | [ ] | [ ] | [ ] |
+| Definir si una investigación puede agrupar varias incidencias relacionadas. | [ ] | [ ] | [ ] | [ ] |
+| Definir cómo se asigna el nivel de complejidad. | [ ] | [ ] | [ ] | [ ] |
+| Definir el tratamiento de incidencias que requieren capacidades de varios niveles. | [ ] | [ ] | [ ] | [ ] |
+| Definir cómo se evita duplicar investigaciones sobre un mismo evento. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el inicio manual y automático, el usuario funcional, los perfiles de acceso y la información que se registrará sobre las decisiones humanas. | [ ] | [ ] | [ ] | [ ] |
+| Definir el inicio manual de una investigación. | [ ] | [ ] | [ ] | [ ] |
+| Definir el evento que permitirá el inicio automático. | [ ] | [ ] | [ ] | [ ] |
+| Definir los roles funcionales que pueden iniciar y consultar investigaciones. | [ ] | [ ] | [ ] | [ ] |
+| Definir los permisos de lectura de resultados. | [ ] | [ ] | [ ] | [ ] |
+| Definir qué usuario queda asociado a cada intervención humana. | [ ] | [ ] | [ ] | [ ] |
+| Definir los datos mínimos de auditoría de una decisión humana. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir los criterios funcionales de suficiencia de información, investigación adicional, cierre y tratamiento de resultados incompletos o contradictorios. | [ ] | [ ] | [ ] | [ ] |
+| Definir cuándo una evidencia se considera suficiente para una conclusión. | [ ] | [ ] | [ ] | [ ] |
+| Definir cuándo debe solicitarse una consulta adicional. | [ ] | [ ] | [ ] | [ ] |
+| Definir cuándo debe intervenir otro agente especializado. | [ ] | [ ] | [ ] | [ ] |
+| Definir cuándo se considera finalizada una investigación. | [ ] | [ ] | [ ] | [ ] |
+| Definir cómo se presentan resultados parciales. | [ ] | [ ] | [ ] | [ ] |
+| Definir cómo se resuelven o exponen contradicciones no resueltas. | [ ] | [ ] | [ ] | [ ] |
+| Definir cuándo una investigación debe finalizar con estado inconcluso. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir los criterios de pertinencia, procedencia y suficiencia de las evidencias, así como el tratamiento de información sensible y discrepancias entre registros. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el ciclo de vida funcional de las investigaciones: estados, reapertura, versiones y conservación de análisis y evidencias. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir los criterios de aceptación y evaluabilidad de las propuestas por nivel, las consecuencias que consultará Score y la presentación de incertidumbre y discrepancias entre orquestador, juez y optimizador. | [ ] | [ ] | [ ] | [ ] |
@@ -409,8 +478,32 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Definir la identidad y los permisos del usuario técnico de Odoo, la consulta en tiempo real frente al uso de caché y el tratamiento de cambios en los datos durante una investigación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir cómo se separarán los procesos y servicios de FastAPI, LangGraph y el servidor MCP, incluyendo sus interfaces de comunicación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Especificar el evento concreto de Odoo que iniciará la investigación y el contrato del webhook: payload, validaciones, autenticación e identificador del evento. | [ ] | [ ] | [ ] | [ ] |
+| Seleccionar el modelo y evento de Odoo que actuará como disparador. | [ ] | [ ] | [ ] | [ ] |
+| Definir las condiciones de la Automation Rule. | [ ] | [ ] | [ ] | [ ] |
+| Definir los campos mínimos del payload. | [ ] | [ ] | [ ] | [ ] |
+| Definir un identificador único del evento para deduplicación. | [ ] | [ ] | [ ] | [ ] |
+| Definir autenticación y validación de origen del webhook. | [ ] | [ ] | [ ] | [ ] |
+| Definir validación de tipos, campos obligatorios y valores permitidos. | [ ] | [ ] | [ ] | [ ] |
+| Definir respuestas HTTP ante recepción válida o inválida. | [ ] | [ ] | [ ] | [ ] |
+| Definir tratamiento de eventos repetidos o fuera de orden. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir los criterios de routing de LangGraph, la selección de agentes, las condiciones de paralelismo y secuenciación, los límites de iteración y las condiciones de cierre. | [ ] | [ ] | [ ] | [ ] |
+| Definir las señales del estado que determinan qué agentes deben activarse. | [ ] | [ ] | [ ] | [ ] |
+| Definir la correspondencia entre nivel de complejidad y agentes requeridos. | [ ] | [ ] | [ ] | [ ] |
+| Definir qué agentes pueden ejecutarse en paralelo. | [ ] | [ ] | [ ] | [ ] |
+| Definir dependencias que obligan a secuenciar agentes. | [ ] | [ ] | [ ] | [ ] |
+| Definir cómo se gestionan resultados parciales y fallos de un agente. | [ ] | [ ] | [ ] | [ ] |
+| Definir cuándo se repite una investigación o consulta. | [ ] | [ ] | [ ] | [ ] |
+| Definir un máximo de iteraciones y reintentos. | [ ] | [ ] | [ ] | [ ] |
+| Definir condiciones de cierre normal, error y resultado inconcluso. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar la recepción real de eventos mediante Automation Rules y webhooks. | [x] | [ ] | [ ] | [ ] |
+| Configurar la Automation Rule en Odoo. | [ ] | [ ] | [ ] | [ ] |
+| Configurar la URL y el método HTTP del webhook. | [ ] | [ ] | [ ] | [ ] |
+| Implementar el endpoint receptor. | [ ] | [ ] | [ ] | [ ] |
+| Validar autenticación y estructura del payload. | [ ] | [ ] | [ ] | [ ] |
+| Registrar el identificador de evento y evitar duplicados. | [ ] | [ ] | [ ] | [ ] |
+| Responder al evento sin bloquear innecesariamente el proceso de Odoo. | [ ] | [ ] | [ ] | [ ] |
+| Probar la recepción con un evento válido. | [ ] | [ ] | [ ] | [ ] |
+| Probar payloads inválidos, repetidos y fallos de conectividad. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Integrar el flujo completo de evento, orquestador, agentes, herramientas y consolidación. | [ ] | [ ] | [ ] | [ ] |
 
 ### 7. Jev, razonamiento estructurado y gestión del estado
@@ -428,13 +521,55 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir criterios de comparación que incluyan coste total, calidad de inferencia, privacidad, latencia, disponibilidad, cuotas, SLA y esfuerzo de operación. | [x] | [x] | [ ] | [ ] |
 | Elaborar una shortlist inicial de plataformas candidatas, manteniendo la selección definitiva pendiente de pruebas y validación. | [x] | [x] | [ ] | [ ] |
 | 🟠 Seleccionar las plataformas y modelos candidatos para una comparación experimental homogénea. | [x] | [ ] | [ ] | [ ] |
+| Seleccionar modelos candidatos por capacidad y tamaño. | [ ] | [ ] | [ ] | [ ] |
+| Seleccionar plataformas de inferencia compatibles con los modelos. | [ ] | [ ] | [ ] | [ ] |
+| Identificar alternativas gestionadas y autogestionadas comparables. | [ ] | [ ] | [ ] | [ ] |
+| Comprobar disponibilidad de API, formatos estructurados y límites de contexto. | [ ] | [ ] | [ ] | [ ] |
+| Comprobar condiciones de acceso, cuotas y precios publicados. | [ ] | [ ] | [ ] | [ ] |
+| Fijar versiones y parámetros de cada modelo candidato. | [ ] | [ ] | [ ] | [ ] |
+| Documentar exclusiones y motivos de selección. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | [x] | [ ] | [ ] | [ ] |
+| Preparar un conjunto fijo de casos de prueba representativos. | [ ] | [ ] | [ ] | [ ] |
+| Congelar las versiones de prompts y esquemas de salida. | [ ] | [ ] | [ ] | [ ] |
+| Fijar parámetros de inferencia comunes cuando sean comparables. | [ ] | [ ] | [ ] | [ ] |
+| Definir el número de repeticiones por caso y plataforma. | [ ] | [ ] | [ ] | [ ] |
+| Definir condiciones de concurrencia y carga. | [ ] | [ ] | [ ] | [ ] |
+| Registrar tokens de entrada y salida por llamada. | [ ] | [ ] | [ ] | [ ] |
+| Registrar latencia y errores por llamada. | [ ] | [ ] | [ ] | [ ] |
+| Evaluar validez estructural y calidad de las respuestas. | [ ] | [ ] | [ ] | [ ] |
+| Consolidar resultados por modelo, plataforma y escenario. | [ ] | [ ] | [ ] | [ ] |
+| Documentar limitaciones de comparabilidad entre proveedores. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Calcular el coste total por investigación, incluyendo tokens, llamadas, reintentos, infraestructura y otros costes aplicables. | [x] | [ ] | [ ] | [ ] |
+| Definir el método de cálculo de coste de tokens de entrada. | [ ] | [ ] | [ ] | [ ] |
+| Definir el método de cálculo de coste de tokens de salida. | [ ] | [ ] | [ ] | [ ] |
+| Contabilizar llamadas por agente y por investigación. | [ ] | [ ] | [ ] | [ ] |
+| Contabilizar reintentos y llamadas fallidas facturables. | [ ] | [ ] | [ ] | [ ] |
+| Incluir costes de infraestructura o endpoints dedicados cuando proceda. | [ ] | [ ] | [ ] | [ ] |
+| Calcular coste por llamada, por agente y por investigación completa. | [ ] | [ ] | [ ] | [ ] |
+| Documentar componentes de coste no cuantificables o no publicados. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Comparar latencia, disponibilidad observada, límites de uso y comportamiento ante errores bajo condiciones equivalentes. | [x] | [ ] | [ ] | [ ] |
+| Medir latencia individual de cada llamada. | [ ] | [ ] | [ ] | [ ] |
+| Calcular percentiles P50, P95 y P99. | [ ] | [ ] | [ ] | [ ] |
+| Medir duración total de cada investigación. | [ ] | [ ] | [ ] | [ ] |
+| Registrar errores HTTP, errores del proveedor y timeouts. | [ ] | [ ] | [ ] | [ ] |
+| Registrar rate limits y respuestas de cuota excedida. | [ ] | [ ] | [ ] | [ ] |
+| Medir disponibilidad observada durante la ventana de pruebas. | [ ] | [ ] | [ ] | [ ] |
+| Comparar recuperación ante errores y reintentos. | [ ] | [ ] | [ ] | [ ] |
+| Separar resultados observados de garantías SLA contractuales. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Evaluar documentalmente privacidad, residencia, retención, uso de datos, SLA y condiciones contractuales de cada alternativa. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Estimar el esfuerzo de operación y mantenimiento de las alternativas gestionadas y autogestionadas. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Validar técnicamente las integraciones y la semántica de Choice, Score y Noul en Laya y, si procede, su compatibilidad con el contrato de Jev. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Concretar los valores y descripciones de Choice, la revisión de la clasificación inicial y su versionado, así como las preguntas estándar de Score y la presentación de estimaciones inciertas. | [ ] | [ ] | [ ] | [ ] |
+| Definir las cinco categorías de Choice y sus descripciones. | [ ] | [ ] | [ ] | [ ] |
+| Definir los criterios que distinguen niveles adyacentes. | [ ] | [ ] | [ ] | [ ] |
+| Definir el formato estructurado de la clasificación. | [ ] | [ ] | [ ] | [ ] |
+| Definir cómo se registra la confianza o incertidumbre de Choice. | [ ] | [ ] | [ ] | [ ] |
+| Definir cuándo puede revisarse una clasificación inicial. | [ ] | [ ] | [ ] | [ ] |
+| Definir el versionado de clasificaciones y sus motivos de cambio. | [ ] | [ ] | [ ] | [ ] |
+| Definir las preguntas estándar de Score. | [ ] | [ ] | [ ] | [ ] |
+| Definir escalas, unidades y horizontes temporales de las estimaciones. | [ ] | [ ] | [ ] | [ ] |
+| Definir cómo se presentan probabilidades, supuestos e incertidumbre. | [ ] | [ ] | [ ] | [ ] |
+| Separar explícitamente estimaciones de hechos verificados. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Validar la compatibilidad de las versiones de Python, FastAPI, LangGraph y SDK MCP; fijar las versiones de las dependencias y generar el lockfile reproducible del proyecto. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Decidir si la inferencia se consumirá mediante APIs gestionadas o endpoints dedicados y si se necesita LiteLLM u otra capa de gateway desde la primera iteración. | [ ] | [ ] | [ ] | [ ] |
 | Definir el estado compartido de la investigación y la información que contiene. | [x] | [ ] | [ ] | [ ] |
@@ -446,7 +581,22 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir qué datos deben persistirse para reanudar la ejecución. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el esquema técnico del estado de LangGraph, sus campos, estructura, transiciones y datos necesarios para reanudar una investigación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | [ ] | [ ] | [ ] | [ ] |
+| Identificar qué información debe sobrevivir a la finalización de un proceso. | [ ] | [ ] | [ ] | [ ] |
+| Comparar persistencia de checkpoints y persistencia del resultado de negocio. | [ ] | [ ] | [ ] | [ ] |
+| Definir el identificador de thread de LangGraph por investigación. | [ ] | [ ] | [ ] | [ ] |
+| Definir el punto de creación de checkpoints. | [ ] | [ ] | [ ] | [ ] |
+| Definir cómo reanudar una ejecución interrumpida. | [ ] | [ ] | [ ] | [ ] |
+| Definir cómo evitar repetir efectos o consultas al reanudar. | [ ] | [ ] | [ ] | [ ] |
+| Definir política de retención y limpieza de checkpoints. | [ ] | [ ] | [ ] | [ ] |
+| Probar recuperación desde un checkpoint. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | [ ] | [ ] | [ ] | [ ] |
+| Definir el motor y versión de base de datos. | [ ] | [ ] | [ ] | [ ] |
+| Definir el esquema lógico de persistencia. | [ ] | [ ] | [ ] | [ ] |
+| Definir tablas o colecciones para investigaciones y resultados. | [ ] | [ ] | [ ] | [ ] |
+| Definir claves primarias, índices y relaciones. | [ ] | [ ] | [ ] | [ ] |
+| Definir conexión segura desde los servicios de la POC. | [ ] | [ ] | [ ] | [ ] |
+| Definir migraciones y versionado del esquema. | [ ] | [ ] | [ ] | [ ] |
+| Definir copias de seguridad y recuperación para el entorno experimental. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir el esquema, ciclo de vida, retención y relación de `IncidentAnalysis` con Odoo y las trazas. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar la persistencia y recuperación de investigaciones. | [ ] | [ ] | [ ] | [ ] |
 | Definir qué información se conserva para trazabilidad: consultas, evidencias, resultados, inferencias, justificaciones y procedencia. | [x] | [ ] | [ ] | [ ] |
@@ -474,11 +624,28 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir el registro de intervenciones manuales y tiempo dedicado como información complementaria para estimar el esfuerzo operativo. | [x] | [x] | [ ] | [ ] |
 | Definir la evaluación documental independiente de privacidad: retención, residencia, uso para entrenamiento, controles de acceso y garantías contractuales. | [x] | [x] | [ ] | [ ] |
 | 🟠 Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | [x] | [ ] | [ ] | [ ] |
+| Instrumentar llamadas a modelos con identificador de proveedor y modelo. | [ ] | [ ] | [ ] | [ ] |
+| Capturar tokens de entrada y salida cuando estén disponibles. | [ ] | [ ] | [ ] | [ ] |
+| Capturar duración y resultado de cada llamada. | [ ] | [ ] | [ ] | [ ] |
+| Capturar reintentos y errores. | [ ] | [ ] | [ ] | [ ] |
+| Aplicar tarifas versionadas para estimar costes. | [ ] | [ ] | [ ] | [ ] |
+| Agregar métricas por agente e investigación. | [ ] | [ ] | [ ] | [ ] |
+| Verificar que los cálculos coinciden con registros de uso del proveedor cuando existan. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Incorporar métricas de cuotas, rate limits, disponibilidad observada y errores de proveedor, según la información expuesta por cada API. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Definir un procedimiento homogéneo para contrastar métricas observadas con los SLA, cuotas y condiciones contractuales de cada proveedor. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Definir y aplicar un procedimiento de evaluación de privacidad y tratamiento de datos para las plataformas candidatas. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar la instrumentación de Odoo, MCP y los clientes LLM, incluidos los atributos y eventos disponibles en cada integración y la propagación del contexto de correlación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y validar la instrumentación OpenTelemetry. | [ ] | [ ] | [ ] | [ ] |
+| Configurar el SDK OpenTelemetry en el servicio receptor. | [ ] | [ ] | [ ] | [ ] |
+| Configurar instrumentación del orquestador LangGraph. | [ ] | [ ] | [ ] | [ ] |
+| Instrumentar invocaciones de agentes. | [ ] | [ ] | [ ] | [ ] |
+| Instrumentar clientes MCP y llamadas a herramientas. | [ ] | [ ] | [ ] | [ ] |
+| Instrumentar peticiones a Odoo JSON-2. | [ ] | [ ] | [ ] | [ ] |
+| Instrumentar llamadas a proveedores LLM. | [ ] | [ ] | [ ] | [ ] |
+| Propagar el contexto de traza entre servicios. | [ ] | [ ] | [ ] | [ ] |
+| Exportar trazas y métricas al backend seleccionado. | [ ] | [ ] | [ ] | [ ] |
+| Verificar la correlación de una investigación de extremo a extremo. | [ ] | [ ] | [ ] | [ ] |
+| Comprobar que no se exportan secretos ni contenido sensible no necesario. | [ ] | [ ] | [ ] | [ ] |
 | Definir Streamlit como interfaz de la POC. | [x] | [ ] | [ ] | [ ] |
 | Diseñar la presentación del estado de investigación, evidencias, consultas, conclusiones y propuestas. | [x] | [ ] | [ ] | [ ] |
 | Definir la vista general de investigaciones. | [x] | [ ] | [ ] | [ ] |
@@ -493,6 +660,16 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Concretar el alcance funcional de Streamlit: vistas, navegación, detalle de evidencias, estado de ejecución y presentación de resultados parciales y finales. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir e implementar el registro de la decisión humana sobre las propuestas (aceptar, rechazar, modificar o aplazar), incluyendo responsable, fecha y justificación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | [ ] | [ ] | [ ] | [ ] |
+| Crear la aplicación Streamlit y su punto de entrada. | [ ] | [ ] | [ ] | [ ] |
+| Implementar la consulta de investigaciones persistidas. | [ ] | [ ] | [ ] | [ ] |
+| Implementar la vista de listado y selección de investigación. | [ ] | [ ] | [ ] | [ ] |
+| Implementar la vista de detalle y estado de ejecución. | [ ] | [ ] | [ ] | [ ] |
+| Mostrar resultados por agente y dominio. | [ ] | [ ] | [ ] | [ ] |
+| Mostrar evidencias con referencias a su origen. | [ ] | [ ] | [ ] | [ ] |
+| Mostrar conclusiones y propuestas. | [ ] | [ ] | [ ] | [ ] |
+| Mostrar por separado resultados del juez y del optimizador. | [ ] | [ ] | [ ] | [ ] |
+| Mostrar errores, advertencias y resultados incompletos. | [ ] | [ ] | [ ] | [ ] |
+| Probar la interfaz con datos de ejemplo y con una investigación real. | [ ] | [ ] | [ ] | [ ] |
 | Definir la revisión humana de las conclusiones y propuestas antes de cualquier decisión con impacto. | [x] | [ ] | [ ] | [ ] |
 | Mantener la POC en modo de consulta: los agentes no ejecutan modificaciones ni transacciones en Odoo. | [x] | [ ] | [ ] | [ ] |
 | Definir la posible evolución de interfaz React + Node.js + AG-UI, fuera del alcance inicial. | [x] | [ ] | [ ] | [ ] |
@@ -542,11 +719,53 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir que solo se evaluarán mediante optimización las propuestas formalizables; las demás se clasificarán como no evaluables, no como inviables. | [x] | [ ] | [ ] | [ ] |
 | Concretar la formulación matemática: distinguir producción planificada y capacidad máxima, fijar cantidades y fechas de pedidos, plazos/costes/límites de proveedores, disponibilidad de salmón por periodo, horizonte temporal y medida de incumplimientos y retrasos. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y validar el LLM-as-a-Judge. | [ ] | [ ] | [ ] | [ ] |
+| Implementar el esquema de entrada del juez. | [ ] | [ ] | [ ] | [ ] |
+| Construir el prompt a partir de la rúbrica aprobada. | [ ] | [ ] | [ ] | [ ] |
+| Invocar el modelo seleccionado con salida estructurada. | [ ] | [ ] | [ ] | [ ] |
+| Validar el formato y los rangos de puntuación. | [ ] | [ ] | [ ] | [ ] |
+| Comprobar que cada dimensión incluye justificación. | [ ] | [ ] | [ ] | [ ] |
+| Comprobar detección de omisiones y contradicciones. | [ ] | [ ] | [ ] | [ ] |
+| Registrar modelo, versión de prompt y parámetros. | [ ] | [ ] | [ ] | [ ] |
+| Ejecutar casos de prueba con resultados conocidos. | [ ] | [ ] | [ ] | [ ] |
+| Comparar resultados del juez con la revisión humana. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y validar el modelo de optimización matemática. | [ ] | [ ] | [ ] | [ ] |
+| Seleccionar solver y biblioteca de modelado. | [ ] | [ ] | [ ] | [ ] |
+| Implementar la carga y validación de parámetros. | [ ] | [ ] | [ ] | [ ] |
+| Implementar variables de decisión. | [ ] | [ ] | [ ] | [ ] |
+| Implementar restricciones de inventario y aprovisionamiento. | [ ] | [ ] | [ ] | [ ] |
+| Implementar restricciones de fabricación y demanda. | [ ] | [ ] | [ ] | [ ] |
+| Implementar objetivos en orden lexicográfico. | [ ] | [ ] | [ ] | [ ] |
+| Implementar la resolución secuencial de prioridades. | [ ] | [ ] | [ ] | [ ] |
+| Definir tratamiento de problemas inviables, no acotados y errores del solver. | [ ] | [ ] | [ ] | [ ] |
+| Implementar validaciones independientes de la solución obtenida. | [ ] | [ ] | [ ] | [ ] |
+| Probar casos factibles, inviables y no evaluables. | [ ] | [ ] | [ ] | [ ] |
+| Comparar resultados con soluciones esperadas de casos pequeños. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el flujo HITL de los evaluadores: invocaciones, contratos de entrada y salida entre `IncidentAnalysis`, juez, optimizador y Streamlit, y presentación diferenciada de resultados no evaluables. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir cómo se persistirán y correlacionarán los resultados del juez y del optimizador con la investigación, la incidencia de origen y las trazas. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Ejecutar pruebas técnicas de extremo a extremo. | [ ] | [ ] | [ ] | [ ] |
+| Preparar un entorno de prueba reproducible. | [ ] | [ ] | [ ] | [ ] |
+| Probar recepción del evento desde Odoo. | [ ] | [ ] | [ ] | [ ] |
+| Probar inicialización del estado y creación de la investigación. | [ ] | [ ] | [ ] | [ ] |
+| Probar routing y ejecución de agentes. | [ ] | [ ] | [ ] | [ ] |
+| Probar descubrimiento y autorización de herramientas MCP. | [ ] | [ ] | [ ] | [ ] |
+| Probar consultas JSON-2 de solo lectura. | [ ] | [ ] | [ ] | [ ] |
+| Probar consolidación de resultados en `IncidentAnalysis`. | [ ] | [ ] | [ ] | [ ] |
+| Probar persistencia y recuperación. | [ ] | [ ] | [ ] | [ ] |
+| Probar ejecución del juez y optimizador. | [ ] | [ ] | [ ] | [ ] |
+| Probar visualización de resultados en Streamlit. | [ ] | [ ] | [ ] | [ ] |
+| Probar propagación de trazas y correlación. | [ ] | [ ] | [ ] | [ ] |
+| Probar fallos de servicios, timeouts y recuperación. | [ ] | [ ] | [ ] | [ ] |
+| Comprobar que no se realizan escrituras en Odoo. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | [ ] | [ ] | [ ] | [ ] |
+| Restablecer el estado inicial del escenario antes de cada ejecución. | [ ] | [ ] | [ ] | [ ] |
+| Ejecutar el nivel 1 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] |
+| Ejecutar el nivel 2 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] |
+| Ejecutar el nivel 3 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] |
+| Ejecutar el nivel 4 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] |
+| Ejecutar el nivel 5 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] |
+| Repetir los escenarios según el número de ejecuciones establecido. | [ ] | [ ] | [ ] | [ ] |
+| Verificar que las ejecuciones parten de condiciones equivalentes. | [ ] | [ ] | [ ] | [ ] |
+| Registrar versiones de código, prompts, modelos y datos por ejecución. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Analizar resultados técnicos, semánticos y operativos, así como errores, omisiones, discrepancias y limitaciones. | [x] | [ ] | [ ] | [ ] |
 | Documentar resultados experimentales y conclusiones en la memoria del TFG. | [ ] | [ ] | [ ] | [ ] |
 
