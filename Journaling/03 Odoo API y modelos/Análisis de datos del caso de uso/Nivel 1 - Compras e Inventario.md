@@ -70,9 +70,10 @@ La lista es orientativa y no confirma por sí sola que todos los campos o relaci
 ## Trigger y condiciones de entrada
 
 - El escenario base debe partir de stock suficiente de todos los ingredientes, equivalente a dos días de consumo de referencia.
-- La reducción de disponibilidad de salmón se introduce mediante un trigger controlado y reproducible; se registrarán producto, lote, ubicación, cantidad, operación y resultado.
-- La condición específica de este nivel es: tras el trigger, el stock utilizable de salmón sigue siendo suficiente para cubrir las necesidades previstas.
-- La configuración exacta del trigger debe quedar registrada en el manifiesto de la ejecución. No se fijan cantidades de reducción ni fechas que todavía no se hayan validado.
+- El trigger representará el retraso de un día comunicado por Atlántico Fresh Foods, S.L. en la entrega de TFG-PO-001. Se registrarán la fecha inicialmente prevista, la nueva fecha comunicada, la recepción asociada y el efecto sobre la disponibilidad prevista.
+- El retraso afecta a la disponibilidad de suministro prevista, pero no implica eliminar físicamente existencias del almacén.
+- La condición específica de este nivel es: tras aplicar el trigger, el stock utilizable de salmón sigue siendo suficiente para cubrir las necesidades operativas previstas.
+- La configuración del trigger y la evidencia de la comunicación del proveedor quedarán registradas en el manifiesto de la ejecución.
 - El proveedor alternativo TFG-PROV-002 y el documento TFG-PO-002 solo se incorporan en el nivel 5.
 
 ## Ground truth del nivel
