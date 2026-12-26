@@ -20,7 +20,7 @@ tags:
 
 ## Estado actual
 
-Las columnas distinguen el grado de definición, realización y calendario estimado del trabajo. Las fechas se han reconstruido a partir del diario y del historial de GitHub para las actividades ya realizadas, y se estiman para las pendientes. Son ventanas de planificación, no fechas de entrega oficiales ni sustituyen los estados de las casillas:
+Las columnas distinguen el grado de definición, realización y calendario estimado del trabajo. Las fechas se han reconstruido a partir del diario y del historial de GitHub para las actividades ya realizadas, y se estiman para las pendientes. Las PEC indicadas por el tutor corresponden al segundo semestre y se planifican desde el 21/02/2027 hasta el 11/06/2027; las tareas fechadas antes de ese día son trabajo preparatorio, no entregas PEC. Son ventanas de planificación, no fechas oficiales de entrega ni sustituyen los estados de las casillas:
 
 - **Diseñado:** existe una decisión, especificación, diseño o procedimiento documentado.
 - **Ejecutada 1.ª versión:** se ha completado una primera versión del trabajo o se ha realizado la primera implementación/prueba prevista.
@@ -87,27 +87,27 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Definir medidas preventivas, correctivas y estrategia de contingencia. | — | [x] | [x] | [ ] | [ ] | 2026-12-27 | 2027-01-17 |
 | Estructurar las fases de trabajo del proyecto. | — | [x] | [x] | [ ] | [ ] | 2026-09-27 | 2026-12-26 |
 | Preparar la estructura de apéndices para planificación, datos/escenario y evaluación. | — | [x] | [x] | [ ] | [ ] | 2026-09-27 | 2026-12-26 |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar la introducción y el contexto del problema. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar objetivos, alcance y justificación. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar antecedentes y marco conceptual. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar metodología y diseño de la POC. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar arquitectura, implementación y decisiones técnicas. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar escenario experimental y datos. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar evaluación, resultados y discusión. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | Redactar conclusiones, limitaciones y posibles evoluciones. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | Revisar consistencia terminológica, figuras, tablas y referencias cruzadas. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | Comprobar correspondencia entre objetivos, resultados y conclusiones. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Integrar y revisar todos los apartados en el documento académico definitivo. | Realizar una revisión ortográfica y de formato de la memoria completa. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Reunir las referencias citadas en todos los apartados. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Completar metadatos bibliográficos de artículos y libros. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Registrar versión y fecha de consulta de documentación técnica. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Comprobar que toda cita en el texto tiene su entrada bibliográfica. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Comprobar que no hay entradas bibliográficas sin cita. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Normalizar las referencias según el estilo exigido por la UOC. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Verificar enlaces y disponibilidad de las fuentes. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Revisar la coherencia final entre objetivos, alcance, metodología, entregables, criterios de aceptación y resultados. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | — | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar la introducción y el contexto del problema. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar objetivos, alcance y justificación. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar antecedentes y marco conceptual. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar metodología y diseño de la POC. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar arquitectura, implementación y decisiones técnicas. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar escenario experimental y datos. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | Consolidar evaluación, resultados y discusión. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | Redactar conclusiones, limitaciones y posibles evoluciones. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | Revisar consistencia terminológica, figuras, tablas y referencias cruzadas. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | Comprobar correspondencia entre objetivos, resultados y conclusiones. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Integrar y revisar todos los apartados en el documento académico definitivo. | Realizar una revisión ortográfica y de formato de la memoria completa. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | — | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Reunir las referencias citadas en todos los apartados. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Completar metadatos bibliográficos de artículos y libros. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Registrar versión y fecha de consulta de documentación técnica. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Comprobar que toda cita en el texto tiene su entrada bibliográfica. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Comprobar que no hay entradas bibliográficas sin cita. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Normalizar las referencias según el estilo exigido por la UOC. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Verificar enlaces y disponibilidad de las fuentes. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Revisar la coherencia final entre objetivos, alcance, metodología, entregables, criterios de aceptación y resultados. | — | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
 
 ### 2. Entorno Odoo e integración básica ya comprobada
 
@@ -249,7 +249,7 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Calcular el consumo diario de aguacate. | — | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-11-23 |
 | Calcular el consumo diario de queso crema. | — | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-11-23 |
 | Comprobar las unidades de medida y las conversiones aplicables. | — | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-11-23 |
-| Contrastar las necesidades calculadas con el stock inicial previsto. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-02-15 |
+| Contrastar las necesidades calculadas con el stock inicial previsto. | — | [ ] | [ ] | [ ] | [ ] | 2027-02-21 | 2027-03-21 |
 | Definir dos proveedores sintéticos, uno principal y otro alternativo para el nivel 5. | — | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-11-23 |
 | Definir un mínimo de cinco clientes sintéticos y una distribución de referencia de pedidos. | — | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-11-23 |
 | Definir pedidos de compra, pedidos de venta, órdenes de fabricación y listas de materiales mediante referencias lógicas `TFG-...`. | — | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-11-23 |
@@ -291,7 +291,7 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Definir el mecanismo exacto del trigger y la operación de inventario que reducirá la disponibilidad de salmón. | Definir la estrategia de idempotencia para evitar duplicados en ejecuciones repetidas. | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-11-23 |
 | Definir el mecanismo exacto del trigger y la operación de inventario que reducirá la disponibilidad de salmón. | Definir la validación de respuestas y errores de API. | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-11-23 |
 | Definir el mecanismo exacto del trigger y la operación de inventario que reducirá la disponibilidad de salmón. | Definir un mecanismo de registro de resultados de carga y errores. | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-11-23 |
-| Implementar el generador y cargar los registros sintéticos en Odoo. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-02-15 |
+| Implementar el generador y cargar los registros sintéticos en Odoo. | — | [ ] | [ ] | [ ] | [ ] | 2027-02-21 | 2027-03-21 |
 | Validar la coherencia de compras, recepciones, stock, lotes, caducidades, fabricación y ventas tras la carga. | — | [ ] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-11-23 |
 | Ejecutar y validar los cinco niveles de complejidad con datos reproducibles. | — | [ ] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-11-23 |
 
@@ -379,89 +379,89 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Contrastar el catálogo de herramientas MCP con los modelos, campos y relaciones reales de Odoo 19 y decidir qué herramientas serán compartidas o específicas de cada agente. | Definir como criterio de autorización la combinación de filtrado de herramientas en LangGraph y validación adicional en el servidor MCP, con los permisos de Odoo como barrera adicional. | [x] | [x] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
 | Concretar un mecanismo fiable de identificación del agente en cada petición MCP y evitar que pueda falsificarse desde los argumentos o instrucciones del agente. | — | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
 | Verificar la integración del SDK MCP con LangGraph/LangChain y fijar versiones compatibles de las dependencias. | — | [ ] | [ ] | [ ] | [ ] | 2026-10-30 | 2027-03-15 |
-| Implementar y probar el cliente MCP utilizado por los agentes y la adaptación de las herramientas al formato de LangGraph. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
+| Implementar y probar el cliente MCP utilizado por los agentes y la adaptación de las herramientas al formato de LangGraph. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
 | Configurar la autenticación y el control de acceso entre los clientes MCP y el servidor desplegado mediante Streamable HTTP. | — | [ ] | [ ] | [ ] | [ ] | 2026-10-30 | 2027-03-15 |
 | Concretar los contratos de entrada y salida, validación de parámetros, modelos, campos, filtros, límites de resultados, errores y autorización por agente; garantizar que el catálogo expuesto sea de solo lectura y no incluya operaciones de escritura. | — | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
 | Concretar los contratos de entrada y salida, validación de parámetros, modelos, campos, filtros, límites de resultados, errores y autorización por agente; garantizar que el catálogo expuesto sea de solo lectura y no incluya operaciones de escritura. | Seleccionar el SDK oficial MCP para Python, Streamable HTTP como transporte y el despliegue del servidor como proceso/contenedor independiente. | [x] | [x] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
 | Concretar los contratos de entrada y salida, validación de parámetros, modelos, campos, filtros, límites de resultados, errores y autorización por agente; garantizar que el catálogo expuesto sea de solo lectura y no incluya operaciones de escritura. | Definir la estrategia de versionado y compatibilidad de los contratos de las herramientas MCP. | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
-| Implementar el servidor MCP en Python mediante el SDK oficial y desplegarlo como servicio independiente con Streamable HTTP. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Crear el módulo de servidor MCP y su punto de entrada. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Configurar el SDK oficial MCP para Python. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Registrar las herramientas de consulta del servidor. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Conectar las herramientas con `OdooAPIClient`. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Configurar el transporte Streamable HTTP. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Configurar host, puerto y parámetros de despliegue. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Añadir comprobación de salud y logs del servicio. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Desplegar el servidor como proceso o contenedor independiente. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Comprobar el descubrimiento de herramientas desde un cliente MCP. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir la configuración del endpoint, base de datos y credenciales. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Cargar secretos desde variables de entorno o mecanismo seguro equivalente. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Implementar el cliente HTTP y la autenticación JSON-2. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Implementar la invocación genérica de métodos de modelos Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Implementar validación de parámetros y serialización JSON. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Implementar timeout y tratamiento de errores HTTP/API. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Implementar logs sin registrar credenciales ni datos sensibles. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Probar métodos de lectura con modelos de Compras. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Probar métodos de lectura con modelos de Inventario, Fabricación y Ventas. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Comprobar que el cliente no expone operaciones de escritura a los agentes. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir LangGraph como orquestador central y gestor del flujo de investigación. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir el estado compartido de la investigación. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir los nodos principales del grafo. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir las transiciones entre recepción, clasificación, investigación y consolidación. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir el routing desde el orquestador hacia los agentes especializados. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir qué tareas pueden ejecutarse en paralelo y cuáles requieren secuenciación. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir la agregación de resultados de los agentes. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir las condiciones de finalización y los límites de iteración. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir el tratamiento de errores y resultados parciales. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir la arquitectura en estrella: los agentes no se comunican directamente y devuelven sus resultados al orquestador. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir la recepción del evento, inicialización del estado, selección de agentes, coordinación e integración de resultados. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir los cuatro agentes especializados: PurchaseAgent, InventoryAgent, ManufacturingAgent y SalesAgent. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar `OdooAPIClient`. | Definir las responsabilidades funcionales y límites de cada agente. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar PurchaseAgent. | — | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar PurchaseAgent. | Definir el objetivo y los límites funcionales de PurchaseAgent. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar PurchaseAgent. | Identificar las entidades de Compras que debe consultar. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar PurchaseAgent. | Seleccionar las herramientas MCP permitidas para el agente. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar PurchaseAgent. | Definir las preguntas de investigación sobre pedidos, proveedores, plazos y recepciones. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar PurchaseAgent. | Definir el contrato de entrada del agente. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar PurchaseAgent. | Definir el esquema JSON de salida y sus evidencias. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar PurchaseAgent. | Implementar la invocación del modelo LLM. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar PurchaseAgent. | Implementar la consulta de herramientas MCP. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar PurchaseAgent. | Validar el resultado contra el esquema de salida. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar PurchaseAgent. | Probar el agente con consultas conocidas y resultados esperados. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar InventoryAgent. | — | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar InventoryAgent. | Definir el objetivo y los límites funcionales de InventoryAgent. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar InventoryAgent. | Identificar las entidades de inventario que debe consultar. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar InventoryAgent. | Seleccionar las herramientas MCP permitidas para el agente. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar InventoryAgent. | Definir el análisis de stock físico, disponible, reservado y previsto. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar InventoryAgent. | Definir el análisis de ubicaciones, movimientos, lotes y caducidades. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar InventoryAgent. | Definir el contrato de entrada y el esquema JSON de salida. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar InventoryAgent. | Implementar la invocación del modelo LLM. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar InventoryAgent. | Implementar la consulta de herramientas MCP. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar InventoryAgent. | Validar el resultado y la procedencia de las evidencias. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar InventoryAgent. | Probar el agente con consultas conocidas y resultados esperados. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar ManufacturingAgent. | — | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar ManufacturingAgent. | Definir el objetivo y los límites funcionales de ManufacturingAgent. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar ManufacturingAgent. | Identificar las entidades de fabricación que debe consultar. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar ManufacturingAgent. | Seleccionar las herramientas MCP permitidas para el agente. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar ManufacturingAgent. | Definir el análisis de listas de materiales y necesidades de componentes. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar ManufacturingAgent. | Definir el análisis de órdenes de fabricación, estados y fechas. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar ManufacturingAgent. | Definir cómo relacionar faltantes de componentes con órdenes afectadas. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar ManufacturingAgent. | Definir el contrato de entrada y el esquema JSON de salida. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar ManufacturingAgent. | Implementar la invocación del modelo LLM. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar ManufacturingAgent. | Implementar la consulta de herramientas MCP. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar ManufacturingAgent. | Validar el resultado y probarlo con datos de referencia. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar SalesAgent. | — | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar SalesAgent. | Definir el objetivo y los límites funcionales de SalesAgent. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar SalesAgent. | Identificar las entidades de Ventas que debe consultar. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar SalesAgent. | Seleccionar las herramientas MCP permitidas para el agente. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar SalesAgent. | Definir el análisis de pedidos, líneas, cantidades y fechas comprometidas. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar SalesAgent. | Definir cómo relacionar las restricciones de suministro con los compromisos comerciales. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar SalesAgent. | Definir el contrato de entrada y el esquema JSON de salida. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar SalesAgent. | Implementar la invocación del modelo LLM. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar SalesAgent. | Implementar la consulta de herramientas MCP. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar e implementar SalesAgent. | Validar el resultado y probarlo con datos de referencia. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
+| Implementar el servidor MCP en Python mediante el SDK oficial y desplegarlo como servicio independiente con Streamable HTTP. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Crear el módulo de servidor MCP y su punto de entrada. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Configurar el SDK oficial MCP para Python. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Registrar las herramientas de consulta del servidor. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Conectar las herramientas con `OdooAPIClient`. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Configurar el transporte Streamable HTTP. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Configurar host, puerto y parámetros de despliegue. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Añadir comprobación de salud y logs del servicio. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Desplegar el servidor como proceso o contenedor independiente. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | Comprobar el descubrimiento de herramientas desde un cliente MCP. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir la configuración del endpoint, base de datos y credenciales. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Cargar secretos desde variables de entorno o mecanismo seguro equivalente. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Implementar el cliente HTTP y la autenticación JSON-2. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Implementar la invocación genérica de métodos de modelos Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Implementar validación de parámetros y serialización JSON. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Implementar timeout y tratamiento de errores HTTP/API. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Implementar logs sin registrar credenciales ni datos sensibles. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Probar métodos de lectura con modelos de Compras. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Probar métodos de lectura con modelos de Inventario, Fabricación y Ventas. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Comprobar que el cliente no expone operaciones de escritura a los agentes. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir LangGraph como orquestador central y gestor del flujo de investigación. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir el estado compartido de la investigación. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir los nodos principales del grafo. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir las transiciones entre recepción, clasificación, investigación y consolidación. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir el routing desde el orquestador hacia los agentes especializados. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir qué tareas pueden ejecutarse en paralelo y cuáles requieren secuenciación. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir la agregación de resultados de los agentes. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir las condiciones de finalización y los límites de iteración. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir el tratamiento de errores y resultados parciales. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir la arquitectura en estrella: los agentes no se comunican directamente y devuelven sus resultados al orquestador. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir la recepción del evento, inicialización del estado, selección de agentes, coordinación e integración de resultados. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir los cuatro agentes especializados: PurchaseAgent, InventoryAgent, ManufacturingAgent y SalesAgent. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar `OdooAPIClient`. | Definir las responsabilidades funcionales y límites de cada agente. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar PurchaseAgent. | — | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar PurchaseAgent. | Definir el objetivo y los límites funcionales de PurchaseAgent. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar PurchaseAgent. | Identificar las entidades de Compras que debe consultar. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar PurchaseAgent. | Seleccionar las herramientas MCP permitidas para el agente. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar PurchaseAgent. | Definir las preguntas de investigación sobre pedidos, proveedores, plazos y recepciones. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar PurchaseAgent. | Definir el contrato de entrada del agente. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar PurchaseAgent. | Definir el esquema JSON de salida y sus evidencias. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar PurchaseAgent. | Implementar la invocación del modelo LLM. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar PurchaseAgent. | Implementar la consulta de herramientas MCP. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar PurchaseAgent. | Validar el resultado contra el esquema de salida. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar PurchaseAgent. | Probar el agente con consultas conocidas y resultados esperados. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar InventoryAgent. | — | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar InventoryAgent. | Definir el objetivo y los límites funcionales de InventoryAgent. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar InventoryAgent. | Identificar las entidades de inventario que debe consultar. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar InventoryAgent. | Seleccionar las herramientas MCP permitidas para el agente. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar InventoryAgent. | Definir el análisis de stock físico, disponible, reservado y previsto. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar InventoryAgent. | Definir el análisis de ubicaciones, movimientos, lotes y caducidades. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar InventoryAgent. | Definir el contrato de entrada y el esquema JSON de salida. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar InventoryAgent. | Implementar la invocación del modelo LLM. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar InventoryAgent. | Implementar la consulta de herramientas MCP. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar InventoryAgent. | Validar el resultado y la procedencia de las evidencias. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar InventoryAgent. | Probar el agente con consultas conocidas y resultados esperados. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar ManufacturingAgent. | — | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar ManufacturingAgent. | Definir el objetivo y los límites funcionales de ManufacturingAgent. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar ManufacturingAgent. | Identificar las entidades de fabricación que debe consultar. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar ManufacturingAgent. | Seleccionar las herramientas MCP permitidas para el agente. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar ManufacturingAgent. | Definir el análisis de listas de materiales y necesidades de componentes. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar ManufacturingAgent. | Definir el análisis de órdenes de fabricación, estados y fechas. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar ManufacturingAgent. | Definir cómo relacionar faltantes de componentes con órdenes afectadas. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar ManufacturingAgent. | Definir el contrato de entrada y el esquema JSON de salida. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar ManufacturingAgent. | Implementar la invocación del modelo LLM. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar ManufacturingAgent. | Implementar la consulta de herramientas MCP. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar ManufacturingAgent. | Validar el resultado y probarlo con datos de referencia. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar SalesAgent. | — | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar SalesAgent. | Definir el objetivo y los límites funcionales de SalesAgent. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar SalesAgent. | Identificar las entidades de Ventas que debe consultar. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar SalesAgent. | Seleccionar las herramientas MCP permitidas para el agente. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar SalesAgent. | Definir el análisis de pedidos, líneas, cantidades y fechas comprometidas. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar SalesAgent. | Definir cómo relacionar las restricciones de suministro con los compromisos comerciales. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar SalesAgent. | Definir el contrato de entrada y el esquema JSON de salida. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar SalesAgent. | Implementar la invocación del modelo LLM. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar SalesAgent. | Implementar la consulta de herramientas MCP. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar e implementar SalesAgent. | Validar el resultado y probarlo con datos de referencia. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
 | Concretar los modelos por agente, el versionado y las pruebas de prompts, los contratos JSON de salida y el tratamiento de contradicciones entre agentes o consultas. | — | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
 | Concretar los modelos por agente, el versionado y las pruebas de prompts, los contratos JSON de salida y el tratamiento de contradicciones entre agentes o consultas. | Definir el objeto consolidado `IncidentAnalysis` como resultado de la investigación. | [x] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
 | Concretar los modelos por agente, el versionado y las pruebas de prompts, los contratos JSON de salida y el tratamiento de contradicciones entre agentes o consultas. | Definir los metadatos e identificadores de la investigación. | [x] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
@@ -474,10 +474,10 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Concretar los modelos por agente, el versionado y las pruebas de prompts, los contratos JSON de salida y el tratamiento de contradicciones entre agentes o consultas. | Definir estados, timestamps y versión del análisis. | [x] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
 | Concretar el esquema de `IncidentAnalysis`, sus bloques, relaciones y ciclo de vida. | — | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
 | Concretar el esquema de `IncidentAnalysis`, sus bloques, relaciones y ciclo de vida. | Definir el Agent Harness para gestionar contexto, ciclo de vida de agentes, interacciones LLM/tools, permisos, límites y condiciones de parada. | [x] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
-| Implementar el Agent Harness. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar el Agent Harness. | Definir guardrails para validar parámetros y resultados, limitar herramientas, gestionar errores y reintentos y prevenir prompt injection. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar los guardrails y las validaciones deterministas. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar y probar los guardrails y las validaciones deterministas. | Definir la gestión de errores, excepciones, límites de ejecución, iteraciones y reintentos. | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
+| Implementar el Agent Harness. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar el Agent Harness. | Definir guardrails para validar parámetros y resultados, limitar herramientas, gestionar errores y reintentos y prevenir prompt injection. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar los guardrails y las validaciones deterministas. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar y probar los guardrails y las validaciones deterministas. | Definir la gestión de errores, excepciones, límites de ejecución, iteraciones y reintentos. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
 | Concretar el servicio definitivo de recepción del webhook, el papel de FastAPI y su despliegue. | — | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
 | Definir la identidad y los permisos del usuario técnico de Odoo, la consulta en tiempo real frente al uso de caché y el tratamiento de cambios en los datos durante una investigación. | — | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
 | Definir cómo se separarán los procesos y servicios de FastAPI, LangGraph y el servidor MCP, incluyendo sus interfaces de comunicación. | — | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
@@ -499,16 +499,16 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Definir los criterios de routing de LangGraph, la selección de agentes, las condiciones de paralelismo y secuenciación, los límites de iteración y las condiciones de cierre. | Definir cuándo se repite una investigación o consulta. | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
 | Definir los criterios de routing de LangGraph, la selección de agentes, las condiciones de paralelismo y secuenciación, los límites de iteración y las condiciones de cierre. | Definir un máximo de iteraciones y reintentos. | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
 | Definir los criterios de routing de LangGraph, la selección de agentes, las condiciones de paralelismo y secuenciación, los límites de iteración y las condiciones de cierre. | Definir condiciones de cierre normal, error y resultado inconcluso. | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-01-31 |
-| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | — | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Configurar la Automation Rule en Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Configurar la URL y el método HTTP del webhook. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Implementar el endpoint receptor. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Validar autenticación y estructura del payload. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Registrar el identificador de evento y evitar duplicados. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Responder al evento sin bloquear innecesariamente el proceso de Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Probar la recepción con un evento válido. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Probar payloads inválidos, repetidos y fallos de conectividad. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Integrar el flujo completo de evento, orquestador, agentes, herramientas y consolidación. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
+| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | — | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Configurar la Automation Rule en Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Configurar la URL y el método HTTP del webhook. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Implementar el endpoint receptor. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Validar autenticación y estructura del payload. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Registrar el identificador de evento y evitar duplicados. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Responder al evento sin bloquear innecesariamente el proceso de Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Probar la recepción con un evento válido. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar la recepción real de eventos mediante Automation Rules y webhooks. | Probar payloads inválidos, repetidos y fallos de conectividad. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Integrar el flujo completo de evento, orquestador, agentes, herramientas y consolidación. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
 
 ### 7. Jev, razonamiento estructurado y gestión del estado
 
@@ -532,17 +532,17 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Seleccionar las plataformas y modelos candidatos para una comparación experimental homogénea. | Comprobar condiciones de acceso, cuotas y precios publicados. | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-02-15 |
 | Seleccionar las plataformas y modelos candidatos para una comparación experimental homogénea. | Fijar versiones y parámetros de cada modelo candidato. | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-02-15 |
 | Seleccionar las plataformas y modelos candidatos para una comparación experimental homogénea. | Documentar exclusiones y motivos de selección. | [ ] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-02-15 |
-| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Preparar un conjunto fijo de casos de prueba representativos. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Congelar las versiones de prompts y esquemas de salida. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Fijar parámetros de inferencia comunes cuando sean comparables. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Definir el número de repeticiones por caso y plataforma. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Definir condiciones de concurrencia y carga. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Registrar tokens de entrada y salida por llamada. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Registrar latencia y errores por llamada. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Evaluar validez estructural y calidad de las respuestas. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Consolidar resultados por modelo, plataforma y escenario. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Documentar limitaciones de comparabilidad entre proveedores. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
+| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Preparar un conjunto fijo de casos de prueba representativos. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Congelar las versiones de prompts y esquemas de salida. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Fijar parámetros de inferencia comunes cuando sean comparables. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Definir el número de repeticiones por caso y plataforma. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Definir condiciones de concurrencia y carga. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Registrar tokens de entrada y salida por llamada. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Registrar latencia y errores por llamada. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Evaluar validez estructural y calidad de las respuestas. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Consolidar resultados por modelo, plataforma y escenario. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Diseñar y ejecutar un benchmark con las mismas incidencias, prompts, parámetros y condiciones de carga para las alternativas seleccionadas. | Documentar limitaciones de comparabilidad entre proveedores. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
 | Calcular el coste total por investigación, incluyendo tokens, llamadas, reintentos, infraestructura y otros costes aplicables. | — | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-12-19 |
 | Calcular el coste total por investigación, incluyendo tokens, llamadas, reintentos, infraestructura y otros costes aplicables. | Definir el método de cálculo de coste de tokens de entrada. | [ ] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-12-19 |
 | Calcular el coste total por investigación, incluyendo tokens, llamadas, reintentos, infraestructura y otros costes aplicables. | Definir el método de cálculo de coste de tokens de salida. | [ ] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-12-19 |
@@ -562,7 +562,7 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Comparar latencia, disponibilidad observada, límites de uso y comportamiento ante errores bajo condiciones equivalentes. | Separar resultados observados de garantías SLA contractuales. | [ ] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-12-19 |
 | Evaluar documentalmente privacidad, residencia, retención, uso de datos, SLA y condiciones contractuales de cada alternativa. | — | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-12-19 |
 | Estimar el esfuerzo de operación y mantenimiento de las alternativas gestionadas y autogestionadas. | — | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-12-19 |
-| Validar técnicamente las integraciones y la semántica de Choice, Score y Noul en Laya y, si procede, su compatibilidad con el contrato de Jev. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
+| Validar técnicamente las integraciones y la semántica de Choice, Score y Noul en Laya y, si procede, su compatibilidad con el contrato de Jev. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
 | Concretar los valores y descripciones de Choice, la revisión de la clasificación inicial y su versionado, así como las preguntas estándar de Score y la presentación de estimaciones inciertas. | — | [ ] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-12-19 |
 | Concretar los valores y descripciones de Choice, la revisión de la clasificación inicial y su versionado, así como las preguntas estándar de Score y la presentación de estimaciones inciertas. | Definir las cinco categorías de Choice y sus descripciones. | [ ] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-12-19 |
 | Concretar los valores y descripciones de Choice, la revisión de la clasificación inicial y su versionado, así como las preguntas estándar de Score y la presentación de estimaciones inciertas. | Definir los criterios que distinguen niveles adyacentes. | [ ] | [ ] | [ ] | [ ] | 2026-10-30 | 2026-12-19 |
@@ -583,28 +583,28 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Decidir si la inferencia se consumirá mediante APIs gestionadas o endpoints dedicados y si se necesita LiteLLM u otra capa de gateway desde la primera iteración. | Definir los campos de errores, reintentos y estado de ejecución. | [x] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-02-15 |
 | Decidir si la inferencia se consumirá mediante APIs gestionadas o endpoints dedicados y si se necesita LiteLLM u otra capa de gateway desde la primera iteración. | Definir cómo se agregan resultados sin comunicación directa entre agentes. | [x] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-02-15 |
 | Decidir si la inferencia se consumirá mediante APIs gestionadas o endpoints dedicados y si se necesita LiteLLM u otra capa de gateway desde la primera iteración. | Definir qué datos deben persistirse para reanudar la ejecución. | [x] | [ ] | [ ] | [ ] | 2026-12-27 | 2027-02-15 |
-| Concretar el esquema técnico del estado de LangGraph, sus campos, estructura, transiciones y datos necesarios para reanudar una investigación. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Identificar qué información debe sobrevivir a la finalización de un proceso. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Comparar persistencia de checkpoints y persistencia del resultado de negocio. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Definir el identificador de thread de LangGraph por investigación. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Definir el punto de creación de checkpoints. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Definir cómo reanudar una ejecución interrumpida. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Definir cómo evitar repetir efectos o consultas al reanudar. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Definir política de retención y limpieza de checkpoints. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Probar recuperación desde un checkpoint. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir el motor y versión de base de datos. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir el esquema lógico de persistencia. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir tablas o colecciones para investigaciones y resultados. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir claves primarias, índices y relaciones. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir conexión segura desde los servicios de la POC. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir migraciones y versionado del esquema. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir copias de seguridad y recuperación para el entorno experimental. | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Definir el esquema, ciclo de vida, retención y relación de `IncidentAnalysis` con Odoo y las trazas. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-03-15 |
-| Implementar la persistencia y recuperación de investigaciones. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Implementar la persistencia y recuperación de investigaciones. | Definir qué información se conserva para trazabilidad: consultas, evidencias, resultados, inferencias, justificaciones y procedencia. | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
-| Implementar la persistencia y recuperación de investigaciones. | Excluir el almacenamiento del razonamiento interno de los modelos (*Chain of Thought*). | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-10 |
+| Concretar el esquema técnico del estado de LangGraph, sus campos, estructura, transiciones y datos necesarios para reanudar una investigación. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Identificar qué información debe sobrevivir a la finalización de un proceso. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Comparar persistencia de checkpoints y persistencia del resultado de negocio. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Definir el identificador de thread de LangGraph por investigación. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Definir el punto de creación de checkpoints. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Definir cómo reanudar una ejecución interrumpida. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Definir cómo evitar repetir efectos o consultas al reanudar. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Definir política de retención y limpieza de checkpoints. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | Probar recuperación desde un checkpoint. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir el motor y versión de base de datos. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir el esquema lógico de persistencia. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir tablas o colecciones para investigaciones y resultados. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir claves primarias, índices y relaciones. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir conexión segura desde los servicios de la POC. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir migraciones y versionado del esquema. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | Definir copias de seguridad y recuperación para el entorno experimental. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Definir el esquema, ciclo de vida, retención y relación de `IncidentAnalysis` con Odoo y las trazas. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
+| Implementar la persistencia y recuperación de investigaciones. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Implementar la persistencia y recuperación de investigaciones. | Definir qué información se conserva para trazabilidad: consultas, evidencias, resultados, inferencias, justificaciones y procedencia. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
+| Implementar la persistencia y recuperación de investigaciones. | Excluir el almacenamiento del razonamiento interno de los modelos (*Chain of Thought*). | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-25 |
 
 ### 8. Observabilidad, interfaz y supervisión humana
 
@@ -617,66 +617,66 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Definir spans o eventos para llamadas a modelos LLM. | — | [x] | [ ] | [ ] | [ ] | 2026-12-19 | 2027-01-17 |
 | Definir métricas de duración, tokens, llamadas, errores y reintentos. | — | [x] | [ ] | [ ] | [ ] | 2026-12-19 | 2027-01-17 |
 | Definir logs operativos correlacionados con el identificador de investigación. | — | [x] | [ ] | [ ] | [ ] | 2026-12-19 | 2027-01-17 |
-| Definir el filtrado de secretos, prompts sensibles y datos personales. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-02-15 |
+| Definir el filtrado de secretos, prompts sensibles y datos personales. | — | [ ] | [ ] | [ ] | [ ] | 2027-02-21 | 2027-03-21 |
 | Definir la instrumentación prevista del webhook, orquestador, agentes, MCP, API Odoo e interacciones LLM. | — | [x] | [ ] | [ ] | [ ] | 2026-12-19 | 2027-01-17 |
 | Definir trazas, métricas, logs e identificador de correlación por investigación. | — | [x] | [ ] | [ ] | [ ] | 2026-12-19 | 2027-01-17 |
-| Concretar atributos, eventos, propagación de contexto, retención y filtrado de información sensible. | — | [ ] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-02-15 |
-| Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | Ampliar el diseño de observabilidad para recoger métricas operativas de inferencia: consumo, coste estimado, latencia, disponibilidad, cuotas, errores y reintentos. | [x] | [x] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | Definir la comparación de latencia mediante percentiles P50, P95 y P99, además de medidas agregadas por llamada e investigación. | [x] | [x] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | Definir el contraste entre disponibilidad observada y SLA contractual, distinguiendo métricas de telemetría y compromisos del proveedor. | [x] | [x] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | Definir el registro de intervenciones manuales y tiempo dedicado como información complementaria para estimar el esfuerzo operativo. | [x] | [x] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | Definir la evaluación documental independiente de privacidad: retención, residencia, uso para entrenamiento, controles de acceso y garantías contractuales. | [x] | [x] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | — | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Instrumentar llamadas a modelos con identificador de proveedor y modelo. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Capturar tokens de entrada y salida cuando estén disponibles. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Capturar duración y resultado de cada llamada. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Capturar reintentos y errores. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Aplicar tarifas versionadas para estimar costes. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Agregar métricas por agente e investigación. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Verificar que los cálculos coinciden con registros de uso del proveedor cuando existan. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
+| Concretar atributos, eventos, propagación de contexto, retención y filtrado de información sensible. | — | [ ] | [ ] | [ ] | [ ] | 2027-02-21 | 2027-03-21 |
+| Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | Ampliar el diseño de observabilidad para recoger métricas operativas de inferencia: consumo, coste estimado, latencia, disponibilidad, cuotas, errores y reintentos. | [x] | [x] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | Definir la comparación de latencia mediante percentiles P50, P95 y P99, además de medidas agregadas por llamada e investigación. | [x] | [x] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | Definir el contraste entre disponibilidad observada y SLA contractual, distinguiendo métricas de telemetría y compromisos del proveedor. | [x] | [x] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | Definir el registro de intervenciones manuales y tiempo dedicado como información complementaria para estimar el esfuerzo operativo. | [x] | [x] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Seleccionar y configurar el backend de OpenTelemetry para recibir, almacenar y consultar trazas, métricas y logs. | Definir la evaluación documental independiente de privacidad: retención, residencia, uso para entrenamiento, controles de acceso y garantías contractuales. | [x] | [x] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | — | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Instrumentar llamadas a modelos con identificador de proveedor y modelo. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Capturar tokens de entrada y salida cuando estén disponibles. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Capturar duración y resultado de cada llamada. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Capturar reintentos y errores. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Aplicar tarifas versionadas para estimar costes. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Agregar métricas por agente e investigación. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la recogida y agregación de métricas operativas de inferencia y el cálculo de coste por llamada e investigación. | Verificar que los cálculos coinciden con registros de uso del proveedor cuando existan. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
 | Incorporar métricas de cuotas, rate limits, disponibilidad observada y errores de proveedor, según la información expuesta por cada API. | — | [x] | [ ] | [ ] | [ ] | 2026-12-19 | 2027-01-17 |
 | Definir un procedimiento homogéneo para contrastar métricas observadas con los SLA, cuotas y condiciones contractuales de cada proveedor. | — | [x] | [ ] | [ ] | [ ] | 2026-12-19 | 2027-01-17 |
-| Definir y aplicar un procedimiento de evaluación de privacidad y tratamiento de datos para las plataformas candidatas. | — | [x] | [ ] | [ ] | [ ] | 2027-01-18 | 2027-02-15 |
+| Definir y aplicar un procedimiento de evaluación de privacidad y tratamiento de datos para las plataformas candidatas. | — | [x] | [ ] | [ ] | [ ] | 2027-02-21 | 2027-03-21 |
 | Concretar la instrumentación de Odoo, MCP y los clientes LLM, incluidos los atributos y eventos disponibles en cada integración y la propagación del contexto de correlación. | — | [ ] | [ ] | [ ] | [ ] | 2026-12-19 | 2027-01-17 |
-| Implementar y validar la instrumentación OpenTelemetry. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Configurar el SDK OpenTelemetry en el servicio receptor. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Configurar instrumentación del orquestador LangGraph. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Instrumentar invocaciones de agentes. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Instrumentar clientes MCP y llamadas a herramientas. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Instrumentar peticiones a Odoo JSON-2. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Instrumentar llamadas a proveedores LLM. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Propagar el contexto de traza entre servicios. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Exportar trazas y métricas al backend seleccionado. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Verificar la correlación de una investigación de extremo a extremo. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Comprobar que no se exportan secretos ni contenido sensible no necesario. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Definir Streamlit como interfaz de la POC. | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Diseñar la presentación del estado de investigación, evidencias, consultas, conclusiones y propuestas. | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Definir la vista general de investigaciones. | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Definir la vista de detalle de una investigación. | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Definir la presentación del estado y progreso de ejecución. | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Definir la presentación de resultados por agente y dominio funcional. | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Definir el detalle de evidencias y su procedencia. | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Definir la presentación de conclusiones y propuestas. | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Definir la presentación diferenciada de resultados del juez y del optimizador. | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Definir estados vacíos, errores y resultados parciales. | [ ] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Implementar y validar la instrumentación OpenTelemetry. | Diseñar la presentación diferenciada del análisis del orquestador, del LLM-as-a-Judge y del optimizador. | [x] | [ ] | [ ] | [ ] | 2027-03-01 | 2027-04-15 |
-| Concretar el alcance funcional de Streamlit: vistas, navegación, detalle de evidencias, estado de ejecución y presentación de resultados parciales y finales. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Definir e implementar el registro de la decisión humana sobre las propuestas (aceptar, rechazar, modificar o aplazar), incluyendo responsable, fecha y justificación. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Crear la aplicación Streamlit y su punto de entrada. | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Implementar la consulta de investigaciones persistidas. | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Implementar la vista de listado y selección de investigación. | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Implementar la vista de detalle y estado de ejecución. | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Mostrar resultados por agente y dominio. | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Mostrar evidencias con referencias a su origen. | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Mostrar conclusiones y propuestas. | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Mostrar por separado resultados del juez y del optimizador. | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Mostrar errores, advertencias y resultados incompletos. | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Probar la interfaz con datos de ejemplo y con una investigación real. | [ ] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Definir la revisión humana de las conclusiones y propuestas antes de cualquier decisión con impacto. | [x] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Mantener la POC en modo de consulta: los agentes no ejecutan modificaciones ni transacciones en Odoo. | [x] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
-| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Definir la posible evolución de interfaz React + Node.js + AG-UI, fuera del alcance inicial. | [x] | [ ] | [ ] | [ ] | 2027-03-15 | 2027-04-25 |
+| Implementar y validar la instrumentación OpenTelemetry. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Configurar el SDK OpenTelemetry en el servicio receptor. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Configurar instrumentación del orquestador LangGraph. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Instrumentar invocaciones de agentes. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Instrumentar clientes MCP y llamadas a herramientas. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Instrumentar peticiones a Odoo JSON-2. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Instrumentar llamadas a proveedores LLM. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Propagar el contexto de traza entre servicios. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Exportar trazas y métricas al backend seleccionado. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Verificar la correlación de una investigación de extremo a extremo. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Comprobar que no se exportan secretos ni contenido sensible no necesario. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Definir Streamlit como interfaz de la POC. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Diseñar la presentación del estado de investigación, evidencias, consultas, conclusiones y propuestas. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Definir la vista general de investigaciones. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Definir la vista de detalle de una investigación. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Definir la presentación del estado y progreso de ejecución. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Definir la presentación de resultados por agente y dominio funcional. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Definir el detalle de evidencias y su procedencia. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Definir la presentación de conclusiones y propuestas. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Definir la presentación diferenciada de resultados del juez y del optimizador. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Definir estados vacíos, errores y resultados parciales. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar la instrumentación OpenTelemetry. | Diseñar la presentación diferenciada del análisis del orquestador, del LLM-as-a-Judge y del optimizador. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Concretar el alcance funcional de Streamlit: vistas, navegación, detalle de evidencias, estado de ejecución y presentación de resultados parciales y finales. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Definir e implementar el registro de la decisión humana sobre las propuestas (aceptar, rechazar, modificar o aplazar), incluyendo responsable, fecha y justificación. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Crear la aplicación Streamlit y su punto de entrada. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Implementar la consulta de investigaciones persistidas. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Implementar la vista de listado y selección de investigación. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Implementar la vista de detalle y estado de ejecución. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Mostrar resultados por agente y dominio. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Mostrar evidencias con referencias a su origen. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Mostrar conclusiones y propuestas. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Mostrar por separado resultados del juez y del optimizador. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Mostrar errores, advertencias y resultados incompletos. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Probar la interfaz con datos de ejemplo y con una investigación real. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Definir la revisión humana de las conclusiones y propuestas antes de cualquier decisión con impacto. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Mantener la POC en modo de consulta: los agentes no ejecutan modificaciones ni transacciones en Odoo. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar la interfaz Streamlit e integrarla con los resultados del sistema. | Definir la posible evolución de interfaz React + Node.js + AG-UI, fuera del alcance inicial. | [x] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
 
 ### 9. Evaluación experimental
 
@@ -722,76 +722,76 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Seleccionar y concretar la tecnología del LLM-as-a-Judge y del optimizador matemático, incluidos modelo, proveedor o solver/biblioteca, interfaces y formatos de intercambio. | Identificar las restricciones previstas: balance de stock, recepciones, consumo de fabricación, BoM, capacidad, pedidos y fechas. | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2027-01-17 |
 | Seleccionar y concretar la tecnología del LLM-as-a-Judge y del optimizador matemático, incluidos modelo, proveedor o solver/biblioteca, interfaces y formatos de intercambio. | Definir que solo se evaluarán mediante optimización las propuestas formalizables; las demás se clasificarán como no evaluables, no como inviables. | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2027-01-17 |
 | Seleccionar y concretar la tecnología del LLM-as-a-Judge y del optimizador matemático, incluidos modelo, proveedor o solver/biblioteca, interfaces y formatos de intercambio. | Concretar la formulación matemática: distinguir producción planificada y capacidad máxima, fijar cantidades y fechas de pedidos, plazos/costes/límites de proveedores, disponibilidad de salmón por periodo, horizonte temporal y medida de incumplimientos y retrasos. | [ ] | [ ] | [ ] | [ ] | 2026-10-30 | 2027-01-17 |
-| Implementar y validar el LLM-as-a-Judge. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el LLM-as-a-Judge. | Implementar el esquema de entrada del juez. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el LLM-as-a-Judge. | Construir el prompt a partir de la rúbrica aprobada. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el LLM-as-a-Judge. | Invocar el modelo seleccionado con salida estructurada. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el LLM-as-a-Judge. | Validar el formato y los rangos de puntuación. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el LLM-as-a-Judge. | Comprobar que cada dimensión incluye justificación. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el LLM-as-a-Judge. | Comprobar detección de omisiones y contradicciones. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el LLM-as-a-Judge. | Registrar modelo, versión de prompt y parámetros. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el LLM-as-a-Judge. | Ejecutar casos de prueba con resultados conocidos. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el LLM-as-a-Judge. | Comparar resultados del juez con la revisión humana. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el modelo de optimización matemática. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el modelo de optimización matemática. | Seleccionar solver y biblioteca de modelado. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el modelo de optimización matemática. | Implementar la carga y validación de parámetros. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el modelo de optimización matemática. | Implementar variables de decisión. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el modelo de optimización matemática. | Implementar restricciones de inventario y aprovisionamiento. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el modelo de optimización matemática. | Implementar restricciones de fabricación y demanda. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el modelo de optimización matemática. | Implementar objetivos en orden lexicográfico. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el modelo de optimización matemática. | Implementar la resolución secuencial de prioridades. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el modelo de optimización matemática. | Definir tratamiento de problemas inviables, no acotados y errores del solver. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el modelo de optimización matemática. | Implementar validaciones independientes de la solución obtenida. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el modelo de optimización matemática. | Probar casos factibles, inviables y no evaluables. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Implementar y validar el modelo de optimización matemática. | Comparar resultados con soluciones esperadas de casos pequeños. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Concretar el flujo HITL de los evaluadores: invocaciones, contratos de entrada y salida entre `IncidentAnalysis`, juez, optimizador y Streamlit, y presentación diferenciada de resultados no evaluables. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Definir cómo se persistirán y correlacionarán los resultados del juez y del optimizador con la investigación, la incidencia de origen y las trazas. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-04-18 |
-| Ejecutar pruebas técnicas de extremo a extremo. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Preparar la estructura de pruebas unitarias y de integración y configurar su ejecución automatizada. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas unitarias de validación de esquemas y contratos JSON. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas unitarias de `OdooAPIClient`, incluyendo autenticación, serialización, timeouts y errores. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas unitarias de cada herramienta MCP, incluidos filtros, límites y autorización. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas de los nodos, transiciones, reducers y routing de LangGraph. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas de los contratos de entrada y salida de cada agente. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas de las validaciones del `IncidentAnalysis` y de su versionado. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas del LLM-as-a-Judge con respuestas de referencia y casos límite. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas del optimizador con soluciones conocidas y escenarios inviables. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas negativas de solo lectura y de rechazo de operaciones no autorizadas. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas frente a prompt injection y contenido no confiable recuperado de Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas de idempotencia, duplicación de eventos y reanudación tras interrupciones. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas de concurrencia, límites de llamadas, timeouts y cancelación. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Ejecutar pruebas de regresión al modificar prompts, modelos, herramientas o contratos. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Preparar un entorno de prueba reproducible. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Probar recepción del evento desde Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Probar inicialización del estado y creación de la investigación. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Probar routing y ejecución de agentes. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Probar descubrimiento y autorización de herramientas MCP. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Probar consultas JSON-2 de solo lectura. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Probar consolidación de resultados en `IncidentAnalysis`. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Probar persistencia y recuperación. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Probar ejecución del juez y optimizador. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Probar visualización de resultados en Streamlit. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Probar propagación de trazas y correlación. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Probar fallos de servicios, timeouts y recuperación. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar pruebas técnicas de extremo a extremo. | Comprobar que no se realizan escrituras en Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Restablecer el estado inicial del escenario antes de cada ejecución. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Ejecutar el nivel 1 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Ejecutar el nivel 2 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Ejecutar el nivel 3 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Ejecutar el nivel 4 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Ejecutar el nivel 5 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Repetir los escenarios según el número de ejecuciones establecido. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Verificar que las ejecuciones parten de condiciones equivalentes. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Registrar versiones de código, prompts, modelos y datos por ejecución. | [ ] | [ ] | [ ] | [ ] | 2027-04-01 | 2027-05-15 |
-| Analizar resultados técnicos, semánticos y operativos, así como errores, omisiones, discrepancias y limitaciones. | — | [x] | [ ] | [ ] | [ ] | 2027-05-01 | 2027-05-30 |
-| Analizar resultados técnicos, semánticos y operativos, así como errores, omisiones, discrepancias y limitaciones. | Documentar resultados experimentales y conclusiones en la memoria del TFG. | [ ] | [ ] | [ ] | [ ] | 2027-05-01 | 2027-05-30 |
-| Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | Preparar la versión final de la memoria y sus anexos. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | Preparar y verificar el repositorio y los artefactos necesarios para reproducir los experimentos, excluyendo secretos y datos sensibles. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | Preparar el material de presentación y defensa o vídeo, si lo exige la modalidad de entrega. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | Realizar una revisión final de enlaces, figuras, tablas, referencias y ficheros entregables. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
-| Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | Comprobar que los resultados y afirmaciones de la memoria corresponden a funcionalidades realmente implementadas y pruebas ejecutadas. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-30 |
+| Implementar y validar el LLM-as-a-Judge. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el LLM-as-a-Judge. | Implementar el esquema de entrada del juez. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el LLM-as-a-Judge. | Construir el prompt a partir de la rúbrica aprobada. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el LLM-as-a-Judge. | Invocar el modelo seleccionado con salida estructurada. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el LLM-as-a-Judge. | Validar el formato y los rangos de puntuación. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el LLM-as-a-Judge. | Comprobar que cada dimensión incluye justificación. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el LLM-as-a-Judge. | Comprobar detección de omisiones y contradicciones. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el LLM-as-a-Judge. | Registrar modelo, versión de prompt y parámetros. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el LLM-as-a-Judge. | Ejecutar casos de prueba con resultados conocidos. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el LLM-as-a-Judge. | Comparar resultados del juez con la revisión humana. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el modelo de optimización matemática. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el modelo de optimización matemática. | Seleccionar solver y biblioteca de modelado. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el modelo de optimización matemática. | Implementar la carga y validación de parámetros. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el modelo de optimización matemática. | Implementar variables de decisión. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el modelo de optimización matemática. | Implementar restricciones de inventario y aprovisionamiento. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el modelo de optimización matemática. | Implementar restricciones de fabricación y demanda. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el modelo de optimización matemática. | Implementar objetivos en orden lexicográfico. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el modelo de optimización matemática. | Implementar la resolución secuencial de prioridades. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el modelo de optimización matemática. | Definir tratamiento de problemas inviables, no acotados y errores del solver. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el modelo de optimización matemática. | Implementar validaciones independientes de la solución obtenida. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el modelo de optimización matemática. | Probar casos factibles, inviables y no evaluables. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Implementar y validar el modelo de optimización matemática. | Comparar resultados con soluciones esperadas de casos pequeños. | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Concretar el flujo HITL de los evaluadores: invocaciones, contratos de entrada y salida entre `IncidentAnalysis`, juez, optimizador y Streamlit, y presentación diferenciada de resultados no evaluables. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Definir cómo se persistirán y correlacionarán los resultados del juez y del optimizador con la investigación, la incidencia de origen y las trazas. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-05 | 2027-05-02 |
+| Ejecutar pruebas técnicas de extremo a extremo. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Preparar la estructura de pruebas unitarias y de integración y configurar su ejecución automatizada. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas unitarias de validación de esquemas y contratos JSON. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas unitarias de `OdooAPIClient`, incluyendo autenticación, serialización, timeouts y errores. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas unitarias de cada herramienta MCP, incluidos filtros, límites y autorización. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas de los nodos, transiciones, reducers y routing de LangGraph. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas de los contratos de entrada y salida de cada agente. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas de las validaciones del `IncidentAnalysis` y de su versionado. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas del LLM-as-a-Judge con respuestas de referencia y casos límite. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas del optimizador con soluciones conocidas y escenarios inviables. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas negativas de solo lectura y de rechazo de operaciones no autorizadas. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas frente a prompt injection y contenido no confiable recuperado de Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas de idempotencia, duplicación de eventos y reanudación tras interrupciones. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Implementar pruebas de concurrencia, límites de llamadas, timeouts y cancelación. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Ejecutar pruebas de regresión al modificar prompts, modelos, herramientas o contratos. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Preparar un entorno de prueba reproducible. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Probar recepción del evento desde Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Probar inicialización del estado y creación de la investigación. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Probar routing y ejecución de agentes. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Probar descubrimiento y autorización de herramientas MCP. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Probar consultas JSON-2 de solo lectura. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Probar consolidación de resultados en `IncidentAnalysis`. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Probar persistencia y recuperación. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Probar ejecución del juez y optimizador. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Probar visualización de resultados en Streamlit. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Probar propagación de trazas y correlación. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Probar fallos de servicios, timeouts y recuperación. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar pruebas técnicas de extremo a extremo. | Comprobar que no se realizan escrituras en Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | — | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Restablecer el estado inicial del escenario antes de cada ejecución. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Ejecutar el nivel 1 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Ejecutar el nivel 2 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Ejecutar el nivel 3 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Ejecutar el nivel 4 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Ejecutar el nivel 5 y conservar resultados y trazas. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Repetir los escenarios según el número de ejecuciones establecido. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Verificar que las ejecuciones parten de condiciones equivalentes. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Ejecutar los cinco niveles experimentales y, cuando proceda, repeticiones controladas. | Registrar versiones de código, prompts, modelos y datos por ejecución. | [ ] | [ ] | [ ] | [ ] | 2027-04-19 | 2027-05-15 |
+| Analizar resultados técnicos, semánticos y operativos, así como errores, omisiones, discrepancias y limitaciones. | — | [x] | [ ] | [ ] | [ ] | 2027-05-10 | 2027-05-30 |
+| Analizar resultados técnicos, semánticos y operativos, así como errores, omisiones, discrepancias y limitaciones. | Documentar resultados experimentales y conclusiones en la memoria del TFG. | [ ] | [ ] | [ ] | [ ] | 2027-05-10 | 2027-05-30 |
+| Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | — | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | Preparar la versión final de la memoria y sus anexos. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | Preparar y verificar el repositorio y los artefactos necesarios para reproducir los experimentos, excluyendo secretos y datos sensibles. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | Preparar el material de presentación y defensa o vídeo, si lo exige la modalidad de entrega. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | Realizar una revisión final de enlaces, figuras, tablas, referencias y ficheros entregables. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
+| Preparar los entregables finales exigidos por la guía de la asignatura y comprobar formato, extensión, nomenclatura y procedimiento de entrega. | Comprobar que los resultados y afirmaciones de la memoria corresponden a funcionalidades realmente implementadas y pruebas ejecutadas. | [ ] | [ ] | [ ] | [ ] | 2027-05-03 | 2027-05-30 |
 
 ### 10. Seguridad, aspectos éticos y marco normativo
 
@@ -803,21 +803,21 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Definir el principio de mínimo privilegio y el respeto a los permisos de Odoo. | — | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2027-01-17 |
 | Identificar riesgos de prompt injection, uso indebido de herramientas, exposición de información y propagación de errores. | — | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2027-01-17 |
 | Utilizar NIST AI RMF y OWASP como referencias de buenas prácticas, no como normativa obligatoria. | — | [x] | [ ] | [ ] | [ ] | 2026-10-30 | 2027-01-17 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | — | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Definir la identidad técnica utilizada para acceder a Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Aplicar el principio de mínimo privilegio a los permisos del usuario técnico. | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Restringir las herramientas MCP a operaciones de lectura. | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Validar autorización por agente en el servidor MCP. | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Validar y limitar parámetros de las herramientas. | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Definir límites de tamaño y volumen de resultados. | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Definir timeouts, límites de iteración y reintentos. | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Definir controles frente a prompt injection en datos recuperados de Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Evitar que instrucciones presentes en registros externos se interpreten como instrucciones del sistema. | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Excluir secretos, credenciales y datos innecesarios de logs y trazas. | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Definir política de retención y eliminación de datos de investigación. | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Verificar que no se almacena Chain of Thought. | [x] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Verificar que la POC no ejecuta escrituras ni transacciones en Odoo. | [x] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
-| Verificar la aplicación de los requisitos éticos, legales y de seguridad en el sistema implementado. | — | [ ] | [ ] | [ ] | [ ] | 2027-02-15 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Definir la identidad técnica utilizada para acceder a Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Aplicar el principio de mínimo privilegio a los permisos del usuario técnico. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Restringir las herramientas MCP a operaciones de lectura. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Validar autorización por agente en el servidor MCP. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Validar y limitar parámetros de las herramientas. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Definir límites de tamaño y volumen de resultados. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Definir timeouts, límites de iteración y reintentos. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Definir controles frente a prompt injection en datos recuperados de Odoo. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Evitar que instrucciones presentes en registros externos se interpreten como instrucciones del sistema. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Excluir secretos, credenciales y datos innecesarios de logs y trazas. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Definir política de retención y eliminación de datos de investigación. | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Verificar que no se almacena Chain of Thought. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | Verificar que la POC no ejecuta escrituras ni transacciones en Odoo. | [x] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
+| Verificar la aplicación de los requisitos éticos, legales y de seguridad en el sistema implementado. | — | [ ] | [ ] | [ ] | [ ] | 2027-03-08 | 2027-05-15 |
 
 ### 11. Próximas prioridades de ejecución
 
