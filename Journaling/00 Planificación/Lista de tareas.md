@@ -821,21 +821,23 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 
 ### 11. Próximas prioridades de ejecución
 
-1. Seleccionar las plataformas y modelos candidatos y diseñar el benchmark homogéneo de inferencia.
-2. Concretar cómo se medirán coste total, latencia, disponibilidad, cuotas, SLA y esfuerzo operativo; completar la evaluación documental de privacidad.
-3. Implementar la recogida y agregación de métricas de inferencia mediante OpenTelemetry y calcular el coste por investigación.
-4. Cerrar la auditoría del inventario de esquema y revisar el Excel.
-5. Completar el análisis de modelos, campos, relaciones y orden de creación de registros.
-6. Concretar el manifiesto del escenario y el mecanismo reproducible del trigger.
-7. Implementar la generación y carga de datos sintéticos mediante API JSON-2/ORM.
-8. Validar en Odoo productos, variantes, BoM, lotes, caducidades, compras, inventario, fabricación y ventas.
-9. Cerrar el catálogo y los contratos MCP, concretar la identificación y autorización de agentes, verificar la integración MCP–LangGraph e implementar el servidor, sus clientes, `OdooAPIClient` y las herramientas de consulta.
-10. Implementar el webhook, el orquestador LangGraph y los cuatro agentes.
-11. Concretar el estado y la persistencia de `IncidentAnalysis` y decidir el uso de `agentic_db` y checkpoints.
-12. Implementar Agent Harness, guardrails y OpenTelemetry.
-13. Implementar Jev Choice/Score, la interfaz Streamlit y los dos evaluadores independientes.
-14. Ejecutar las pruebas técnicas y los cinco niveles experimentales; analizar los resultados.
-15. Completar el cronograma, los hitos, la memoria académica y la documentación final.
+| Prioridad | Actividad | Inicio estimado | Fin estimado |
+|---:|---|---:|---:|
+| 1 | Seleccionar plataformas y modelos candidatos y diseñar el benchmark homogéneo de inferencia. | 27/12/2026 | 15/02/2027 |
+| 2 | Concretar la medición de coste total, latencia, disponibilidad, cuotas, SLA y esfuerzo operativo; completar la evaluación documental de privacidad. | 27/12/2026 | 15/02/2027 |
+| 3 | Implementar la recogida y agregación de métricas de inferencia mediante OpenTelemetry y calcular el coste por investigación. | 01/03/2027 | 15/04/2027 |
+| 4 | Cerrar la auditoría del inventario de esquema y revisar el Excel. | 27/12/2026 | 12/01/2027 |
+| 5 | Completar el análisis de modelos, campos, relaciones y orden de creación de registros. | 23/11/2026 | 17/01/2027 |
+| 6 | Concretar el manifiesto del escenario y el mecanismo reproducible del trigger. | 27/12/2026 | 17/01/2027 |
+| 7 | Implementar la generación y carga de datos sintéticos mediante API JSON-2/ORM. | 18/01/2027 | 15/02/2027 |
+| 8 | Validar en Odoo productos, variantes, BoM, lotes, caducidades, compras, inventario, fabricación y ventas. | 18/01/2027 | 15/02/2027 |
+| 9 | Cerrar el catálogo y los contratos MCP, concretar la identificación y autorización de agentes, verificar la integración MCP–LangGraph e implementar el servidor, sus clientes, `OdooAPIClient` y las herramientas de consulta. | 27/12/2026 | 28/02/2027 |
+| 10 | Implementar el webhook, el orquestador LangGraph y los cuatro agentes. | 01/02/2027 | 15/03/2027 |
+| 11 | Concretar el estado y la persistencia de `IncidentAnalysis` y decidir el uso de `agentic_db` y checkpoints. | 27/12/2026 | 15/03/2027 |
+| 12 | Implementar Agent Harness, guardrails y OpenTelemetry. | 15/02/2027 | 15/04/2027 |
+| 13 | Implementar Jev Choice/Score, la interfaz Streamlit y los dos evaluadores independientes. | 08/03/2027 | 25/04/2027 |
+| 14 | Ejecutar las pruebas técnicas y los cinco niveles experimentales; analizar los resultados. | 01/04/2027 | 30/05/2027 |
+| 15 | Completar el cronograma, los hitos, la memoria académica y la documentación final; preparar y realizar las entregas de cierre. | 19/04/2027 | 11/06/2027 |
 
 ## Documentos de planificación
 
