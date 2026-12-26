@@ -203,7 +203,7 @@ El objetivo no es analizar los 117 modelos seleccionados con el mismo nivel de d
 
 ### 11.1. Escenario de referencia
 
-El caso de uso se sitúa en una empresa que fabrica y distribuye bandejas de sushi. Se produce una incidencia en el suministro de salmón: el proveedor principal, Atlántico Fresh Foods, S.L., comunica un retraso en la entrega de un pedido de compra confirmado. En el nivel 1, el retraso es de un día; la duración y el alcance de los niveles posteriores se concretarán en cada variante experimental.
+El caso de uso se sitúa en una empresa que fabrica y distribuye bandejas de sushi. Se produce una incidencia en el suministro de salmón: el proveedor principal, Atlántico Fresh Foods, S.L., comunica un retraso en la entrega de un pedido de compra confirmado. En el nivel 1, el retraso es de un día. Los niveles posteriores utilizarán el mismo trigger reutilizable, cuya duración se parametrizará en cada variante experimental.
 
 El escenario global contempla:
 
