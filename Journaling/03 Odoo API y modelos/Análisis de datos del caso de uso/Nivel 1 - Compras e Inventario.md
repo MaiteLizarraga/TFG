@@ -280,12 +280,6 @@ No debemos dar por supuesto que `default_code` contiene TFG-MP-001 ni que la pla
 
 ### 3. Pedido de compra: TFG-PO-001 — 3.000 kg de salmón
 
-**Alcance del análisis**
-
-En este nivel nos centramos en reconstruir el aprovisionamiento asociado al pedido TFG-PO-001 y en identificar el retraso de un día comunicado por el proveedor. Necesitamos saber qué cantidad de salmón se pidió, a qué proveedor, cuándo estaba prevista su recepción, cuánto se ha recibido y qué información acredita el retraso.
-
-El análisis de las existencias, reservas, lotes y caducidades se desarrolla en el apartado correspondiente al inventario. En este punto solo seguiremos las recepciones y los movimientos vinculados al pedido para poder trazar el suministro. No analizaremos todavía las implicaciones para fabricación, ventas ni las alternativas de suministro.
-
 **Modelos**
 
 Para investigar el pedido debemos considerar dos modelos principales:
