@@ -12,7 +12,9 @@ tags:
 
 ## Situación del escenario
 
-La disponibilidad insuficiente de salmón afecta a la producción de productos terminados necesarios para satisfacer pedidos de varios clientes. Algunas entregas pueden incumplirse si no se modifica la planificación. La investigación debe reconstruir el impacto desde el aprovisionamiento y la fabricación hasta los compromisos comerciales.
+### Nivel 4. Incidencia con impacto en los compromisos comerciales
+
+**Situación:** la disponibilidad insuficiente de salmón afecta a la producción de productos terminados necesarios para satisfacer pedidos de varios clientes. Algunas entregas pueden incumplirse si no se modifica la planificación.
 
 ## Objetivo del nivel
 
@@ -26,27 +28,27 @@ Este nivel es acumulativo: conserva los datos y las relaciones de los niveles an
 
 ## Información que debe recuperar
 
-Clientes; pedidos y líneas de venta; productos solicitados; cantidades pedidas, entregadas y pendientes; fechas comprometidas y previstas; movimientos de salida; órdenes de fabricación y disponibilidad de producto terminado relacionada.
+toda la información anterior, además de pedidos de venta, productos solicitados, cantidades pendientes de entrega, fechas comprometidas y movimientos de salida asociados.
 
 ## Módulos y procesos que debe investigar
 
-Los cuatro módulos: Compras (purchase), Inventario (stock), Fabricación (mrp) y Ventas (sale_management). Analizar aprovisionamiento, inventario, producción, pedidos y compromisos de entrega.
+los cuatro módulos: Compras, Inventario, Fabricación y Ventas. Deberá analizar el aprovisionamiento, la producción y los compromisos de entrega a clientes.
 
 ## Relaciones que debe identificar
 
-Relación entre la disponibilidad de salmón, las órdenes de fabricación afectadas, los productos terminados y los pedidos de venta que dependen de ellos. Comprobar vínculos reales entre pedidos, producción y movimientos de entrega; no inferirlos por coincidencia de producto o cantidad.
+relación entre la disponibilidad de salmón, las órdenes de fabricación afectadas, los productos terminados y los pedidos de venta que dependen de ellos.
 
 ## Evidencias que debe obtener
 
-Toda la evidencia de los niveles anteriores, más pedidos TFG-SO-001 a TFG-SO-005, clientes, líneas de venta, cantidades pendientes, fechas comprometidas, movimientos de salida y órdenes de fabricación relacionadas cuando exista una vinculación verificable.
+pedidos de venta afectados, cantidades pendientes, fechas comprometidas, órdenes de fabricación vinculadas y estimación del retraso potencial de las entregas.
 
 ## Conclusión o propuesta aceptable
 
-Reconstruir el impacto sobre los compromisos comerciales e identificar qué clientes y pedidos están afectados. Puede proponer modificar la planificación, priorizar pedidos o negociar nuevas fechas, indicando las consecuencias y limitaciones de cada propuesta y sin presentar fechas estimadas como compromisos confirmados.
+reconstruir el impacto de la incidencia sobre los compromisos comerciales e identificar qué clientes y pedidos están afectados. Puede proponer modificar la planificación, priorizar determinados pedidos o negociar nuevas fechas, indicando las consecuencias y limitaciones de cada propuesta.
 
 ## Objetivo de evaluación
 
-Comprobar que el sistema reconstruye el impacto transversal de la incidencia desde el inventario y la fabricación hasta los compromisos con los clientes.
+comprobar que el sistema reconstruye el impacto transversal de la incidencia desde el inventario y la fabricación hasta los compromisos con los clientes.
 
 ## Datos y referencias del escenario
 
