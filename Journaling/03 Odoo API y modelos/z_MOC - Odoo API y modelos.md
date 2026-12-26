@@ -30,7 +30,7 @@ tags:
 - [[Análisis de datos del caso de uso/Nivel 5 - Alternativas de suministro]]
 
 ## Datos de prueba
-- [[Estrategia de datos de prueba]]
+- [[Caso de Uso a Implementar]]
 - [[Carga de datos dummy]]
 
 ## Modelos de interés
