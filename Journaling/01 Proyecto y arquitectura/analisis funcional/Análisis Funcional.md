@@ -325,11 +325,11 @@ Estos datos describen el escenario de referencia conocido. La configuración exa
 
 ### 7.2. Incidencia desencadenante
 
-La documentación de datos del escenario describe una situación inicial estable, con existencias suficientes para dos días de consumo de los ingredientes, y una reducción inesperada de la disponibilidad de salmón fresco que se introduce mediante un trigger reproducible durante los experimentos.
+La documentación de datos del escenario describe una situación inicial estable, con existencias suficientes para dos días de consumo de los ingredientes. La incidencia desencadenante es un **retraso en la entrega de salmón fresco por parte del proveedor principal, Atlántico Fresh Foods, S.L.**, que reduce la disponibilidad de suministro prevista. Por tanto, el retraso del proveedor y la reducción de disponibilidad no son incidencias distintas: la segunda es la consecuencia del primero.
 
-Esta instanciación concreta debe distinguirse de la descripción genérica de los niveles, que en algunos documentos se formula como retraso o incumplimiento de un proveedor. La reducción de disponibilidad no debe describirse automáticamente como retraso de suministro si el trigger experimental no representa ese hecho.
+En el nivel 1, el proveedor comunica un retraso de un día respecto a la fecha de entrega prevista del pedido TFG-PO-001. Tras aplicar el trigger, todavía queda suficiente salmón utilizable para cubrir las necesidades operativas previstas. El sistema debe identificar la incidencia, reconstruir su relación con Compras e Inventario y concluir que todavía no existe impacto sobre fabricación ni ventas. La duración y el alcance del retraso en los niveles siguientes se definirán al concretar cada variante experimental.
 
-**Pregunta abierta prioritaria:** ¿La incidencia definitiva será una reducción inesperada de la disponibilidad de salmón en inventario, un retraso/incumplimiento de un proveedor, o una combinación explícita de ambos? La respuesta debe ser única y coherente en los datos, el trigger, los cinco niveles, las evidencias esperadas y las propuestas aceptables.
+La nueva fecha comunicada por el proveedor no se considerará automáticamente registrada en Odoo: se comprobará si puede representarse mediante los campos y flujos disponibles o si debe conservarse como información externa asociada a la incidencia.
 
 ### 7.3. Niveles de complejidad
 
