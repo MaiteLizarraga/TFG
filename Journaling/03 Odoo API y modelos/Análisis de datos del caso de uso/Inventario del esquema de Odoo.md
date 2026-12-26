@@ -240,7 +240,7 @@ Cada nivel amplía el contexto disponible para investigar la misma incidencia. L
 
 ### 11.3. Primer análisis: nivel 1 — Compras e Inventario
 
-El primer nivel se limita a detectar y caracterizar una incidencia de suministro. Se parte de un pedido de compra confirmado de salmón cuya entrega está pendiente y cuyo proveedor principal, Atlántico Fresh Foods, S.L., comunica un retraso de un día respecto a la fecha prevista.
+El primer nivel se limita a detectar y caracterizar una incidencia de suministro. Se parte de un pedido de compra confirmado de salmón cuya entrega está pendiente y cuyo proveedor principal, Atlántico Fresh Foods, S.L., comunica un retraso de un día respecto a la fecha prevista. Pese al retraso, las existencias utilizables de salmón siguen siendo suficientes para cubrir las necesidades operativas previstas; por tanto, todavía no se espera impacto sobre fabricación ni ventas.
 
 La investigación debe permitir responder, como mínimo, a estas preguntas:
 
