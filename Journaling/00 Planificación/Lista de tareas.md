@@ -63,15 +63,74 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Tarea / resultado | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF |
 |---|:---:|:---:|:---:|:---:|
 | Preparar el entorno local Ubuntu para el TFG. | [x] | [x] | [ ] | [ ] |
+| Comprobar la versión de Ubuntu y actualizar los paquetes del sistema. | [x] | [x] | [ ] | [ ] |
+| Instalar y verificar Git. | [x] | [x] | [ ] | [ ] |
+| Configurar la identidad de Git y la autenticación con GitHub. | [x] | [x] | [ ] | [ ] |
+| Clonar el repositorio del TFG en el entorno Ubuntu. | [x] | [x] | [ ] | [ ] |
+| Crear y verificar la estructura local de directorios del proyecto. | [x] | [x] | [ ] | [ ] |
+| Instalar Docker Engine y el complemento Docker Compose. | [x] | [x] | [ ] | [ ] |
+| Añadir el usuario de trabajo al grupo docker y comprobar los permisos. | [x] | [x] | [ ] | [ ] |
+| Verificar que Docker puede ejecutar contenedores y que Docker Compose está operativo. | [x] | [x] | [ ] | [ ] |
+| Instalar Python y comprobar la versión disponible. | [x] | [x] | [ ] | [ ] |
+| Preparar el entorno virtual Python para las herramientas auxiliares del proyecto. | [x] | [x] | [ ] | [ ] |
+| Instalar y verificar las herramientas de edición y administración necesarias. | [x] | [x] | [ ] | [ ] |
+| Comprobar la conectividad entre el host Ubuntu, los contenedores y los servicios publicados. | [x] | [x] | [ ] | [ ] |
+| Documentar los comandos de arranque, parada, inspección de logs y recuperación del entorno. | [x] | [x] | [ ] | [ ] |
 | Desplegar Odoo 19 Community Edition mediante Docker Compose. | [x] | [x] | [ ] | [ ] |
+| Definir el servicio de Odoo en el fichero Docker Compose. | [x] | [x] | [ ] | [ ] |
+| Seleccionar y fijar la imagen/versión Odoo 19.0. | [x] | [x] | [ ] | [ ] |
+| Configurar el puerto HTTP publicado y comprobar su accesibilidad. | [x] | [x] | [ ] | [ ] |
+| Configurar las variables de entorno y parámetros de arranque de Odoo. | [x] | [x] | [ ] | [ ] |
+| Configurar el volumen persistente de datos y addons, cuando corresponda. | [x] | [x] | [ ] | [ ] |
+| Arrancar el servicio y comprobar que el contenedor permanece operativo. | [x] | [x] | [ ] | [ ] |
+| Revisar los logs de inicio y resolver errores de arranque. | [x] | [x] | [ ] | [ ] |
+| Acceder a la interfaz web y completar la configuración inicial. | [x] | [x] | [ ] | [ ] |
+| Comprobar el reinicio del contenedor y la persistencia de los datos. | [x] | [x] | [ ] | [ ] |
 | Desplegar PostgreSQL 17 como contenedor independiente. | [x] | [x] | [ ] | [ ] |
+| Definir el servicio PostgreSQL en Docker Compose. | [x] | [x] | [ ] | [ ] |
+| Fijar la versión mayor PostgreSQL 17. | [x] | [x] | [ ] | [ ] |
+| Configurar usuario, contraseña y base de datos inicial. | [x] | [x] | [ ] | [ ] |
+| Configurar el volumen persistente de PostgreSQL. | [x] | [x] | [ ] | [ ] |
+| Definir la red interna compartida entre Odoo y PostgreSQL. | [x] | [x] | [ ] | [ ] |
+| Configurar la dependencia y el orden de arranque de Odoo respecto a PostgreSQL. | [x] | [x] | [ ] | [ ] |
+| Comprobar la resolución del servicio PostgreSQL desde el contenedor Odoo. | [x] | [x] | [ ] | [ ] |
+| Verificar la conexión y la disponibilidad de PostgreSQL. | [x] | [x] | [ ] | [ ] |
+| Comprobar la persistencia de la base de datos tras reiniciar los contenedores. | [x] | [x] | [ ] | [ ] |
 | Configurar la base de datos de trabajo `Odoo-tfg`. | [x] | [x] | [ ] | [ ] |
+| Crear la base de datos de trabajo. | [x] | [x] | [ ] | [ ] |
+| Completar el asistente inicial de configuración de Odoo. | [x] | [x] | [ ] | [ ] |
+| Configurar idioma, zona horaria y datos básicos de la compañía. | [x] | [x] | [ ] | [ ] |
+| Verificar el acceso con el usuario administrador. | [x] | [x] | [ ] | [ ] |
+| Comprobar que la base de datos se mantiene disponible tras reiniciar Odoo. | [x] | [x] | [ ] | [ ] |
 | Instalar los módulos funcionales `sale_management`, `purchase`, `stock` y `mrp`. | [x] | [x] | [ ] | [ ] |
+| Localizar los módulos funcionales en el catálogo de aplicaciones. | [x] | [x] | [ ] | [ ] |
+| Instalar el módulo de Compras. | [x] | [x] | [ ] | [ ] |
+| Instalar el módulo de Inventario. | [x] | [x] | [ ] | [ ] |
+| Instalar el módulo de Fabricación. | [x] | [x] | [ ] | [ ] |
+| Instalar el módulo de Ventas. | [x] | [x] | [ ] | [ ] |
+| Comprobar que las dependencias se instalan correctamente. | [x] | [x] | [ ] | [ ] |
+| Verificar que los menús y modelos funcionales están disponibles. | [x] | [x] | [ ] | [ ] |
 | Activar y explorar los datos de demostración de Odoo para pruebas técnicas iniciales. | [x] | [x] | [ ] | [ ] |
 | Configurar el acceso a la API externa JSON-2 y la autenticación mediante API key. | [x] | [x] | [ ] | [ ] |
+| Identificar el endpoint JSON-2 de la instancia Odoo 19. | [x] | [x] | [ ] | [ ] |
+| Identificar el mecanismo de autenticación requerido por JSON-2. | [x] | [x] | [ ] | [ ] |
+| Generar una API key para el usuario técnico de pruebas. | [x] | [x] | [ ] | [ ] |
+| Configurar la API key fuera del código fuente y evitar su inclusión en Git. | [x] | [x] | [ ] | [ ] |
+| Preparar una petición HTTP autenticada contra el endpoint JSON-2. | [x] | [x] | [ ] | [ ] |
+| Comprobar el tratamiento de respuestas HTTP satisfactorias y errores de autenticación. | [x] | [x] | [ ] | [ ] |
 | Ejecutar una consulta real `purchase.order/search_read` mediante JSON-2 y recuperar registros de compra. | [x] | [x] | [ ] | [ ] |
+| Construir el payload de una llamada `search_read` para `purchase.order`. | [x] | [x] | [ ] | [ ] |
+| Seleccionar campos de compra que puedan recuperarse con los permisos disponibles. | [x] | [x] | [ ] | [ ] |
+| Ejecutar la petición contra la instancia local. | [x] | [x] | [ ] | [ ] |
+| Comprobar el código HTTP y la estructura de la respuesta JSON. | [x] | [x] | [ ] | [ ] |
+| Verificar que los registros devueltos corresponden a datos existentes en Odoo. | [x] | [x] | [ ] | [ ] |
 | Comprobar el flujo JSON-2 → método del modelo → ORM → PostgreSQL → respuesta JSON. | [x] | [x] | [ ] | [ ] |
 | Instalar y conectar DBeaver para inspeccionar el esquema físico de PostgreSQL. | [x] | [x] | [ ] | [ ] |
+| Instalar DBeaver en el entorno de trabajo. | [x] | [x] | [ ] | [ ] |
+| Configurar la conexión a PostgreSQL con los parámetros del contenedor. | [x] | [x] | [ ] | [ ] |
+| Comprobar la conectividad y la autenticación desde DBeaver. | [x] | [x] | [ ] | [ ] |
+| Localizar el esquema y las tablas de la base de datos de Odoo. | [x] | [x] | [ ] | [ ] |
+| Verificar que la herramienta se utiliza únicamente para inspección técnica. | [ ] | [ ] | [ ] | [ ] |
 | Confirmar que la inspección directa de PostgreSQL se limita al análisis técnico y no será el mecanismo de acceso de los agentes. | [x] | [x] | [ ] | [ ] |
 
 ### 3. Inventario técnico y análisis del esquema de Odoo
@@ -89,8 +148,27 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Inspeccionar 27 tablas principales relacionadas con el alcance funcional. | [x] | [x] | [ ] | [ ] |
 | Definir una selección acotada de modelos principales y modelos relacionados directamente, sin expandir recursivamente todo el grafo. | [x] | [x] | [ ] | [ ] |
 | Desarrollar `analyze_scope.py` para explorar módulos, modelos y campos. | [x] | [x] | [ ] | [ ] |
+| Definir los parámetros de entrada y el alcance del análisis. | [x] | [x] | [ ] | [ ] |
+| Consultar los módulos instalados y sus metadatos. | [x] | [x] | [ ] | [ ] |
+| Consultar los modelos registrados en el ORM. | [x] | [x] | [ ] | [ ] |
+| Consultar los campos registrados para cada modelo. | [x] | [x] | [ ] | [ ] |
+| Extraer dependencias y relaciones relevantes. | [x] | [x] | [ ] | [ ] |
+| Serializar los resultados en JSON. | [x] | [x] | [ ] | [ ] |
+| Comprobar que la ejecución es repetible y que los ficheros se generan correctamente. | [x] | [x] | [ ] | [ ] |
 | Desarrollar `reduce_scope.py` para reducir el alcance a módulos, modelos principales y relaciones directas. | [x] | [x] | [ ] | [ ] |
+| Definir los módulos funcionales incluidos en el alcance. | [x] | [x] | [ ] | [ ] |
+| Identificar los modelos principales de cada dominio. | [x] | [x] | [ ] | [ ] |
+| Identificar los modelos relacionados directamente con los modelos principales. | [x] | [x] | [ ] | [ ] |
+| Evitar la expansión recursiva indiscriminada del grafo de relaciones. | [x] | [x] | [ ] | [ ] |
+| Generar los ficheros reducidos de módulos, modelos, campos y relaciones. | [x] | [x] | [ ] | [ ] |
+| Verificar que la reducción conserva las dependencias necesarias para el escenario. | [x] | [x] | [ ] | [ ] |
 | Desarrollar `generate_workbook.py` para consolidar los metadatos del ORM y las exportaciones SQL. | [x] | [x] | [ ] | [ ] |
+| Definir las fuentes JSON y SQL que consume el generador. | [x] | [x] | [ ] | [ ] |
+| Normalizar identificadores y nombres de módulos, modelos y campos. | [x] | [x] | [ ] | [ ] |
+| Consolidar metadatos del ORM con tablas y columnas físicas. | [x] | [x] | [ ] | [ ] |
+| Incorporar relaciones, restricciones e índices disponibles. | [x] | [x] | [ ] | [ ] |
+| Generar las hojas del libro Excel. | [x] | [x] | [ ] | [ ] |
+| Comprobar nombres de hojas, encabezados, tipos y recuentos. | [x] | [x] | [ ] | [ ] |
 | Generar `odoo_schema_inventory.xlsx` con ocho hojas de inventario. | [x] | [x] | [ ] | [ ] |
 | Documentar los recuentos obtenidos: 77 módulos instalados, 469 modelos y 9.205 campos registrados en la instalación; 117 modelos y 4.539 campos en la selección documentada. | [x] | [x] | [ ] | [ ] |
 | Documentar el inventario, el alcance, los scripts y la estructura de los ficheros generados. | [x] | [x] | [ ] | [ ] |
@@ -112,6 +190,14 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir los cinco ingredientes y sus unidades de medida. | [x] | [ ] | [ ] | [ ] |
 | Definir la receta lógica por bandeja: 0,30 kg de salmón, 0,25 kg de arroz, 2 unidades de nori, 0,20 kg de aguacate y 0,10 kg de queso crema. | [x] | [ ] | [ ] | [ ] |
 | Calcular las necesidades diarias de ingredientes derivadas de la receta y del volumen de fabricación. | [x] | [ ] | [ ] | [ ] |
+| Separar el volumen diario por formato de bandeja. | [x] | [ ] | [ ] | [ ] |
+| Calcular el consumo diario de salmón. | [x] | [ ] | [ ] | [ ] |
+| Calcular el consumo diario de arroz. | [x] | [ ] | [ ] | [ ] |
+| Calcular el consumo diario de nori. | [x] | [ ] | [ ] | [ ] |
+| Calcular el consumo diario de aguacate. | [x] | [ ] | [ ] | [ ] |
+| Calcular el consumo diario de queso crema. | [x] | [ ] | [ ] | [ ] |
+| Comprobar las unidades de medida y las conversiones aplicables. | [x] | [ ] | [ ] | [ ] |
+| Contrastar las necesidades calculadas con el stock inicial previsto. | [ ] | [ ] | [ ] | [ ] |
 | Definir dos proveedores sintéticos, uno principal y otro alternativo para el nivel 5. | [x] | [ ] | [ ] | [ ] |
 | Definir un mínimo de cinco clientes sintéticos y una distribución de referencia de pedidos. | [x] | [ ] | [ ] | [ ] |
 | Definir pedidos de compra, pedidos de venta, órdenes de fabricación y listas de materiales mediante referencias lógicas `TFG-...`. | [x] | [ ] | [ ] | [ ] |
@@ -129,9 +215,30 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir las condiciones iniciales, evidencias necesarias y resultados esperados por nivel. | [x] | [ ] | [ ] | [ ] |
 | Definir el uso de `ground truth` y `reference paths` como referencias independientes para contrastar las investigaciones. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el manifiesto reproducible con registros, cantidades, fechas, lotes, caducidades, relaciones y condiciones de cada experimento. | [ ] | [ ] | [ ] | [ ] |
+| Definir identificadores lógicos únicos para cada registro sintético. | [x] | [ ] | [ ] | [ ] |
+| Enumerar los productos, variantes y unidades de medida del escenario. | [x] | [ ] | [ ] | [ ] |
+| Enumerar proveedores y condiciones de aprovisionamiento. | [x] | [ ] | [ ] | [ ] |
+| Enumerar clientes y pedidos de venta previstos. | [x] | [ ] | [ ] | [ ] |
+| Definir pedidos de compra y líneas de compra. | [x] | [ ] | [ ] | [ ] |
+| Definir recepciones y movimientos de inventario iniciales. | [x] | [ ] | [ ] | [ ] |
+| Definir lotes, fechas de recepción y caducidades. | [x] | [ ] | [ ] | [ ] |
+| Definir listas de materiales y operaciones de fabricación. | [x] | [ ] | [ ] | [ ] |
+| Definir órdenes de fabricación y consumos previstos. | [x] | [ ] | [ ] | [ ] |
+| Definir pedidos de venta, cantidades y fechas comprometidas. | [x] | [ ] | [ ] | [ ] |
+| Definir relaciones entre registros y referencias lógicas. | [x] | [ ] | [ ] | [ ] |
+| Definir las diferencias de datos entre los cinco niveles. | [x] | [ ] | [ ] | [ ] |
+| Definir los resultados esperados y las evidencias que permiten verificarlos. | [x] | [ ] | [ ] | [ ] |
+| Guardar una versión identificable del manifiesto y comprobar su consistencia. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Verificar en Odoo la configuración de productos, variantes, unidades de medida y BoM para los dos formatos de bandeja. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir el mecanismo exacto del trigger y la operación de inventario que reducirá la disponibilidad de salmón. | [ ] | [ ] | [ ] | [ ] |
 | Diseñar el generador de datos sintéticos y la carga masiva mediante API JSON-2/ORM. | [x] | [ ] | [ ] | [ ] |
+| Definir la estructura del generador y separar datos maestros de datos transaccionales. | [x] | [ ] | [ ] | [ ] |
+| Definir la configuración externa de cantidades, fechas y referencias. | [x] | [ ] | [ ] | [ ] |
+| Definir el orden de creación respetando dependencias entre modelos. | [x] | [ ] | [ ] | [ ] |
+| Definir la estrategia de resolución de identificadores internos de Odoo. | [x] | [ ] | [ ] | [ ] |
+| Definir la estrategia de idempotencia para evitar duplicados en ejecuciones repetidas. | [x] | [ ] | [ ] | [ ] |
+| Definir la validación de respuestas y errores de API. | [x] | [ ] | [ ] | [ ] |
+| Definir un mecanismo de registro de resultados de carga y errores. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Implementar el generador y cargar los registros sintéticos en Odoo. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Validar la coherencia de compras, recepciones, stock, lotes, caducidades, fabricación y ventas tras la carga. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Ejecutar y validar los cinco niveles de complejidad con datos reproducibles. | [ ] | [ ] | [ ] | [ ] |
@@ -183,6 +290,15 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir el flujo de activación Odoo Automation Rule → webhook → orquestador LangGraph. | [x] | [ ] | [ ] | [ ] |
 | Definir la API JSON-2 como interfaz de acceso de los agentes a Odoo mediante el ORM y los permisos del ERP. | [x] | [x] | [ ] | [ ] |
 | Definir MCP como capa semántica y controlada entre los agentes y la API JSON-2. | [x] | [x] | [ ] | [ ] |
+| Delimitar MCP como interfaz de herramientas y no como acceso directo a la base de datos. | [x] | [x] | [ ] | [ ] |
+| Definir el servidor MCP único para la primera versión. | [x] | [x] | [ ] | [ ] |
+| Definir el transporte Streamable HTTP. | [x] | [x] | [ ] | [ ] |
+| Definir Tools como única primitiva MCP inicial. | [x] | [x] | [ ] | [ ] |
+| Excluir Resources y Prompts del alcance inicial. | [x] | [x] | [ ] | [ ] |
+| Definir la agrupación de herramientas por dominio funcional. | [x] | [x] | [ ] | [ ] |
+| Definir el filtrado de herramientas disponibles para cada agente. | [x] | [x] | [ ] | [ ] |
+| Definir la validación de autorización también en el servidor MCP. | [x] | [x] | [ ] | [ ] |
+| Mantener los permisos de Odoo como control adicional. | [x] | [x] | [ ] | [ ] |
 | Definir el cliente común `OdooAPIClient` para centralizar las llamadas a la API JSON-2. | [x] | [ ] | [ ] | [ ] |
 | Definir un catálogo inicial de herramientas de consulta por dominio funcional. | [x] | [x] | [ ] | [ ] |
 | 🟠 Contrastar el catálogo de herramientas MCP con los modelos, campos y relaciones reales de Odoo 19 y decidir qué herramientas serán compartidas o específicas de cada agente. | [ ] | [ ] | [ ] | [ ] |
@@ -197,18 +313,92 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Concretar los contratos de entrada y salida, validación de parámetros, modelos, campos, filtros, límites de resultados, errores y autorización por agente; garantizar que el catálogo expuesto sea de solo lectura y no incluya operaciones de escritura. | [ ] | [ ] | [ ] | [ ] |
 | Seleccionar el SDK oficial MCP para Python, Streamable HTTP como transporte y el despliegue del servidor como proceso/contenedor independiente. | [x] | [x] | [ ] | [ ] |\n| Definir la estrategia de versionado y compatibilidad de los contratos de las herramientas MCP. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar el servidor MCP en Python mediante el SDK oficial y desplegarlo como servicio independiente con Streamable HTTP. | [ ] | [ ] | [ ] | [ ] |\n| 🟠 Implementar las herramientas MCP de solo lectura, agrupadas por los dominios de Compras, Inventario, Fabricación y Ventas. | [ ] | [ ] | [ ] | [ ] |
+| Crear el módulo de servidor MCP y su punto de entrada. | [ ] | [ ] | [ ] | [ ] |
+| Configurar el SDK oficial MCP para Python. | [ ] | [ ] | [ ] | [ ] |
+| Registrar las herramientas de consulta del servidor. | [ ] | [ ] | [ ] | [ ] |
+| Conectar las herramientas con `OdooAPIClient`. | [ ] | [ ] | [ ] | [ ] |
+| Configurar el transporte Streamable HTTP. | [ ] | [ ] | [ ] | [ ] |
+| Configurar host, puerto y parámetros de despliegue. | [ ] | [ ] | [ ] | [ ] |
+| Añadir comprobación de salud y logs del servicio. | [ ] | [ ] | [ ] | [ ] |
+| Desplegar el servidor como proceso o contenedor independiente. | [ ] | [ ] | [ ] | [ ] |
+| Comprobar el descubrimiento de herramientas desde un cliente MCP. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Implementar y probar `OdooAPIClient`. | [ ] | [ ] | [ ] | [ ] |
+| Definir la configuración del endpoint, base de datos y credenciales. | [x] | [ ] | [ ] | [ ] |
+| Cargar secretos desde variables de entorno o mecanismo seguro equivalente. | [x] | [ ] | [ ] | [ ] |
+| Implementar el cliente HTTP y la autenticación JSON-2. | [ ] | [ ] | [ ] | [ ] |
+| Implementar la invocación genérica de métodos de modelos Odoo. | [ ] | [ ] | [ ] | [ ] |
+| Implementar validación de parámetros y serialización JSON. | [ ] | [ ] | [ ] | [ ] |
+| Implementar timeout y tratamiento de errores HTTP/API. | [ ] | [ ] | [ ] | [ ] |
+| Implementar logs sin registrar credenciales ni datos sensibles. | [ ] | [ ] | [ ] | [ ] |
+| Probar métodos de lectura con modelos de Compras. | [ ] | [ ] | [ ] | [ ] |
+| Probar métodos de lectura con modelos de Inventario, Fabricación y Ventas. | [ ] | [ ] | [ ] | [ ] |
+| Comprobar que el cliente no expone operaciones de escritura a los agentes. | [ ] | [ ] | [ ] | [ ] |
 | Definir LangGraph como orquestador central y gestor del flujo de investigación. | [x] | [ ] | [ ] | [ ] |
+| Definir el estado compartido de la investigación. | [x] | [ ] | [ ] | [ ] |
+| Definir los nodos principales del grafo. | [x] | [ ] | [ ] | [ ] |
+| Definir las transiciones entre recepción, clasificación, investigación y consolidación. | [x] | [ ] | [ ] | [ ] |
+| Definir el routing desde el orquestador hacia los agentes especializados. | [x] | [ ] | [ ] | [ ] |
+| Definir qué tareas pueden ejecutarse en paralelo y cuáles requieren secuenciación. | [x] | [ ] | [ ] | [ ] |
+| Definir la agregación de resultados de los agentes. | [x] | [ ] | [ ] | [ ] |
+| Definir las condiciones de finalización y los límites de iteración. | [x] | [ ] | [ ] | [ ] |
+| Definir el tratamiento de errores y resultados parciales. | [x] | [ ] | [ ] | [ ] |
 | Definir la arquitectura en estrella: los agentes no se comunican directamente y devuelven sus resultados al orquestador. | [x] | [ ] | [ ] | [ ] |
 | Definir la recepción del evento, inicialización del estado, selección de agentes, coordinación e integración de resultados. | [x] | [ ] | [ ] | [ ] |
 | Definir los cuatro agentes especializados: PurchaseAgent, InventoryAgent, ManufacturingAgent y SalesAgent. | [x] | [ ] | [ ] | [ ] |
 | Definir las responsabilidades funcionales y límites de cada agente. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Diseñar e implementar PurchaseAgent. | [x] | [ ] | [ ] | [ ] |
+| Definir el objetivo y los límites funcionales de PurchaseAgent. | [x] | [ ] | [ ] | [ ] |
+| Identificar las entidades de Compras que debe consultar. | [x] | [ ] | [ ] | [ ] |
+| Seleccionar las herramientas MCP permitidas para el agente. | [x] | [ ] | [ ] | [ ] |
+| Definir las preguntas de investigación sobre pedidos, proveedores, plazos y recepciones. | [x] | [ ] | [ ] | [ ] |
+| Definir el contrato de entrada del agente. | [x] | [ ] | [ ] | [ ] |
+| Definir el esquema JSON de salida y sus evidencias. | [x] | [ ] | [ ] | [ ] |
+| Implementar la invocación del modelo LLM. | [ ] | [ ] | [ ] | [ ] |
+| Implementar la consulta de herramientas MCP. | [ ] | [ ] | [ ] | [ ] |
+| Validar el resultado contra el esquema de salida. | [ ] | [ ] | [ ] | [ ] |
+| Probar el agente con consultas conocidas y resultados esperados. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Diseñar e implementar InventoryAgent. | [x] | [ ] | [ ] | [ ] |
+| Definir el objetivo y los límites funcionales de InventoryAgent. | [x] | [ ] | [ ] | [ ] |
+| Identificar las entidades de inventario que debe consultar. | [x] | [ ] | [ ] | [ ] |
+| Seleccionar las herramientas MCP permitidas para el agente. | [x] | [ ] | [ ] | [ ] |
+| Definir el análisis de stock físico, disponible, reservado y previsto. | [x] | [ ] | [ ] | [ ] |
+| Definir el análisis de ubicaciones, movimientos, lotes y caducidades. | [x] | [ ] | [ ] | [ ] |
+| Definir el contrato de entrada y el esquema JSON de salida. | [x] | [ ] | [ ] | [ ] |
+| Implementar la invocación del modelo LLM. | [ ] | [ ] | [ ] | [ ] |
+| Implementar la consulta de herramientas MCP. | [ ] | [ ] | [ ] | [ ] |
+| Validar el resultado y la procedencia de las evidencias. | [ ] | [ ] | [ ] | [ ] |
+| Probar el agente con consultas conocidas y resultados esperados. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Diseñar e implementar ManufacturingAgent. | [x] | [ ] | [ ] | [ ] |
+| Definir el objetivo y los límites funcionales de ManufacturingAgent. | [x] | [ ] | [ ] | [ ] |
+| Identificar las entidades de fabricación que debe consultar. | [x] | [ ] | [ ] | [ ] |
+| Seleccionar las herramientas MCP permitidas para el agente. | [x] | [ ] | [ ] | [ ] |
+| Definir el análisis de listas de materiales y necesidades de componentes. | [x] | [ ] | [ ] | [ ] |
+| Definir el análisis de órdenes de fabricación, estados y fechas. | [x] | [ ] | [ ] | [ ] |
+| Definir cómo relacionar faltantes de componentes con órdenes afectadas. | [x] | [ ] | [ ] | [ ] |
+| Definir el contrato de entrada y el esquema JSON de salida. | [x] | [ ] | [ ] | [ ] |
+| Implementar la invocación del modelo LLM. | [ ] | [ ] | [ ] | [ ] |
+| Implementar la consulta de herramientas MCP. | [ ] | [ ] | [ ] | [ ] |
+| Validar el resultado y probarlo con datos de referencia. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Diseñar e implementar SalesAgent. | [x] | [ ] | [ ] | [ ] |
+| Definir el objetivo y los límites funcionales de SalesAgent. | [x] | [ ] | [ ] | [ ] |
+| Identificar las entidades de Ventas que debe consultar. | [x] | [ ] | [ ] | [ ] |
+| Seleccionar las herramientas MCP permitidas para el agente. | [x] | [ ] | [ ] | [ ] |
+| Definir el análisis de pedidos, líneas, cantidades y fechas comprometidas. | [x] | [ ] | [ ] | [ ] |
+| Definir cómo relacionar las restricciones de suministro con los compromisos comerciales. | [x] | [ ] | [ ] | [ ] |
+| Definir el contrato de entrada y el esquema JSON de salida. | [x] | [ ] | [ ] | [ ] |
+| Implementar la invocación del modelo LLM. | [ ] | [ ] | [ ] | [ ] |
+| Implementar la consulta de herramientas MCP. | [ ] | [ ] | [ ] | [ ] |
+| Validar el resultado y probarlo con datos de referencia. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Concretar los modelos por agente, el versionado y las pruebas de prompts, los contratos JSON de salida y el tratamiento de contradicciones entre agentes o consultas. | [ ] | [ ] | [ ] | [ ] |
 | Definir el objeto consolidado `IncidentAnalysis` como resultado de la investigación. | [x] | [ ] | [ ] | [ ] |
+| Definir los metadatos e identificadores de la investigación. | [x] | [ ] | [ ] | [ ] |
+| Definir el resumen de la incidencia y su clasificación. | [x] | [ ] | [ ] | [ ] |
+| Definir la estructura de resultados por agente y dominio funcional. | [x] | [ ] | [ ] | [ ] |
+| Definir la estructura común de evidencias y su procedencia. | [x] | [ ] | [ ] | [ ] |
+| Definir hechos verificados, inferencias y estimaciones como tipos diferenciados. | [x] | [ ] | [ ] | [ ] |
+| Definir conclusiones, impactos y propuestas de actuación. | [x] | [ ] | [ ] | [ ] |
+| Definir referencias a consultas, registros Odoo y trazas. | [x] | [ ] | [ ] | [ ] |
+| Definir estados, timestamps y versión del análisis. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el esquema de `IncidentAnalysis`, sus bloques, relaciones y ciclo de vida. | [ ] | [ ] | [ ] | [ ] |
 | Definir el Agent Harness para gestionar contexto, ciclo de vida de agentes, interacciones LLM/tools, permisos, límites y condiciones de parada. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Implementar el Agent Harness. | [ ] | [ ] | [ ] | [ ] |
@@ -248,6 +438,12 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Validar la compatibilidad de las versiones de Python, FastAPI, LangGraph y SDK MCP; fijar las versiones de las dependencias y generar el lockfile reproducible del proyecto. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Decidir si la inferencia se consumirá mediante APIs gestionadas o endpoints dedicados y si se necesita LiteLLM u otra capa de gateway desde la primera iteración. | [ ] | [ ] | [ ] | [ ] |
 | Definir el estado compartido de la investigación y la información que contiene. | [x] | [ ] | [ ] | [ ] |
+| Enumerar los campos obligatorios del estado inicial. | [x] | [ ] | [ ] | [ ] |
+| Definir los campos de clasificación y contexto de la incidencia. | [x] | [ ] | [ ] | [ ] |
+| Definir los campos de resultados parciales de cada agente. | [x] | [ ] | [ ] | [ ] |
+| Definir los campos de errores, reintentos y estado de ejecución. | [x] | [ ] | [ ] | [ ] |
+| Definir cómo se agregan resultados sin comunicación directa entre agentes. | [x] | [ ] | [ ] | [ ] |
+| Definir qué datos deben persistirse para reanudar la ejecución. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el esquema técnico del estado de LangGraph, sus campos, estructura, transiciones y datos necesarios para reanudar una investigación. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Decidir el mecanismo de persistencia y recuperación del estado, incluidos los posibles checkpoints de LangGraph. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Diseñar la base independiente `agentic_db` para persistir `IncidentAnalysis`. | [ ] | [ ] | [ ] | [ ] |
@@ -261,6 +457,13 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Tarea / resultado | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF |
 |---|:---:|:---:|:---:|:---:|
 | Seleccionar OpenTelemetry como tecnología de observabilidad. | [x] | [ ] | [ ] | [ ] |
+| Identificar los componentes que generarán telemetría. | [x] | [ ] | [ ] | [ ] |
+| Definir una traza por investigación y la correlación entre servicios. | [x] | [ ] | [ ] | [ ] |
+| Definir spans para webhook, orquestador, agentes, MCP y llamadas a Odoo. | [x] | [ ] | [ ] | [ ] |
+| Definir spans o eventos para llamadas a modelos LLM. | [x] | [ ] | [ ] | [ ] |
+| Definir métricas de duración, tokens, llamadas, errores y reintentos. | [x] | [ ] | [ ] | [ ] |
+| Definir logs operativos correlacionados con el identificador de investigación. | [x] | [ ] | [ ] | [ ] |
+| Definir el filtrado de secretos, prompts sensibles y datos personales. | [ ] | [ ] | [ ] | [ ] |
 | Definir la instrumentación prevista del webhook, orquestador, agentes, MCP, API Odoo e interacciones LLM. | [x] | [ ] | [ ] | [ ] |
 | Definir trazas, métricas, logs e identificador de correlación por investigación. | [x] | [ ] | [ ] | [ ] |
 | Concretar atributos, eventos, propagación de contexto, retención y filtrado de información sensible. | [ ] | [ ] | [ ] | [ ] |
@@ -278,6 +481,14 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Implementar y validar la instrumentación OpenTelemetry. | [ ] | [ ] | [ ] | [ ] |
 | Definir Streamlit como interfaz de la POC. | [x] | [ ] | [ ] | [ ] |
 | Diseñar la presentación del estado de investigación, evidencias, consultas, conclusiones y propuestas. | [x] | [ ] | [ ] | [ ] |
+| Definir la vista general de investigaciones. | [x] | [ ] | [ ] | [ ] |
+| Definir la vista de detalle de una investigación. | [x] | [ ] | [ ] | [ ] |
+| Definir la presentación del estado y progreso de ejecución. | [x] | [ ] | [ ] | [ ] |
+| Definir la presentación de resultados por agente y dominio funcional. | [x] | [ ] | [ ] | [ ] |
+| Definir el detalle de evidencias y su procedencia. | [x] | [ ] | [ ] | [ ] |
+| Definir la presentación de conclusiones y propuestas. | [x] | [ ] | [ ] | [ ] |
+| Definir la presentación diferenciada de resultados del juez y del optimizador. | [x] | [ ] | [ ] | [ ] |
+| Definir estados vacíos, errores y resultados parciales. | [ ] | [ ] | [ ] | [ ] |
 | Diseñar la presentación diferenciada del análisis del orquestador, del LLM-as-a-Judge y del optimizador. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar el alcance funcional de Streamlit: vistas, navegación, detalle de evidencias, estado de ejecución y presentación de resultados parciales y finales. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Definir e implementar el registro de la decisión humana sobre las propuestas (aceptar, rechazar, modificar o aplazar), incluyendo responsable, fecha y justificación. | [ ] | [ ] | [ ] | [ ] |
@@ -296,6 +507,16 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Definir la evaluación técnica del comportamiento del sistema: selección de agentes, herramientas, consultas, errores, reintentos y coordinación. | [x] | [ ] | [ ] | [ ] |
 | Definir el análisis de latencia, duración, llamadas y recursos como información complementaria, sin recuperar los KPI descartados. | [x] | [ ] | [ ] | [ ] |
 | Diseñar el LLM-as-a-Judge como evaluador independiente del objeto `IncidentAnalysis`. | [x] | [ ] | [ ] | [ ] |
+| Definir el contrato de entrada del juez. | [x] | [ ] | [ ] | [ ] |
+| Definir la rúbrica y las instrucciones de evaluación. | [x] | [ ] | [ ] | [ ] |
+| Definir la escala de 0 a 2 para cada dimensión. | [x] | [ ] | [ ] | [ ] |
+| Definir los criterios de relevancia. | [x] | [ ] | [ ] | [ ] |
+| Definir los criterios de completitud semántica. | [x] | [ ] | [ ] | [ ] |
+| Definir los criterios de coherencia. | [x] | [ ] | [ ] | [ ] |
+| Definir los criterios de calidad de conclusiones. | [x] | [ ] | [ ] | [ ] |
+| Definir los criterios de fundamentación. | [x] | [ ] | [ ] | [ ] |
+| Definir el formato estructurado de salida y las justificaciones. | [x] | [ ] | [ ] | [ ] |
+| Definir cómo señalar omisiones, contradicciones y afirmaciones sin evidencia. | [x] | [ ] | [ ] | [ ] |
 | Definir las cinco dimensiones del juez: relevancia, completitud semántica, coherencia, calidad de conclusiones y fundamentación. | [x] | [ ] | [ ] | [ ] |
 | Definir la rúbrica inicial de 0 a 2 puntos por dimensión, máximo 10 y sin ponderaciones diferenciadas. | [x] | [ ] | [ ] | [ ] |
 | Definir la salida del juez con puntuaciones, justificaciones, omisiones, contradicciones y afirmaciones insuficientemente fundamentadas. | [x] | [ ] | [ ] | [ ] |
@@ -303,6 +524,18 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | 🟠 Determinar el número de ejecuciones por escenario y el procedimiento de revisión humana para analizar la estabilidad y el acuerdo con las evaluaciones del juez. | [ ] | [ ] | [ ] | [ ] |
 | 🟠 Seleccionar y concretar la tecnología del LLM-as-a-Judge y del optimizador matemático, incluidos modelo, proveedor o solver/biblioteca, interfaces y formatos de intercambio. | [ ] | [ ] | [ ] | [ ] |
 | Diseñar el optimizador matemático como evaluador externo e independiente de las propuestas del orquestador. | [x] | [ ] | [ ] | [ ] |
+| Definir las variables de decisión. | [x] | [ ] | [ ] | [ ] |
+| Definir los parámetros de entrada procedentes de Odoo y del escenario. | [x] | [ ] | [ ] | [ ] |
+| Definir las restricciones de balance de inventario. | [x] | [ ] | [ ] | [ ] |
+| Definir las restricciones de recepción y disponibilidad temporal de salmón. | [x] | [ ] | [ ] | [ ] |
+| Definir las restricciones de consumo derivadas de las BoM. | [x] | [ ] | [ ] | [ ] |
+| Definir las restricciones de capacidad y calendario de fabricación. | [x] | [ ] | [ ] | [ ] |
+| Definir las restricciones de pedidos, cantidades y fechas comprometidas. | [x] | [ ] | [ ] | [ ] |
+| Definir el primer objetivo lexicográfico: minimizar incumplimientos/retrasos comerciales. | [x] | [ ] | [ ] | [ ] |
+| Definir el segundo objetivo lexicográfico: minimizar costes adicionales. | [x] | [ ] | [ ] | [ ] |
+| Definir el tercer objetivo lexicográfico: minimizar desviaciones de fabricación. | [x] | [ ] | [ ] | [ ] |
+| Definir el tratamiento de propuestas no formalizables como no evaluables. | [x] | [ ] | [ ] | [ ] |
+| Definir el formato de salida, estado de resolución y explicación de restricciones. | [x] | [ ] | [ ] | [ ] |
 | Definir el enfoque de optimización jerárquica/lexicográfica, sin reducir prioridades a una suma ponderada única. | [x] | [ ] | [ ] | [ ] |
 | Definir objetivos operativos iniciales: minimizar incumplimientos/retrasos comerciales, costes adicionales y desviaciones de fabricación, por orden de prioridad. | [x] | [ ] | [ ] | [ ] |
 | Identificar las restricciones previstas: balance de stock, recepciones, consumo de fabricación, BoM, capacidad, pedidos y fechas. | [x] | [ ] | [ ] | [ ] |
@@ -328,25 +561,22 @@ Las columnas distinguen el grado de definición del trabajo y su realización ef
 | Identificar riesgos de prompt injection, uso indebido de herramientas, exposición de información y propagación de errores. | [x] | [ ] | [ ] | [ ] |
 | Utilizar NIST AI RMF y OWASP como referencias de buenas prácticas, no como normativa obligatoria. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Concretar controles de seguridad, privacidad, retención y tratamiento de información en la implementación. | [ ] | [ ] | [ ] | [ ] |
+| Definir la identidad técnica utilizada para acceder a Odoo. | [ ] | [ ] | [ ] | [ ] |
+| Aplicar el principio de mínimo privilegio a los permisos del usuario técnico. | [ ] | [ ] | [ ] | [ ] |
+| Restringir las herramientas MCP a operaciones de lectura. | [ ] | [ ] | [ ] | [ ] |
+| Validar autorización por agente en el servidor MCP. | [ ] | [ ] | [ ] | [ ] |
+| Validar y limitar parámetros de las herramientas. | [ ] | [ ] | [ ] | [ ] |
+| Definir límites de tamaño y volumen de resultados. | [ ] | [ ] | [ ] | [ ] |
+| Definir timeouts, límites de iteración y reintentos. | [ ] | [ ] | [ ] | [ ] |
+| Definir controles frente a prompt injection en datos recuperados de Odoo. | [ ] | [ ] | [ ] | [ ] |
+| Evitar que instrucciones presentes en registros externos se interpreten como instrucciones del sistema. | [ ] | [ ] | [ ] | [ ] |
+| Excluir secretos, credenciales y datos innecesarios de logs y trazas. | [ ] | [ ] | [ ] | [ ] |
+| Definir política de retención y eliminación de datos de investigación. | [ ] | [ ] | [ ] | [ ] |
+| Verificar que no se almacena Chain of Thought. | [x] | [ ] | [ ] | [ ] |
+| Verificar que la POC no ejecuta escrituras ni transacciones en Odoo. | [x] | [ ] | [ ] | [ ] |
 | 🟠 Verificar la aplicación de los requisitos éticos, legales y de seguridad en el sistema implementado. | [ ] | [ ] | [ ] | [ ] |
 
-### 11. Documentación, repositorio y planificación
-
-| Tarea / resultado | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF |
-|---|:---:|:---:|:---:|:---:|
-| Organizar el repositorio y la documentación técnica del proyecto en GitHub/Obsidian. | [x] | [x] | [ ] | [ ] |
-| Mantener separada la documentación del TFG del entorno de ejecución. | [x] | [x] | [ ] | [ ] |
-| Crear y mantener documentación de entorno, módulos, API, inventario de esquema, arquitectura, escenario, integración y evaluación. | [x] | [x] | [ ] | [ ] |
-| Crear el documento [[Plataformas para desplegar y consumir modelos LLM]], con panorama de mercado, comparativa de proveedores y criterios de selección. | [x] | [x] | [ ] | [ ] |
-| Ampliar el documento [[Observabilidad del sistema agentic]] con métricas operativas de inferencia y límites de OpenTelemetry. | [x] | [x] | [ ] | [ ] |
-| Definir las ocho fases generales de ejecución del proyecto. | [x] | [ ] | [ ] | [ ] |
-| 🟠 Completar fechas, duración y secuencia temporal del cronograma Gantt. | [ ] | [ ] | [ ] | [ ] |
-| 🟠 Asignar fechas objetivo y criterios de cierre a los hitos. | [ ] | [ ] | [ ] | [ ] |
-| 🟠 Revisar y actualizar el estado de tareas, hitos y dependencias durante el desarrollo. | [ ] | [ ] | [ ] | [ ] |
-| 🟠 Completar la documentación técnica conforme se implementen y validen los componentes. | [ ] | [ ] | [ ] | [ ] |
-| 🟠 Finalizar la memoria, anexos y preparación de la entrega académica. | [ ] | [ ] | [ ] | [ ] |
-
-### 12. Próximas prioridades de ejecución
+### 11. Próximas prioridades de ejecución
 
 1. Seleccionar las plataformas y modelos candidatos y diseñar el benchmark homogéneo de inferencia.
 2. Concretar cómo se medirán coste total, latencia, disponibilidad, cuotas, SLA y esfuerzo operativo; completar la evaluación documental de privacidad.
