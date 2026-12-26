@@ -11,42 +11,34 @@ tags:
 
 # Hitos y entregables
 
-Los hitos representan resultados verificables y se organizan en dos etapas: el diseño del TFG en la asignatura actual y la ejecución del proyecto en la asignatura del semestre siguiente.
+El proyecto tiene continuidad desde el **27/09/2026** hasta el **11/06/2027**. Las actividades de diseño realizadas en la asignatura actual enlazan directamente con la ejecución del TFG; no se considera que exista un periodo de interrupción entre ambas asignaturas.
 
-La información facilitada por el tutor establece que el trabajo de la asignatura actual se centra en diseñar el TFG. Por tanto, los documentos, análisis, prototipos y comprobaciones realizados ahora constituyen la base de diseño y viabilidad, pero no obligan a incluir todos sus apartados en la memoria final ni condicionan los entregables de la asignatura de realización. La memoria definitiva se adaptará a la plantilla, al alcance acordado con el director y a los resultados reales.
+Las fechas de los hitos son estimadas. Las fechas de trabajo ya realizado se han contrastado con el diario y el historial de GitHub; las fechas futuras son una propuesta de planificación pendiente de contrastar con el director y con el calendario oficial de las PEC.
 
-## Hitos de diseño — asignatura actual
+## Hitos y entregables del proyecto
 
-| Hito | Resultado esperado | Entregables / evidencias | Estado |
-|---|---|---|---|
-| D1. Problema y alcance definidos | Problema, objetivos, delimitaciones y enfoque del TFG establecidos. | Propuesta de TFG; definición del problema; objetivos; alcance y justificación. | En desarrollo / revisar al cierre |
-| D2. Fundamento y metodología definidos | Marco conceptual, investigación documental y metodología de trabajo especificados. | Revisión documental; metodología; criterios de selección de fuentes; riesgos y recursos. | En desarrollo |
-| D3. Diseño funcional y escenario especificados | Proceso de investigación, actores, requisitos y escenario experimental descritos. | Análisis Funcional; casos de uso; cinco niveles de complejidad; especificación de datos y referencias esperadas. | Diseño avanzado / cuestiones abiertas |
-| D4. Diseño técnico y arquitectura especificados | Componentes, responsabilidades, interfaces y decisiones tecnológicas principales documentados. | Análisis Técnico; arquitectura; diseño de Odoo JSON-2/MCP, LangGraph, agentes, estado, evaluadores, seguridad y observabilidad. | Diseño avanzado / cuestiones abiertas |
-| D5. Viabilidad técnica preliminar contrastada | Se han realizado comprobaciones acotadas que informan el diseño, sin equivaler a la ejecución completa del TFG. | Entorno Odoo de prueba; consulta JSON-2 comprobada; inventario técnico inicial de modelos y campos; evidencias y registro de decisiones. | Parcialmente realizado |
-| D6. Plan de ejecución preparado | Dependencias, hitos, entregables y fases de ejecución futura identificados. | Lista de tareas; Dependencias entre tareas; Hitos y entregables; Cronograma de ejecución. | En revisión |
-
-## Hitos de ejecución — asignatura de TFG
-
-| Hito | PEC | Resultado esperado | Entregables asociados |
-|---|---|---|---|
-| E1. Definición y plan de trabajo cerrados | PEC1 | Objetivos, alcance, metodología y planificación de ejecución revisados y acordados con el director. | Definición y plan de trabajo; planificación, hitos y criterios de seguimiento actualizados. |
-| E2. Desarrollo, fase 1 completado | PEC2 | Primera fase de desarrollo realizada conforme al plan aprobado. | Entrega de seguimiento de la PEC2 y evidencias de los componentes o avances solicitados en su enunciado. |
-| E3. Desarrollo, fase 2 completado | PEC3 | Segunda fase de desarrollo e integración realizada, con pruebas y resultados intermedios según el plan. | Entrega de seguimiento de la PEC3 y evidencias de implementación, integración y pruebas solicitadas. |
-| E4. Memoria y presentación cerradas | PEC4 | Memoria final y presentación consolidadas a partir del trabajo realmente realizado. | Memoria del TFG, anexos necesarios y presentación. |
-| E5. Defensa pública realizada | PEC5 | Trabajo presentado y defendido públicamente. | Defensa pública; vídeo grabado cuando así lo establezca la modalidad de la asignatura. |
-
-La distribución concreta de funcionalidades y componentes entre PEC2 y PEC3 se determinará en la PEC1 y se ajustará a los enunciados de ambas entregas.
+| Hito | Resultado esperado | Entregables / evidencias | Inicio estimado | Fin estimado | Estado |
+|---|---|---|---:|---:|---|
+| H1. Problema, objetivos y alcance | Problema, motivación, objetivos, delimitaciones y enfoque establecidos. | Propuesta de TFG; definición del problema; objetivos; alcance y justificación. | 27/09/2026 | 26/12/2026 | Primera versión elaborada; revisión y concreción pendientes |
+| H2. Fundamento y metodología | Investigación documental, marco conceptual y metodología especificados. | Revisión documental; metodología; criterios de selección de fuentes; riesgos y recursos. | 27/09/2026 | 31/03/2027 | En desarrollo continuo |
+| H3. Análisis funcional y escenario | Proceso de investigación, requisitos, escenario y referencias esperadas definidos. | Análisis Funcional; casos de uso; cinco niveles de complejidad; especificación y validación de datos. | 30/10/2026 | 15/02/2027 | Diseño avanzado; preparación de datos pendiente |
+| H4. Análisis técnico y arquitectura | Componentes, responsabilidades, interfaces y decisiones tecnológicas principales documentados. | Análisis Técnico; arquitectura; diseño Odoo JSON-2/MCP, LangGraph, agentes, estado, evaluadores, seguridad y observabilidad. | 30/10/2026 | 28/02/2027 | Diseño avanzado; cierre de contratos e implementación pendientes |
+| H5. Viabilidad técnica preliminar | Comprobaciones iniciales de infraestructura, API e inventario técnico realizadas. | Entorno Odoo; consulta JSON-2; conexión DBeaver; inventario de modelos y campos; scripts y exportaciones. | 27/09/2026 | 23/11/2026 | Realizado en primera versión; auditoría y verificaciones complementarias pendientes |
+| H6. Definición y plan de trabajo (PEC1) | Alcance, objetivos, metodología, dependencias, riesgos y calendario de ejecución revisados con el director. | Entrega PEC1; plan de trabajo y planificación actualizados. | 27/12/2026 | 17/01/2027 | Pendiente |
+| H7. Desarrollo del trabajo — fase 1 (PEC2) | Primera fase del desarrollo ejecutada conforme al plan aprobado. | Entrega de seguimiento PEC2 y evidencias solicitadas en su enunciado. | 18/01/2027 | 07/03/2027 | Pendiente |
+| H8. Desarrollo del trabajo — fase 2 (PEC3) | Desarrollo e integración completados según el alcance acordado; pruebas y resultados intermedios disponibles. | Entrega de seguimiento PEC3 y evidencias solicitadas en su enunciado. | 08/03/2027 | 18/04/2027 | Pendiente |
+| H9. Cierre de memoria y presentación (PEC4) | Memoria y presentación consolidadas a partir del trabajo realmente realizado. | Memoria del TFG, anexos necesarios y presentación. | 19/04/2027 | 30/05/2027 | Pendiente |
+| H10. Defensa pública (PEC5) | Trabajo presentado y defendido públicamente. | Entrega final y defensa pública; vídeo grabado según la modalidad de la asignatura. | 31/05/2027 | 11/06/2027 | Pendiente |
 
 ## Criterios para considerar completados los hitos
 
 - Cada hito debe contar con evidencias verificables y coherentes con su resultado esperado.
-- En la fase de diseño se distinguirán las decisiones documentadas de las comprobaciones preliminares y de las cuestiones todavía abiertas.
-- En la fase de ejecución se distinguirán los componentes diseñados, implementados, probados y validados. No se presentará como resultado implementado aquello que solo esté especificado.
+- Se distinguirán las decisiones documentadas, las comprobaciones preliminares, los componentes implementados y los resultados efectivamente validados.
 - La memoria final incluirá únicamente las secciones y el nivel de detalle pertinentes para el trabajo efectivamente desarrollado, respetando la plantilla y las indicaciones del director.
 - El código y los artefactos técnicos se mantendrán principalmente en el repositorio; en la memoria se describirán los métodos, recursos, arquitectura, análisis y resultados. Se incorporarán fragmentos de código solo si aportan valor explicativo.
-- La memoria tendrá en cuenta el límite comunicado de 90 páginas, sin contar anexos. La presentación seguirá la recomendación de unas 20 diapositivas y la defensa en vídeo no superará los 20 minutos, de acuerdo con las instrucciones facilitadas por el tutor.
+- La memoria tendrá en cuenta el límite comunicado de 90 páginas, sin contar anexos. La presentación seguirá la recomendación de unas 20 diapositivas y la defensa en vídeo no superará los 20 minutos, de acuerdo con las indicaciones del tutor.
+- La distribución de actividades entre PEC2 y PEC3 se concretará en PEC1 y se ajustará a los enunciados de las entregas.
 
 ## Seguimiento
 
-Las fechas, el estado real y las evidencias de cada hito se actualizarán durante la ejecución y se mantendrán coordinados con [[Cronograma de ejecución (Gantt)]] y [[Dependencias entre tareas]]. Los entregables concretos prevalecerán sobre esta planificación inicial cuando la guía docente o el director indiquen ajustes.
+Las fechas, el estado real y las evidencias de cada hito se actualizarán durante el desarrollo y se mantendrán coordinados con [[Cronograma de ejecución (Gantt)]], [[Dependencias entre tareas]] y [[Lista de tareas]]. Las fechas estimadas no sustituyen el calendario oficial de la asignatura.
