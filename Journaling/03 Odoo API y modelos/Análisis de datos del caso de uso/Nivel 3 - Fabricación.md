@@ -12,7 +12,9 @@ tags:
 
 ## Situación del escenario
 
-La disponibilidad insuficiente de salmón afecta a una o varias órdenes de fabricación que necesitan ese producto como componente. La investigación debe determinar qué producción puede iniciarse o completarse con las existencias disponibles y qué órdenes quedan en riesgo.
+### Nivel 3. Incidencia con impacto en Fabricación
+
+**Situación:** la disponibilidad insuficiente de salmón afecta a una o varias órdenes de fabricación que necesitan ese producto como componente. La investigación debe determinar qué producción puede iniciarse o completarse con las existencias disponibles y qué órdenes quedan en riesgo.
 
 ## Objetivo del nivel
 
@@ -26,27 +28,27 @@ Este nivel es acumulativo: conserva los datos y las relaciones de los niveles an
 
 ## Información que debe recuperar
 
-Productos terminados; componentes y cantidades requeridas por BoM; órdenes de fabricación; cantidades planificadas, producidas, consumidas y pendientes; estados y fechas planificadas; disponibilidad de cada componente y lotes asignados o consumidos.
+toda la información anterior, además de listas de materiales (BoM), órdenes de fabricación, cantidades de componentes requeridas, cantidades consumidas y pendientes, fechas planificadas y estado de las órdenes.
 
 ## Módulos y procesos que debe investigar
 
-Compras, Inventario y Fabricación (purchase, stock, mrp). Investigar aprovisionamiento de componentes, disponibilidad para producción, BoM, órdenes de fabricación y movimientos de consumo.
+Compras, Inventario y Fabricación, incluyendo aprovisionamiento de componentes, disponibilidad para producción y planificación de órdenes de fabricación.
 
 ## Relaciones que debe identificar
 
-Relación entre el stock disponible de salmón, las cantidades requeridas por las BoM y las órdenes de fabricación de ambos formatos. Verificar los movimientos de consumo y los vínculos efectivos entre componentes y órdenes.
+relación entre el stock disponible de salmón, las cantidades requeridas por las BoM y las órdenes de fabricación de los dos formatos de bandeja.
 
 ## Evidencias que debe obtener
 
-Toda la evidencia de los niveles anteriores, más BoM y líneas de componentes, órdenes TFG-MO-001 y TFG-MO-002, necesidades de salmón, cantidades disponibles y movimientos de consumo. Identificar qué cantidades de producción pueden mantenerse y cuáles quedan comprometidas.
+órdenes de fabricación afectadas, necesidades de salmón, disponibilidad utilizable, movimientos de consumo y fechas de producción que podrían verse comprometidas.
 
 ## Conclusión o propuesta aceptable
 
-Identificar las órdenes de fabricación en riesgo, cuantificar el impacto y explicar qué parte de la producción puede mantenerse. Puede proponer reprogramar o priorizar órdenes, siempre que la propuesta se apoye en cantidades, estados y fechas disponibles.
+identificar qué órdenes de fabricación están en riesgo, cuantificar el impacto y explicar qué parte de la producción puede mantenerse. Puede proponer reprogramar o priorizar órdenes, siempre que la propuesta se apoye en las cantidades y fechas disponibles.
 
 ## Objetivo de evaluación
 
-Comprobar que el sistema reconstruye las dependencias entre aprovisionamiento, inventario y fabricación y calcula las consecuencias de la restricción de un componente sobre las órdenes de producción.
+comprobar que el sistema reconstruye las dependencias entre aprovisionamiento, inventario y fabricación.
 
 ## Datos y referencias del escenario
 
