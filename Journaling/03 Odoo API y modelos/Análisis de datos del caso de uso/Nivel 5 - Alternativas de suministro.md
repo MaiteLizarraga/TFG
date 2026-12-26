@@ -12,7 +12,9 @@ tags:
 
 ## Situación del escenario
 
-La reducción de disponibilidad compromete la cobertura de las necesidades de fabricación y afecta a varios pedidos de clientes. Además, el ERP contiene una alternativa de aprovisionamiento mediante un segundo proveedor, que debe investigarse y compararse con la situación actual. Esta alternativa solo se incorpora en este nivel.
+### Nivel 5. Incidencia transversal con alternativas y dependencias múltiples
+
+**Situación:** la reducción de disponibilidad compromete la cobertura de las necesidades de fabricación y afecta a varios pedidos de clientes. El ERP contiene una alternativa de aprovisionamiento mediante un segundo proveedor, que debe investigarse y compararse con la situación actual. Esta alternativa solo se incorpora en este nivel.
 
 ## Objetivo del nivel
 
@@ -26,27 +28,27 @@ Este nivel es acumulativo: conserva los datos y las relaciones de los niveles an
 
 ## Información que debe recuperar
 
-Proveedor alternativo; producto y cantidad ofertada; precio; plazo de suministro; condiciones; estado del documento; fechas posibles de disponibilidad; efecto potencial sobre el déficit, la planificación de fabricación y los pedidos de clientes.
+toda la información anterior, además de la oferta o pedido alternativo del segundo proveedor, sus cantidades y condiciones de suministro, y la información necesaria para valorar su efecto sobre la planificación.
 
 ## Módulos y procesos que debe investigar
 
-Los cuatro módulos: Compras, Inventario, Fabricación y Ventas. Ampliar la investigación a las relaciones entre proveedores, aprovisionamiento, disponibilidad global, producción, planificación y compromisos comerciales.
+los cuatro módulos, ampliando la investigación a las relaciones entre proveedores, aprovisionamiento, disponibilidad global, fabricación, planificación y compromisos comerciales.
 
 ## Relaciones que debe identificar
 
-Dependencias entre proveedor principal y alternativo; cantidades de salmón disponibles, reservadas u ofrecidas; documento alternativo y su estado; órdenes de fabricación afectadas; pedidos de venta y fechas comprometidas.
+dependencias entre el proveedor principal y el alternativo, cantidades de salmón disponibles o pendientes, órdenes de fabricación afectadas y pedidos de venta y fechas comprometidas.
 
 ## Evidencias que debe obtener
 
-Toda la evidencia de los niveles anteriores, más el registro del proveedor alternativo, la oferta o propuesta TFG-PO-002, cantidad, precio, plazo y condiciones documentadas. Distinguir claramente datos confirmados, condiciones pendientes y supuestos.
+reducción de disponibilidad, déficit de materia prima, órdenes de fabricación y pedidos de venta afectados, y datos documentados de la alternativa de aprovisionamiento.
 
 ## Conclusión o propuesta aceptable
 
-Presentar y comparar alternativas fundamentadas en los datos de Odoo, explicando sus consecuencias sobre inventario, producción y compromisos comerciales. Identificar las condiciones pendientes de confirmar. Una oferta no equivale a un pedido confirmado ni a stock disponible; la decisión y cualquier operación posterior requieren revisión y aprobación humana.
+presentar y comparar alternativas fundamentadas en los datos de Odoo, explicando sus consecuencias sobre inventario, producción y compromisos comerciales. Debe identificar las condiciones pendientes de confirmar y no asumir que una oferta alternativa equivale a un suministro aprobado o confirmado.
 
 ## Objetivo de evaluación
 
-Comprobar que el sistema investiga dependencias múltiples, recupera una alternativa ya modelada en el ERP y compara sus posibles consecuencias sin inventar datos ni tomar la decisión final.
+comprobar que el sistema investiga dependencias múltiples, recupera una alternativa ya modelada en el ERP y compara sus posibles consecuencias sin tomar la decisión final.
 
 ## Datos y referencias del escenario
 
