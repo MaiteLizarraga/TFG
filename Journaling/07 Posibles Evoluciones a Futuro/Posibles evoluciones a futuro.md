@@ -195,6 +195,60 @@ El loop agéntico se plantea como una alternativa que podría estudiarse cuando 
 
 En cualquier caso, se mantendrían las restricciones arquitectónicas del proyecto: acceso a Odoo mediante API JSON-2 y MCP, herramientas de solo lectura en el alcance previsto, evaluación externa de los resultados y supervisión humana antes de cualquier decisión con impacto operativo.
 
+
+## 4. Gestión de ejecuciones concurrentes mediante una cola de trabajos
+
+### Objetivo
+
+Incorporar una capa de gestión asíncrona de trabajos entre la recepción de los eventos de Odoo y el inicio de las investigaciones con LangGraph. Esta ampliación permitiría absorber picos de triggers simultáneos, distribuir las investigaciones entre varios workers y controlar la carga de ejecución sin tener que procesar todos los incidentes inmediatamente ni de forma secuencial.
+
+La cola no formaría parte de la POC inicial. Se plantea como una evolución para un escenario en el que el sistema deba atender un volumen mayor de incidentes y mantener un comportamiento estable ante llegadas concurrentes.
+
+### Funcionamiento propuesto
+
+Cuando Odoo genere un trigger, el webhook registraría el evento como un trabajo pendiente en la cola. Uno de los workers disponibles lo recogería e iniciaría una ejecución independiente de LangGraph para ese incidente.
+
+El flujo sería el siguiente:
+
+1. Recibir el trigger de Odoo y validar el evento.
+2. Registrar el trabajo en una cola persistente, conservando el identificador del incidente y el contexto necesario para iniciar la investigación.
+3. Distribuir los trabajos pendientes entre los workers disponibles, aplicando límites de concurrencia.
+4. Iniciar una ejecución independiente de LangGraph por cada incidente, con su propio estado y ciclo de investigación.
+5. Gestionar los resultados, errores y reintentos, registrando el estado de cada trabajo.
+
+La cola permitiría desacoplar la recepción de eventos de su procesamiento. Así, el webhook podría aceptar y registrar nuevos triggers sin tener que esperar a que finalicen las investigaciones anteriores.
+
+### Concurrencia y comunicación MCP
+
+Cada ejecución de LangGraph mantendría su propio estado de investigación. Los agentes seguirían utilizando las herramientas que LangGraph les proporciona y las invocaciones continuarían pasando por el cliente MCP de LangGraph y el servidor MCP mediante Streamable HTTP.
+
+La incorporación de una cola no implica crear una conexión MCP independiente por agente ni obliga a procesar las investigaciones de forma secuencial. El servidor MCP tendría que atender las invocaciones concurrentes procedentes de las distintas ejecuciones, respetando los límites de capacidad y las políticas de acceso establecidos.
+
+Por tanto, habría que dimensionar y controlar la concurrencia en las distintas capas: número de investigaciones ejecutadas por los workers, invocaciones simultáneas al servidor MCP y carga de consultas sobre Odoo mediante JSON-2.
+
+### Controles necesarios
+
+Para que esta arquitectura fuese robusta, habría que contemplar:
+
+- **Límites de concurrencia:** establecer cuántas investigaciones pueden ejecutarse simultáneamente y cuántas peticiones pueden atender MCP y Odoo.
+- **Deduplicación de eventos:** evitar que un mismo incidente origine investigaciones duplicadas cuando Odoo o el mecanismo de webhook reenvíen un trigger.
+- **Reintentos y gestión de errores:** definir qué fallos permiten reintentar un trabajo, con qué política y cuándo debe pasar a un estado de error definitivo.
+- **Persistencia y recuperación:** conservar los trabajos pendientes y sus estados para poder recuperarlos ante una caída de los workers o del servicio.
+- **Priorización:** permitir, si el caso de uso lo requiere, ordenar los incidentes según criterios de urgencia o impacto.
+- **Trazabilidad:** relacionar el identificador del trabajo en la cola con la ejecución de LangGraph, las invocaciones MCP y el resultado de la investigación.
+
+### Impacto en latencia y escalabilidad
+
+La cola no elimina la latencia. Introduce un posible tiempo de espera mientras el trabajo permanece pendiente, pero permite absorber picos de entrada y evitar que un exceso de triggers sature directamente LangGraph, el servidor MCP u Odoo.
+
+Cuando la capacidad disponible sea suficiente, los workers podrán recoger y procesar varios trabajos en paralelo. Si la demanda supera esa capacidad, los trabajos permanecerán pendientes hasta que haya recursos disponibles. El número de workers y los límites de concurrencia deberán ajustarse en función de la carga observada y de la capacidad de los servicios posteriores.
+
+Esta separación también permitiría aumentar el número de workers sin modificar la lógica de investigación de los agentes, siempre que se mantengan las garantías necesarias sobre el estado y la ejecución de cada incidente.
+
+### Alcance y relación con la arquitectura inicial
+
+La POC mantendrá el flujo de activación actual, sin incorporar una cola de trabajos ni una infraestructura de workers distribuida. La gestión de múltiples ejecuciones concurrentes mediante una cola se considera una mejora posterior, que tendría sentido valorar si el volumen de triggers, los picos de carga o los requisitos de disponibilidad justificasen esa complejidad adicional.
+
 ## Enlaces relacionados
 
 - [[Evaluación]]
