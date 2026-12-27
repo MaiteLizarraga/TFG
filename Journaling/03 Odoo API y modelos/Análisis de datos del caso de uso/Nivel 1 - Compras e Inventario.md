@@ -413,10 +413,10 @@ La conclusión de este apartado debe basarse en los registros reales del pedido 
 
 Para seguir la entrada del suministro desde Compras hasta Inventario debemos considerar dos modelos:
 
-- `stock.picking` representa la recepción como operación de inventario. Permite consultar su referencia, tipo de operación, estado y fechas.
+- `stock.picking` representa la recepción como operación de inventario. Permite consultar su referencia, tipo de operación, estado y fechas, y contiene la relación con el pedido de compra.
 - `stock.move` representa los movimientos de producto que forman parte de esa operación. Permite identificar el salmón, las cantidades previstas y procesadas, y las ubicaciones implicadas.
 
-En este nivel nos limitaremos a la cabecera de la recepción y a sus movimientos. No necesitamos todavía bajar al detalle de las operaciones por lote o de las líneas de movimiento.
+En este nivel nos limitaremos a la cabecera de la recepción y a sus movimientos agregados. El detalle de las operaciones por lote y de las líneas de movimiento se aborda en el apartado 5.
 
 **Campos de `stock.picking`**
 
@@ -424,15 +424,17 @@ En este nivel nos limitaremos a la cabecera de la recepción y a sus movimientos
 |---|---|
 | `id` | Identificar la recepción mediante el ID interno de Odoo. |
 | `name` | Consultar la referencia de la recepción. |
+| `purchase_id` | Identificar el pedido de compra al que está vinculada la recepción. Es la relación directa que utilizaremos para localizar las recepciones de TFG-PO-001. |
 | `state` | Comprobar si la recepción está pendiente, preparada, realizada o cancelada. |
 | `scheduled_date` | Consultar la fecha planificada para la operación de recepción. |
 | `date_done` | Consultar cuándo se completó efectivamente la recepción, si ya se ha realizado. |
 | `origin` | Contrastar el documento de origen indicado en la recepción con TFG-PO-001. |
 | `partner_id` | Comprobar el proveedor asociado a la recepción, si está informado. |
 | `picking_type_id` | Identificar el tipo de operación y confirmar que se trata de una entrada al almacén. |
+| `location_id` y `location_dest_id` | Consultar las ubicaciones de origen y destino de la operación. |
 | `move_ids` | Recuperar los movimientos incluidos en la recepción. |
 
-Los campos `name`, `state`, `scheduled_date` y `date_done` permiten caracterizar la recepción y distinguir su planificación de su ejecución efectiva. `picking_type_id` permite comprobar que estamos consultando una operación de entrada. `origin` y `partner_id` sirven como datos de contraste, pero no sustituyen la relación con el pedido y sus líneas.
+Los campos `name`, `state`, `scheduled_date` y `date_done` permiten caracterizar la recepción y distinguir su planificación de su ejecución efectiva. La relación `purchase_id` permite enlazarla directamente con el pedido. `partner_id`, `origin` y `picking_type_id` sirven como datos de contraste y clasificación; no sustituyen ese vínculo.
 
 **Campos de `stock.move`**
 
@@ -446,37 +448,41 @@ Los campos `name`, `state`, `scheduled_date` y `date_done` permiten caracterizar
 | `state` | Comprobar el estado del movimiento. |
 | `picking_id` | Recuperar la recepción a la que pertenece el movimiento. |
 | `purchase_line_id` | Comprobar si el movimiento está vinculado directamente a la línea de compra de TFG-PO-001. |
-| `location_id` | Identificar la ubicación de origen del movimiento. |
-| `location_dest_id` | Identificar la ubicación de destino y comprobar que el movimiento entra en la ubicación de almacén prevista. |
+| `location_id` y `location_dest_id` | Identificar las ubicaciones de origen y destino y comprobar que el movimiento corresponde a una entrada. |
 
-Para este nivel, `product_id`, `product_uom_qty`, `quantity`, `product_uom` y `state` son los datos necesarios para identificar el movimiento del salmón y conocer su situación y cantidades. `picking_id` y `purchase_line_id` permiten reconstruir su trazabilidad. Las ubicaciones de origen y destino ayudan a confirmar que se trata de un movimiento de entrada al almacén.
+Para este nivel, `product_id`, `product_uom_qty`, `quantity`, `product_uom` y `state` son los datos necesarios para identificar el movimiento del salmón y conocer su situación y cantidades. Las relaciones `picking_id` y `purchase_line_id` permiten reconstruir su trazabilidad. Las ubicaciones de origen y destino ayudan a confirmar que se trata de un movimiento de entrada al almacén.
 
 La cantidad de `stock.move` no debe interpretarse aisladamente como cantidad efectivamente recibida. Debemos contrastar el estado del movimiento, la recepción a la que pertenece y el mecanismo de cálculo de `qty_received` en la línea de compra. También verificaremos la unidad de medida antes de comparar cantidades.
 
 **Relaciones**
 
+Las relaciones siguientes se han seleccionado del inventario de relaciones de `stock.picking` y `stock.move`. No incluimos campos inversos en `purchase.order` o `purchase.order.line` que no estén confirmados en ese inventario.
+
 | Relación | Modelo relacionado | Relevancia para la investigación |
 |---|---|---|
-| `purchase.order.picking_ids` | `stock.picking` | **Directa.** Permite localizar las recepciones vinculadas al pedido TFG-PO-001. |
-| `stock.picking.move_ids` | `stock.move` | **Directa.** Permite recuperar los movimientos incluidos en cada recepción. |
-| `purchase.order.line.move_ids` | `stock.move` | **Directa.** Permite localizar los movimientos vinculados a la línea concreta de salmón. |
+| `stock.picking.purchase_id` | `purchase.order` | **Directa.** Permite identificar el pedido de compra al que corresponde la recepción y localizar las recepciones de TFG-PO-001. |
+| `stock.picking.move_ids` | `stock.move` | **Directa.** Permite recuperar los movimientos incluidos en cada recepción; su campo inverso es `stock.move.picking_id`. |
+| `stock.picking.partner_id` | `res.partner` | **Complementaria.** Permite contrastar el proveedor asociado a la recepción. |
+| `stock.picking.picking_type_id` | `stock.picking.type` | **Directa.** Permite identificar el tipo de operación de inventario. |
+| `stock.picking.location_id` y `stock.picking.location_dest_id` | `stock.location` | **Complementaria.** Permiten consultar las ubicaciones de origen y destino de la recepción. |
 | `stock.move.picking_id` | `stock.picking` | **Directa.** Permite volver desde el movimiento hasta la recepción a la que pertenece. |
 | `stock.move.purchase_line_id` | `purchase.order.line` | **Directa, si está informada.** Permite comprobar el vínculo del movimiento con la línea de compra afectada. |
 | `stock.move.product_id` | `product.product` | **Directa.** Permite identificar la variante de salmón asociada al movimiento. |
 | `stock.move.product_uom` | `uom.uom` | **Directa.** Permite interpretar correctamente las cantidades del movimiento. |
 | `stock.move.location_id` y `stock.move.location_dest_id` | `stock.location` | **Directa.** Permiten comprobar el origen y destino del movimiento y confirmar su naturaleza de entrada. |
-| `stock.picking.picking_type_id` | `stock.picking.type` | **Directa.** Permite identificar el tipo de operación de inventario. |
+| `stock.move.move_line_ids` | `stock.move.line` | **Directa.** Permite acceder al detalle de las operaciones por lote y ubicación; se utilizará en el apartado 5. |
+| `stock.picking.move_line_ids` | `stock.move.line` | **Complementaria.** Permite acceder a las líneas de operación de la recepción; su análisis detallado queda en el apartado 5. |
 
-La trazabilidad que debemos reconstruir es: pedido `purchase.order` → recepción `stock.picking` → movimiento `stock.move`. En paralelo, la línea `purchase.order.line` permite llegar a sus movimientos mediante `move_ids`; comprobaremos si `stock.move.purchase_line_id` confirma el mismo vínculo. No daremos por supuesto que todos los movimientos del pedido pertenecen a la línea de salmón ni que todas las recepciones están completadas.
+La trazabilidad que debemos reconstruir es: pedido `purchase.order` ← `stock.picking.purchase_id` — recepción `stock.picking` → `stock.picking.move_ids` — movimientos `stock.move`. Desde cada movimiento, `purchase_line_id` permite comprobar su vínculo con la línea concreta de compra. No asumiremos que existe un campo inverso `picking_ids` en `purchase.order` ni `move_ids` en `purchase.order.line`: esas relaciones no aparecen en los inventarios de relaciones que hemos comprobado. Tampoco daremos por supuesto que todos los movimientos del pedido pertenecen a la línea de salmón ni que todas las recepciones están completadas.
 
 **Cómo utilizaremos esta información**
 
 La investigación seguirá este recorrido:
 
-1. Recuperar `picking_ids` desde el pedido TFG-PO-001 e identificar las recepciones asociadas.
-2. Comprobar mediante `picking_type_id` que la operación es una recepción de entrada y consultar su estado y fechas.
+1. Recuperar el ID interno del pedido TFG-PO-001 y buscar los registros de `stock.picking` cuyo campo `purchase_id` corresponda a ese pedido.
+2. Comprobar mediante `picking_type_id` que cada operación relevante es una recepción de entrada; consultar también su estado, fechas, proveedor y ubicaciones.
 3. Recuperar `move_ids` de cada recepción y localizar los movimientos cuyo `product_id` corresponda a la variante de salmón TFG-MP-001.
-4. Contrastar esos movimientos con `move_ids` de la línea de compra y comprobar, cuando esté informado, `purchase_line_id`.
+4. Comprobar si el `purchase_line_id` de cada movimiento corresponde a la línea de salmón de TFG-PO-001. No utilizaremos `purchase.order.line.move_ids`, porque esa relación inversa no está confirmada en el inventario consultado.
 5. Consultar el estado, las cantidades y la unidad de medida del movimiento, así como las ubicaciones de origen y destino.
 6. Contrastar las cantidades con `qty_received` de la línea de compra para determinar qué cantidad consta como recibida y cuál continúa pendiente.
 
@@ -486,16 +492,16 @@ Este recorrido permitirá explicar qué recepción corresponde al suministro afe
 
 | Elemento | Conclusión |
 |---|---|
-| Recepciones del pedido | Recuperar `picking_ids` de TFG-PO-001 e identificar los registros reales de `stock.picking`. |
+| Recepciones del pedido | Buscar en `stock.picking` por `purchase_id` usando el ID interno de TFG-PO-001 e identificar los registros reales. |
 | Tipo de operación | Consultar `picking_type_id` y confirmar que cada recepción relevante corresponde a una entrada. |
 | Estado y fechas | Recuperar `state`, `scheduled_date` y `date_done`; distinguir la fecha planificada de la fecha de recepción efectiva. |
 | Movimientos de entrada | Recuperar `move_ids` de las recepciones y localizar los movimientos del salmón mediante `product_id`. |
-| Relación con la línea | Contrastar `purchase.order.line.move_ids` con `stock.move.purchase_line_id` y comprobar qué movimientos corresponden realmente a la línea de TFG-PO-001. |
+| Relación con la línea | Comprobar `stock.move.purchase_line_id` y verificar qué movimientos corresponden realmente a la línea de TFG-PO-001. No depender de una relación inversa `purchase.order.line.move_ids` no confirmada. |
 | Cantidades | Consultar `product_uom_qty` y `quantity`; verificar el significado de este último campo en Odoo 19 y contrastar los valores con `qty_received`. |
 | Unidad de medida | Comprobar `product_uom` y verificar que las cantidades se comparan en la misma unidad. |
-| Ubicaciones | Recuperar `location_id` y `location_dest_id` para confirmar el recorrido de entrada previsto. |
+| Ubicaciones | Recuperar las ubicaciones de la recepción y de cada movimiento para confirmar el recorrido de entrada previsto. |
 | Efecto del retraso | Determinar cómo se refleja la nueva fecha comunicada en la planificación, sin modificar artificialmente el estado ni las existencias. |
-| Registro real | Consultar los modelos mediante JSON-2 y validar los campos y relaciones con los registros reales de Odoo 19. |
+| Registro real | Consultar los modelos mediante JSON-2 y validar los valores y las relaciones con los registros reales de Odoo 19. |
 
 En este apartado nos limitamos a la cabecera de la recepción y a sus movimientos agregados. El detalle de las operaciones por lote, las ubicaciones efectivas y las fechas de caducidad se aborda en el apartado 5, porque es necesario para determinar qué existencias pueden considerarse utilizables.
 
