@@ -258,7 +258,7 @@ En función del escenario, pueden incluir:
 - Revisar la priorización de pedidos de venta o negociar nuevas fechas de entrega.
 - Comparar alternativas disponibles en el ERP.
 
-Estas propuestas son ejemplos de actuaciones que el sistema podría recomendar; no constituyen una lista cerrada ni autorizan su ejecución. El sistema debe indicar las condiciones, dependencias, riesgos e información pendiente de cada alternativa. No debe inventar proveedores, existencias, sustitutos ni capacidades que no estén respaldados por la información disponible.
+Estas propuestas son ejemplos de actuaciones que el sistema podría recomendar; no constituyen una lista cerrada ni autorizan su ejecución. El sistema debe indicar las condiciones, dependencias, riesgos e información pendiente de cada alternativa. No debe inventar proveedores, existencias, sustitutos ni capacidades que no estén respaldados por la información disponible. La decisión final sobre qué propuesta aceptar, modificar o descartar corresponde a la persona responsable mediante el mecanismo de Human in the Loop (HITL).
 
 ### 6.8. Evaluación independiente
 
