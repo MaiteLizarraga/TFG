@@ -12,24 +12,24 @@ tags:
 
 ## Criterios de planificación
 
-El proyecto se desarrolla de forma continua desde el **27/09/2026** hasta el **11/06/2027**. El trabajo de diseño realizado en la asignatura actual enlaza directamente con la realización del TFG; no se contempla un parón entre ambas asignaturas. Las PEC1 a PEC5 indicadas por el tutor se desarrollan en el segundo semestre, del **21/02/2027** al **11/06/2027**; las actividades previas son preparatorias.
+==🟡El proyecto se desarrolla de forma continua desde el **27/09/2026** hasta el **11/06/2027**. El trabajo de diseño realizado en la asignatura actual enlaza directamente con la realización del TFG; no se contempla un parón entre ambas asignaturas. Las PEC1 a PEC5 indicadas por el tutor se desarrollan en el segundo semestre, del **21/02/2027** al **11/06/2027**; las actividades previas son preparatorias[^1].==
 
-Las fechas anteriores al 26/12/2026 se han estimado a partir del diario de trabajo y del historial de GitHub. Las fechas posteriores son estimaciones de ejecución, ya que todavía no se dispone del calendario oficial ni de los enunciados detallados de las PEC. Las ventanas pueden solaparse cuando las actividades no presentan una dependencia estricta.
+==🔴Las fechas anteriores al 26/12/2026 se han estimado a partir del diario de trabajo y del historial de GitHub. Las fechas posteriores son estimaciones de ejecución, ya que todavía no se dispone del calendario oficial ni de los enunciados detallados de las PEC. Las ventanas pueden solaparse cuando las actividades no presentan una dependencia estricta.==
 
 ## Cronograma general
 
 | ID | Bloque de trabajo / entrega | Actividades principales | Inicio estimado | Fin estimado | Duración aproximada | Estado |
 |---|---|---|---:|---:|---:|---|
-| D1 | Definición del proyecto | Problema, motivación, objetivos, alcance, delimitaciones y criterios de éxito. | 27/09/2026 | 26/12/2026 | 13 semanas | Primera versión elaborada; revisión en PEC1 |
+| D1 | Definición del proyecto | Problema, motivación, objetivos, alcance, delimitaciones y criterios de éxito. | 27/09/2026 | ==🟡26/12/2026== | ==🟡13 semanas== | ==🟡Primera versión elaborada; revisión en PEC1== |
 | D2 | Investigación y metodología | Investigación documental, marco conceptual, selección de fuentes, metodología, riesgos y recursos. | 27/09/2026 | 31/03/2027 | 27 semanas | En curso |
-| D3 | Análisis funcional y escenario | Actores, proceso de investigación, requisitos, cinco niveles de complejidad, datos y referencias esperadas. | 30/10/2026 | 15/02/2027 | 15 semanas | Diseño avanzado; preparación y validación de datos pendientes |
-| D4 | Análisis técnico y arquitectura | Arquitectura, API JSON-2, MCP, LangGraph, agentes, estado, evaluadores, seguridad y observabilidad. | 30/10/2026 | 28/02/2027 | 18 semanas | Diseño avanzado; contratos e implementación pendientes |
-| D5 | Viabilidad técnica preliminar | Entorno Odoo, inventario de modelos y campos, consultas de prueba y comprobaciones de integración. | 27/09/2026 | 23/11/2026 | 9 semanas | Primera versión realizada; verificaciones complementarias pendientes |
-| PEC1 | Definición y plan de trabajo | Revisar la propuesta; concretar objetivos, alcance, metodología, tareas, dependencias, riesgos, hitos y calendario con el director. | 21/02/2027 | 07/03/2027 | 2 semanas | Pendiente |
-| PEC2 | Desarrollo del trabajo — fase 1 | Ejecutar la primera fase de desarrollo conforme al plan aprobado y preparar la entrega de seguimiento indicada en el enunciado. | 08/03/2027 | 04/04/2027 | 4 semanas | Pendiente |
-| PEC3 | Desarrollo del trabajo — fase 2 | Completar la segunda fase de desarrollo e integración; realizar las pruebas y análisis previstos para esta entrega. | 05/04/2027 | 02/05/2027 | 4 semanas | Pendiente |
-| PEC4 | Cierre de la memoria y de la presentación | Consolidar metodología, recursos, arquitectura, implementación, análisis, resultados, discusión y conclusiones; revisar memoria y presentación. | 03/05/2027 | 30/05/2027 | 4 semanas | Pendiente |
-| PEC5 | Defensa pública y entrega final | Preparar y realizar la defensa pública del TFG y completar la última entrega. | 31/05/2027 | 11/06/2027 | 2 semanas | Pendiente |
+| D3 | Análisis funcional y escenario | Actores, proceso de investigación, requisitos, cinco niveles de complejidad, datos y referencias esperadas. | 30/10/2026 | ==🟡15/02/2027== | 15 semanas | Diseño avanzado; preparación y validación de datos pendientes |
+| D4 | Análisis técnico y arquitectura | Arquitectura, API JSON-2, MCP, LangGraph, agentes, estado, evaluadores, seguridad y observabilidad. | 30/10/2026 | ==🟡28/02/2027== | 18 semanas | Diseño avanzado; contratos e implementación pendientes |
+| ==🟢D5== | ==🟢Viabilidad técnica preliminar== | ==🟢Entorno Odoo, inventario de modelos y campos, consultas de prueba y comprobaciones de integración.== | ==🟢27/09/2026== | ==🟢23/11/2026== | ==🟢9 semanas== | ==🟢Primera versión realizada; verificaciones complementarias pendientes[^2]== |
+| PEC1 | Definición y plan de trabajo | Revisar la propuesta; concretar objetivos, alcance, metodología, tareas, dependencias, riesgos, hitos y calendario con el director. | ==🟡21/02/2027== | ==🟡07/03/2027== | 2 semanas | Pendiente |
+| PEC2 | Desarrollo del trabajo — fase 1 | Ejecutar la primera fase de desarrollo conforme al plan aprobado y preparar la entrega de seguimiento indicada en el enunciado. | ==🟡08/03/2027== | ==🟡04/04/2027== | 4 semanas | Pendiente |
+| PEC3 | Desarrollo del trabajo — fase 2 | Completar la segunda fase de desarrollo e integración; realizar las pruebas y análisis previstos para esta entrega. | ==🟡05/04/2027== | ==🟡02/05/2027== | 4 semanas | Pendiente |
+| PEC4 | Cierre de la memoria y de la presentación | Consolidar metodología, recursos, arquitectura, implementación, análisis, resultados, discusión y conclusiones; revisar memoria y presentación. | ==🟡03/05/2027== | ==🟡30/05/2027== | 4 semanas | Pendiente |
+| PEC5 | Defensa pública y entrega final | Preparar y realizar la defensa pública del TFG y completar la última entrega. | ==🟡31/05/2027== | ==🟡11/06/2027== | 2 semanas | Pendiente |
 
 ## Desglose orientativo de ejecución técnica
 
@@ -78,3 +78,7 @@ Las fechas anteriores al 26/12/2026 se han estimado a partir del diario de traba
 **Fecha de inicio del proyecto:** 27/09/2026.  
 **Inicio del segundo semestre y de PEC1:** 21/02/2027.  
 **Fecha de finalización prevista:** 11/06/2027.
+
+[^1]: Revisar cuando se sepa
+
+[^2]: Mover a D2, correr los demás una posición.
