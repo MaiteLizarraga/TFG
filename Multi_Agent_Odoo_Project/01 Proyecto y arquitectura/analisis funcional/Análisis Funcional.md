@@ -109,7 +109,7 @@ Es quien necesita comprender la incidencia y decidir cómo actuar. Puede recibir
 
 La persona conserva la responsabilidad de aceptar, rechazar, modificar o no aplicar las propuestas. El sistema no debe presentar una recomendación como una decisión ya aprobada.
 
-**Pendiente de concretar:** no se ha definido todavía el perfil exacto de la persona usuaria (por ejemplo, responsable de Supply Chain, planificador, responsable de operaciones o usuario con un rol transversal), ni si habrá distintos perfiles con diferentes niveles de acceso.
+==🟡**Pendiente de concretar:** no se ha definido todavía el perfil exacto de la persona usuaria (por ejemplo, responsable de Supply Chain, planificador, responsable de operaciones o usuario con un rol transversal), ni si habrá distintos perfiles con diferentes niveles de acceso.==
 
 ### 5.3. LangGraph Orchestrator
 
@@ -181,7 +181,7 @@ El nivel asignado determina el perfil de complejidad con el que trabajará el si
 
 La complejidad de investigación se mantiene separada de la gravedad, la urgencia y el impacto operativo. El sistema no aplicará una escala independiente para valorar estas dimensiones: su valoración corresponde a la persona que revise el resultado mediante el Human in the Loop (HITL).
 
-**Pregunta abierta:**
+==🟡**Pregunta abierta:**==
 - ==🟡¿Se permitirá reevaluar el nivel de complejidad asignado inicialmente durante la investigación o se mantendrá necesariamente hasta el cierre?==
 
 ### 6.3. Planificación de la investigación
@@ -192,12 +192,12 @@ Puede activar uno o varios agentes, de forma secuencial o paralela según las de
 
 El orquestador mantiene la responsabilidad de coordinar las investigaciones y de decidir si los resultados recibidos permiten continuar o si se necesita información adicional.
 
-**Preguntas abiertas:**
-- ¿Qué criterios funcionales concretos determinarán la activación de cada agente?
-- ¿Qué investigaciones podrán ejecutarse en paralelo y cuáles dependerán de resultados previos?
-- ¿Qué condiciones permitirán considerar que la investigación dispone de información suficiente?
-- ¿Se establecerá un límite funcional de iteraciones o consultas por investigación?
-- ¿La selección de agentes y la planificación de las consultas se implementarán mediante decisiones de un LLM, reglas deterministas o una combinación de ambas? Esta decisión se concretará en el análisis técnico.
+==🟡**Preguntas abiertas:**==
+- ==🟡¿Qué criterios funcionales concretos determinarán la activación de cada agente?==
+- ==🟡¿Qué investigaciones podrán ejecutarse en paralelo y cuáles dependerán de resultados previos?==
+- ==🟡¿Qué condiciones permitirán considerar que la investigación dispone de información suficiente?==
+- ==🟡¿Se establecerá un límite funcional de iteraciones o consultas por investigación?==
+- ==🟡¿La selección de agentes y la planificación de las consultas se implementarán mediante decisiones de un LLM, reglas deterministas o una combinación de ambas? Esta decisión se concretará en el análisis técnico.==
 
 ### 6.4. Consulta y análisis por áreas
 
