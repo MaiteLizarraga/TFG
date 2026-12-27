@@ -14,11 +14,11 @@ tags:
 
 ## API y persistencia
 - [[API JSON-2 de Odoo]]
-- [[ORM de Odoo y PostgreSQL]]
+- [[Arquitectura de datos y módulos de Odoo]]
 - [[Primera consulta a la API JSON-2]]
 
 ## Modelos y estructura de Odoo
-- [[Dependencias de módulos Odoo y datos de negocio]]
+
 - [[Análisis de datos del caso de uso/Inventario del esquema de Odoo]]
 
 ## Análisis del caso de uso
