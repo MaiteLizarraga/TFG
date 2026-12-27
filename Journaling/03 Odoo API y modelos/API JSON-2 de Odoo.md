@@ -54,4 +54,3 @@ La API es la puerta de entrada externa a Odoo. El ORM permanece dentro de Odoo y
 
 - [[Primera consulta a la API JSON-2]]
 - [[ORM de Odoo y PostgreSQL]]
-- [[Modelos de compras - purchase.order]]
