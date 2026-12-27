@@ -226,23 +226,23 @@ La consolidación debe permitir reconstruir, por ejemplo, cómo una reducción d
 
 El orquestador puede identificar lagunas o contradicciones en los resultados y solicitar nuevas investigaciones a los agentes antes de cerrar el análisis.
 
-### 6.6. Estimación de consecuencias mediante Jev Score
+### ==🟠6.6. Estimación de consecuencias mediante Jev Score==
 
-Una vez reunida la información pertinente, el orquestador puede formular preguntas concretas para estimar la probabilidad de determinadas consecuencias.
+==🟠Una vez reunida la información pertinente, el orquestador puede formular preguntas concretas para estimar la probabilidad de determinadas consecuencias.==
 
-Las preguntas deben referirse a eventos identificables y sustentarse en el contexto recuperado. Algunos ejemplos son:
+==🟠Las preguntas deben referirse a eventos identificables y sustentarse en el contexto recuperado. Algunos ejemplos son:==
 
-- ¿Qué probabilidad existe de que las existencias utilizables de un ingrediente sean insuficientes para cubrir las necesidades previstas?
-- ¿Qué probabilidad existe de que una orden de fabricación no pueda completarse según lo planificado?
-- ¿Qué probabilidad existe de que un pedido de venta incumpla su fecha comprometida?
+- ==🟠¿Qué probabilidad existe de que las existencias utilizables de un ingrediente sean insuficientes para cubrir las necesidades previstas?==
+- ==🟠¿Qué probabilidad existe de que una orden de fabricación no pueda completarse según lo planificado?==
+- ==🟠¿Qué probabilidad existe de que un pedido de venta incumpla su fecha comprometida?==
 
-Las estimaciones se incorporan al resultado como valoraciones probabilísticas, manteniendo su significado y sin convertirlas en hechos confirmados.
+==🟠Las estimaciones se incorporan al resultado como valoraciones probabilísticas, manteniendo su significado y sin convertirlas en hechos confirmados.==
 
-**Preguntas abiertas:**
-- ¿Qué consecuencias se evaluarán de forma estándar en cada nivel?
-- ¿Qué formato, escala, umbrales y metadatos devolverá Jev Score?
-- ¿Cómo se representará una estimación cuando no haya información suficiente para formular la pregunta con garantías?
-- ¿Se conservarán las preguntas y el contexto enviados a Score junto con sus resultados?
+==🟠**Preguntas abiertas:**==
+- ==🟠¿Qué consecuencias se evaluarán de forma estándar en cada nivel?==
+- ==🟠¿Qué formato, escala, umbrales y metadatos devolverá Jev Score?==
+- ==🟠¿Cómo se representará una estimación cuando no haya información suficiente para formular la pregunta con garantías?==
+- ==🟠¿Se conservarán las preguntas y el contexto enviados a Score junto con sus resultados?==
 
 ### 6.7. Elaboración de propuestas
 
