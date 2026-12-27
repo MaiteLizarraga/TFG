@@ -171,7 +171,7 @@ El evento no necesita transportar todos los datos de negocio (por ejemplo, la fi
 
 La composición definitiva del payload dependerá del trigger concreto y del modelo de Odoo sobre el que se configure la regla de automatización. Por tanto, los campos anteriores constituyen el contenido funcional mínimo propuesto, no un contrato técnico cerrado.
 
-Para el escenario de la POC se presupone que cada incidencia genera un único evento de inicio. No se contempla implementar un mecanismo específico de agrupación ni de tratamiento de notificaciones duplicadas o repetidas.
+==🔴Para el escenario de la POC se presupone que cada incidencia genera un único evento de inicio. No se contempla implementar un mecanismo específico de agrupación ni de tratamiento de notificaciones duplicadas o repetidas.==
  
 ### 6.2. Caracterización inicial y clasificación
 
