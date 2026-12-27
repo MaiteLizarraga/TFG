@@ -167,7 +167,7 @@ El evento inicial debe incluir la información necesaria para identificar su ori
 - **Referencias relacionadas:** identificadores de otros registros directamente vinculados a la incidencia, únicamente cuando sean necesarios para localizar su contexto inicial.
 - **Descripción o motivo:** información breve sobre la incidencia, cuando no pueda deducirse directamente del tipo de evento y del registro de origen.
 
-El evento no necesita transportar todos los datos de negocio (por ejemplo, la ficha completa del producto, los datos del proveedor o el detalle del pedido). Es suficiente con transmitir las referencias necesarias para que el sistema multiagente consulte la información actualizada mediante la API JSON-2 de Odoo. Así se evita duplicar información del ERP en el mensaje inicial.
+El evento debe transportar información suficiente para caracterizar la incidencia y permitir que Jev Choice evalúe su complejidad y le asigne el nivel correspondiente. Por tanto, además de identificar el origen del evento y los registros de Odoo afectados, el payload debe incluir los datos de negocio relevantes para realizar esta clasificación. No es necesario que contenga toda la información disponible en el ERP: los agentes especializados podrán consultar posteriormente los detalles adicionales que necesiten mediante la API JSON-2 de Odoo.
 
 La composición definitiva del payload dependerá del trigger concreto y del modelo de Odoo sobre el que se configure la regla de automatización. Por tanto, los campos anteriores constituyen el contenido funcional mínimo propuesto, no un contrato técnico cerrado.
 
