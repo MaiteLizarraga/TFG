@@ -249,6 +249,29 @@ Esta separación también permitiría aumentar el número de workers sin modific
 
 La POC mantendrá el flujo de activación actual, sin incorporar una cola de trabajos ni una infraestructura de workers distribuida. La gestión de múltiples ejecuciones concurrentes mediante una cola se considera una mejora posterior, que tendría sentido valorar si el volumen de triggers, los picos de carga o los requisitos de disponibilidad justificasen esa complejidad adicional.
 
+
+## 5. Ampliación de la interacción humana y gestión de usuarios
+
+### Objetivo
+
+Ampliar la interfaz de revisión para permitir una interacción más completa entre la persona usuaria y el sistema, incorporando el registro de decisiones sobre las propuestas, la recogida de comentarios y la gestión de usuarios y permisos.
+
+### Funcionalidades posibles
+
+Esta evolución podría incorporar:
+
+- **Registro de decisiones:** permitir que la persona usuaria marque cada propuesta como aceptada, rechazada, modificada o pendiente.
+- **Justificación y comentarios:** recoger observaciones que expliquen la decisión adoptada, los cambios introducidos o la información adicional que considere relevante.
+- **Retroalimentación al sistema:** poner las decisiones y comentarios a disposición del orquestador como contexto para futuras investigaciones, si se define un mecanismo controlado para ello. Esta retroalimentación no implicaría ejecutar automáticamente las propuestas.
+- **Autenticación e inicio de sesión:** identificar a las personas que acceden a la interfaz.
+- **Perfiles y permisos:** establecer distintos niveles de acceso para consultar investigaciones y, cuando corresponda, registrar decisiones o comentarios.
+
+### Alcance y relación con la POC
+
+Estas funcionalidades no forman parte del alcance actual. La interfaz de la POC se limita a presentar la información recuperada, las recomendaciones del orquestador y los resultados de las evaluaciones para su revisión. No registra la decisión humana ni establece un canal de comunicación o retroalimentación con el orquestador. Tampoco incorpora autenticación, perfiles ni permisos diferenciados.
+
+La ampliación se podría valorar en una fase posterior, en función de las necesidades de uso y de los requisitos de trazabilidad y control. En particular, el registro de decisiones permitiría conservar el resultado de la revisión humana, mientras que los comentarios y la retroalimentación requerirían definir cómo se incorporan al contexto de las investigaciones sin confundirlos con evidencias procedentes de Odoo ni con decisiones operativas ejecutadas.
+
 ## Enlaces relacionados
 
 - [[Evaluación]]
