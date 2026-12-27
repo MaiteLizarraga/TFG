@@ -201,7 +201,7 @@ El orquestador mantiene la responsabilidad de coordinar las investigaciones y de
 
 ### 6.4. Consulta y análisis por áreas
 
-Los agentes consultan la información necesaria dentro de su ámbito y devuelven resultados estructurados al orquestador.
+Los agentes consultan la información necesaria dentro de su ámbito mediante las herramientas (*tools*) disponibles a través de MCP (*Model Context Protocol*). Estas herramientas permiten acceder de forma controlada a la información de Odoo y ejecutar las consultas necesarias para cada investigación. Cada agente utiliza las herramientas autorizadas para su función y devuelve los resultados estructurados al orquestador, que mantiene la coordinación y consolidación de la investigación.
 
 La investigación debe identificar los registros relevantes y explicar por qué son importantes para la incidencia. No basta con devolver una lista de registros: es necesario establecer las relaciones entre ellos y su significado para el proceso de negocio.
 
