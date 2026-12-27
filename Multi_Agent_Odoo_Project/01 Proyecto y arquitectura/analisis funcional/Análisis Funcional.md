@@ -18,7 +18,7 @@ Este documento recoge el análisis funcional de la prueba de concepto (POC) de u
 
 El análisis describe **qué debe hacer el sistema, qué información necesita, qué resultados debe producir y qué límites debe respetar**. No pretende cerrar todavía la arquitectura técnica, los contratos de software, los modelos de datos ni los mecanismos concretos de implementación. Esos aspectos se desarrollarán en el análisis técnico a partir de los requisitos funcionales aquí definidos.
 
-El documento consolida las decisiones disponibles en la propuesta del TFG y en la documentación del proyecto. Cuando existe una decisión pendiente, una ambigüedad o una contradicción entre documentos, se señala expresamente mediante una pregunta abierta, en lugar de darla por resuelta.
+==🔴El documento consolida las decisiones disponibles en la propuesta del TFG y en la documentación del proyecto. Cuando existe una decisión pendiente, una ambigüedad o una contradicción entre documentos, se señala expresamente mediante una pregunta abierta, en lugar de darla por resuelta.==
 
 ## 2. Contexto y necesidad
 
@@ -130,7 +130,7 @@ Cada agente investiga un ámbito funcional y devuelve sus hallazgos al orquestad
 
 Un agente puede necesitar información relacionada con otras áreas para completar su investigación. La disponibilidad de esa información se resolverá mediante las consultas que el orquestador le permita realizar; no mediante comunicación directa entre agentes.
 
-### 5.5. Jev Choice y Jev Score
+### ==🟡5.5. Jev Choice y Jev Score[^1]==
 
 Jev se utiliza como mecanismo de clasificación y estimación estructurada, no como agente de investigación ni como coordinador.
 
@@ -152,7 +152,7 @@ Sus resultados se presentan como perspectivas complementarias y diferenciadas de
 
 ### 6.1. Inicio de la investigación
 
-La investigación se inicia a partir de una incidencia detectada o comunicada. El diseño actual contempla que Odoo pueda activar el flujo mediante una regla de automatización y una notificación al sistema externo.
+La investigación se inicia a partir de una incidencia detectada o comunicada. ==🟡El diseño actual contempla que Odoo pueda activar el flujo mediante una regla de automatización y una notificación al sistema externo[^2].==
 
 La información inicial debe permitir identificar, al menos, que existe una incidencia que requiere investigación. El sistema deberá asociarla a un identificador y conservar el contexto de inicio.
 
@@ -691,3 +691,7 @@ Las decisiones técnicas no deben alterar los requisitos funcionales sin documen
 - [[Estrategia de datos de prueba]]
 - [[MCP como capa semántica y controlada]]
 - [[Persistencia de IncidentAnalysis]]
+
+[^1]: Cambiar por Laya u alternativa Open Source
+
+[^2]: Más específico: Trigger(s)

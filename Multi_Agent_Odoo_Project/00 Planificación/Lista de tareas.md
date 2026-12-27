@@ -29,7 +29,7 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 - Las tres columnas de ejecución son independientes de «Diseñado». Una casilla vacía indica que esa versión todavía no se ha completado; la mera planificación no cuenta como ejecución.
 - «Inicio estimado» y «Fin estimado» indican la ventana prevista o el periodo aproximado de trabajo. Las subtareas heredan la ventana de su tarea principal; las fechas se revisarán conforme avance el TFG.
 
-### 1. Definición del proyecto y propuesta académica
+### ==🟡1. Definición del proyecto y propuesta académica==
 
 | Tarea | Subtarea | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF | Inicio estimado | Fin estimado |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -109,7 +109,7 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 | Completar la bibliografía académica y técnica y verificar las referencias en el formato requerido. | Verificar enlaces y disponibilidad de las fuentes. | [ ] | [ ] | [ ] | [ ] | 03/05/2027 | 30/05/2027 |
 | Revisar la coherencia final entre objetivos, alcance, metodología, entregables, criterios de aceptación y resultados. | — | [ ] | [ ] | [ ] | [ ] | 03/05/2027 | 30/05/2027 |
 
-### 2. Entorno Odoo e integración básica ya comprobada
+### ==🟡2. Entorno Odoo e integración básica ya comprobada[^1]==
 
 | Tarea | Subtarea | Diseñado | Ejecutada 1.ª versión | Ejecutada versión alternativa | Ejecutada VF | Inicio estimado | Fin estimado |
 |:---|:---|:---:|:---:|:---:|:---:|:---:|:---:|
@@ -845,3 +845,5 @@ Las columnas distinguen el grado de definición, realización y calendario estim
 - [[Cronograma de ejecución (Gantt)]]
 - [[Hitos y entregables]]
 - [[Dependencias entre tareas]]
+
+[^1]: Quitar "ya comprobada"

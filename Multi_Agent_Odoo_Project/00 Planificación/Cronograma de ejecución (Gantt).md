@@ -31,7 +31,7 @@ tags:
 | PEC4 | Cierre de la memoria y de la presentación | Consolidar metodología, recursos, arquitectura, implementación, análisis, resultados, discusión y conclusiones; revisar memoria y presentación. | ==🟡03/05/2027== | ==🟡30/05/2027== | 4 semanas | Pendiente |
 | PEC5 | Defensa pública y entrega final | Preparar y realizar la defensa pública del TFG y completar la última entrega. | ==🟡31/05/2027== | ==🟡11/06/2027== | 2 semanas | Pendiente |
 
-## Desglose orientativo de ejecución técnica
+## ==🟡Desglose orientativo de ejecución técnica==
 
 | Bloque | Actividades principales | Inicio estimado | Fin estimado |
 |---|---|---:|---:|

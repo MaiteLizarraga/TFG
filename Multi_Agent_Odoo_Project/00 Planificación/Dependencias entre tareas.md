@@ -10,11 +10,11 @@ tags:
 
 # Dependencias entre tareas
 
-El proyecto se desarrolla de forma continua desde el **27/09/2026** hasta el **11/06/2027**. El paso de la asignatura de diseño a la asignatura de realización del TFG no supone una interrupción del proyecto: las actividades de diseño ya realizadas sirven de base para la ejecución. Las PEC1 a PEC5 del tutor corresponden al segundo semestre, del 21/02/2027 al 11/06/2027; el trabajo preparatorio puede avanzar antes de esa fecha.
+==🔴El proyecto se desarrolla de forma continua desde el **27/09/2026** hasta el **11/06/2027**. El paso de la asignatura de diseño a la asignatura de realización del TFG no supone una interrupción del proyecto: las actividades de diseño ya realizadas sirven de base para la ejecución. Las PEC1 a PEC5 del tutor corresponden al segundo semestre, del 21/02/2027 al 11/06/2027; el trabajo preparatorio puede avanzar antes de esa fecha.==
 
-Las fechas son estimaciones de planificación. Para las actividades ya iniciadas o realizadas se han contrastado con el diario de trabajo y el historial de GitHub; para las actividades futuras son ventanas previstas que se revisarán con el director y con los enunciados y calendario oficiales de las PEC.
+==🔴Las fechas son estimaciones de planificación. Para las actividades ya iniciadas o realizadas se han contrastado con el diario de trabajo y el historial de GitHub; para las actividades futuras son ventanas previstas que se revisarán con el director y con los enunciados y calendario oficiales de las PEC.==
 
-## Dependencias y ventanas temporales
+## ==🟡Dependencias y ventanas temporales==
 
 | Actividad | Requiere previamente | Inicio estimado | Fin estimado | Relación |
 |---|---|---:|---:|---|
@@ -42,7 +42,7 @@ Las fechas son estimaciones de planificación. Para las actividades ya iniciadas
 | Memoria, anexos y presentación | Implementación y resultados suficientemente consolidados | 03/05/2027 | 30/05/2027 | La memoria recoge métodos, recursos, arquitectura, análisis y resultados reales. El código se mantiene principalmente en el repositorio. |
 | Defensa pública y entrega final | Memoria y presentación cerradas | 31/05/2027 | 11/06/2027 | Cierre del proyecto y defensa pública. |
 
-## Dependencias de las entregas PEC
+## ==🟡Dependencias de las entregas PEC==
 
 | Entrega | Requiere previamente | Inicio estimado | Fin estimado | Resultado / dependencia |
 |---|---|---:|---:|---|
@@ -54,7 +54,7 @@ Las fechas son estimaciones de planificación. Para las actividades ya iniciadas
 
 La distribución detallada de componentes entre PEC2 y PEC3 es provisional y se ajustará a los enunciados. Las ventanas temporales de las PEC son estimaciones, no fechas oficiales de entrega; se han situado dentro del segundo semestre, entre el 21/02/2027 y el 11/06/2027.
 
-## Actividades que pueden desarrollarse en paralelo
+## ==🔵Actividades que pueden desarrollarse en paralelo[^1]==
 
 - La investigación documental, el registro de decisiones y la actualización de la memoria continúan durante todo el proyecto.
 - El análisis detallado de modelos Odoo puede avanzar en paralelo con el cierre de la arquitectura, siempre que se contraste con el esquema real.
@@ -63,6 +63,8 @@ La distribución detallada de componentes entre PEC2 y PEC3 es provisional y se 
 - La preparación de datos y la implementación de componentes pueden solaparse parcialmente, siempre que los contratos y las condiciones del escenario estén suficientemente definidos.
 - La memoria se redacta de forma incremental y se consolida al disponer de resultados verificables.
 
-## Gestión de cambios
+## ==🔴Gestión de cambios==
 
-El diseño elaborado hasta la fecha es una base de partida, no una obligación de implementar todos sus apartados ni de conservar todas las decisiones sin cambios. Los ajustes de alcance se revisarán con el director en PEC1 y se mantendrá la temática y el enfoque general del TFG. Las fechas se actualizarán cuando se publiquen el calendario oficial y los enunciados de las entregas.
+==🔴El diseño elaborado hasta la fecha es una base de partida, no una obligación de implementar todos sus apartados ni de conservar todas las decisiones sin cambios. Los ajustes de alcance se revisarán con el director en PEC1 y se mantendrá la temática y el enfoque general del TFG. Las fechas se actualizarán cuando se publiquen el calendario oficial y los enunciados de las entregas.==
+
+[^1]: Revisar que todas estas tareas estén añadidas a la lista de tareas

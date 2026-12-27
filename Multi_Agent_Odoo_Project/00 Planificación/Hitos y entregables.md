@@ -11,11 +11,11 @@ tags:
 
 # Hitos y entregables
 
-El proyecto tiene continuidad desde el **27/09/2026** hasta el **11/06/2027**. Las actividades de diseño realizadas en la asignatura actual enlazan directamente con la ejecución del TFG; no se considera que exista un periodo de interrupción entre ambas asignaturas. Las PEC1 a PEC5 indicadas por el tutor corresponden al segundo semestre, que comienza el **21/02/2027**.
+==🔴El proyecto tiene continuidad desde el **27/09/2026** hasta el **11/06/2027**. Las actividades de diseño realizadas en la asignatura actual enlazan directamente con la ejecución del TFG; no se considera que exista un periodo de interrupción entre ambas asignaturas. Las PEC1 a PEC5 indicadas por el tutor corresponden al segundo semestre, que comienza el **21/02/2027**.==
 
-Las fechas de los hitos son estimadas. Las fechas de trabajo ya realizado se han contrastado con el diario y el historial de GitHub; las fechas futuras son una propuesta de planificación pendiente de contrastar con el director y con el calendario oficial de las PEC.
+==🔴Las fechas de los hitos son estimadas. Las fechas de trabajo ya realizado se han contrastado con el diario y el historial de GitHub; las fechas futuras son una propuesta de planificación pendiente de contrastar con el director y con el calendario oficial de las PEC.==
 
-## Hitos y entregables del proyecto
+## ==🟡Hitos y entregables del proyecto[^1]==
 
 | Hito | Resultado esperado | Entregables / evidencias | Inicio estimado | Fin estimado | Estado |
 |---|---|---|---:|---:|---|
@@ -42,3 +42,5 @@ Las fechas de los hitos son estimadas. Las fechas de trabajo ya realizado se han
 ## Seguimiento
 
 Las fechas, el estado real y las evidencias de cada hito se actualizarán durante el desarrollo y se mantendrán coordinados con [[Cronograma de ejecución (Gantt)]], [[Dependencias entre tareas]] y [[Lista de tareas]]. Las fechas estimadas no sustituyen el calendario oficial de la asignatura.
+
+[^1]: Revisar cuando se tengan las fechas reales
