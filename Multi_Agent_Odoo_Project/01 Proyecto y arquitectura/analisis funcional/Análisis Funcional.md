@@ -182,7 +182,7 @@ El nivel asignado determina el perfil de complejidad con el que trabajará el si
 La complejidad de investigación se mantiene separada de la gravedad, la urgencia y el impacto operativo. El sistema no aplicará una escala independiente para valorar estas dimensiones: su valoración corresponde a la persona que revise el resultado mediante el Human in the Loop (HITL).
 
 **Pregunta abierta:**
-- ¿Se permitirá reevaluar el nivel de complejidad asignado inicialmente durante la investigación o se mantendrá necesariamente hasta el cierre?
+- ==🟡¿Se permitirá reevaluar el nivel de complejidad asignado inicialmente durante la investigación o se mantendrá necesariamente hasta el cierre?==
 
 ### 6.3. Planificación de la investigación
 
