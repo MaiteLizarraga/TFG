@@ -31,7 +31,7 @@ La organización separa el conocimiento consolidado, el material provisional y l
 ```text
 TFG-Odoo-Agentic-AI/
 ├── Admin/                         # Excluido de Git mediante /Admin/
-├── Journaling/                    # Conocimiento consolidado y estructurado
+├── Multi_Agent_Odoo_Project/                    # Conocimiento consolidado y estructurado
 │   ├── 00 Inicio/
 │   ├── 01 Proyecto y arquitectura/
 │   ├── 02 Entorno e infraestructura/
@@ -51,14 +51,14 @@ Las carpetas mensuales y sus contenidos evolucionan a medida que se procesa el d
 
 ## Función de cada zona
 
-- **`Journaling/`**: conocimiento consolidado, organizado por áreas y enlazado mediante notas de Obsidian. Aquí se documentan conceptos, decisiones, procedimientos, incidencias y acuerdos duraderos.
+- **`Multi_Agent_Odoo_Project/`**: conocimiento consolidado, organizado por áreas y enlazado mediante notas de Obsidian. Aquí se documentan conceptos, decisiones, procedimientos, incidencias y acuerdos duraderos.
 - **`__WIP_to_journal/`**: notas diarias o material provisional pendiente de revisar y transformar en contenido estructurado. También se mantiene en el repositorio remoto.
 - **`__WIP_to_journal/processed/`**: notas originales ya procesadas, que se conservan como archivo de consulta y trazabilidad.
 - **`Admin/`**: contenido administrativo que debe permanecer fuera de GitHub; se excluye con la regla `/Admin/` de `.gitignore`.
 
 ## Qué se sincroniza
 
-- `Journaling/` y `__WIP_to_journal/` se versionan en el repositorio.
+- `Multi_Agent_Odoo_Project/` y `__WIP_to_journal/` se versionan en el repositorio.
 - `Admin/` queda excluido mediante `/Admin/`.
 - `.obsidian/` y `Welcome.md` también se excluyen según el `.gitignore` documentado.
 
@@ -67,10 +67,10 @@ El repositorio es privado, pero eso no convierte los archivos sincronizados en c
 ## Flujo de mantenimiento del vault
 
 1. Registrar la actividad diaria en `__WIP_to_journal/<mes>/`, agrupando el trabajo por fecha.
-2. Extraer del diario el conocimiento duradero y actualizar las notas temáticas adecuadas de `Journaling/`.
+2. Extraer del diario el conocimiento duradero y actualizar las notas temáticas adecuadas de `Multi_Agent_Odoo_Project/`.
 3. Cuando una nota diaria ya esté procesada, guardarla en `__WIP_to_journal/processed/<mes>/`.
 4. Mantener los detalles de trabajo diario en la nota de esa fecha y evitar añadirlos a notas de fechas anteriores.
-5. Mantener la información permanente sobre estructura, convenciones y decisiones en notas enlazadas dentro de `Journaling/`.
+5. Mantener la información permanente sobre estructura, convenciones y decisiones en notas enlazadas dentro de `Multi_Agent_Odoo_Project/`.
 
 ## Flujo de versionado y sincronización
 
@@ -117,6 +117,6 @@ El flujo actual se realiza manualmente. La automatización mediante el complemen
 
 ## Historial de organización
 
-Tras el primer `push`, las notas del diario se agruparon bajo `Journaling/` en lugar de aparecer directamente en la raíz del repositorio. Esta estructura describe el vault de conocimiento y seguimiento del proyecto; no debe confundirse con el entorno de ejecución de Odoo ni con un segundo vault.
+Tras el primer `push`, las notas del diario se agruparon bajo `Multi_Agent_Odoo_Project/` en lugar de aparecer directamente en la raíz del repositorio. Esta estructura describe el vault de conocimiento y seguimiento del proyecto; no debe confundirse con el entorno de ejecución de Odoo ni con un segundo vault.
 
 Las instrucciones puntuales para importar un ZIP no forman parte del conocimiento duradero del proyecto.

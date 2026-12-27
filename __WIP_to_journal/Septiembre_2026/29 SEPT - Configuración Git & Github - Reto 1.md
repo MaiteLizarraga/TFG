@@ -199,16 +199,16 @@ Se reorganizó a:
 
 ```text
 TFG/
-└── Journaling/
+└── Multi_Agent_Odoo_Project/
     └── Septiembre_2026/
         └── Reto 1 - 27, 28 y 29 septiembre 2026.md
 ```
 
-Para ello se creó `Journaling` y se movió la carpeta:
+Para ello se creó `Multi_Agent_Odoo_Project` y se movió la carpeta:
 
 ```bash
-mkdir Journaling
-mv Septiembre_2026 Journaling/
+mkdir Multi_Agent_Odoo_Project
+mv Septiembre_2026 Multi_Agent_Odoo_Project/
 ```
 
 Como el primer commit ya había sido publicado en GitHub, esta reorganización se registró mediante un nuevo commit, en lugar de modificar el commit anterior.
@@ -233,7 +233,7 @@ La estructura relevante es:
 TFG-Odoo-Agentic-AI/
 ├── .git/
 ├── .gitignore
-└── Journaling/
+└── Multi_Agent_Odoo_Project/
     └── Septiembre_2026/
         └── Reto 1 - 27, 28 y 29 septiembre 2026.md
 ```
