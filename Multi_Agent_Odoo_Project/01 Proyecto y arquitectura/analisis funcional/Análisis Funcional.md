@@ -177,7 +177,7 @@ Para el escenario de la POC se presupone que cada incidencia genera un único ev
 
 El orquestador interpreta la información recibida y establece una caracterización inicial. Jev Choice puede clasificar preliminarmente la incidencia en uno de los cinco niveles.
 
-Esta clasificación sirve como orientación inicial. La investigación posterior puede revelar que la incidencia afecta a más áreas o procesos de los inicialmente previstos. Por tanto, el nivel inicial no debe impedir que el orquestador solicite investigaciones adicionales cuando aparezcan nuevas dependencias.
+La clasificación realizada por Jev Choice al inicio de la investigación determina el nivel de complejidad con el que trabajará el sistema durante su ejecución. Este nivel condiciona el alcance de las consultas, las áreas funcionales que se investigan y la coordinación de los agentes. Si durante el proceso aparecen indicios de que la incidencia podría tener un alcance mayor del previsto, el sistema deberá reflejar esta circunstancia en sus hallazgos y conclusiones. Queda pendiente decidir si, en esos casos, se permitirá reevaluar el nivel de complejidad o si se mantendrá necesariamente el asignado al inicio.
 
 La complejidad de investigación debe mantenerse conceptualmente separada de la gravedad o del impacto operativo. Una investigación que requiere relacionar muchas áreas no tiene por qué corresponder siempre a la incidencia de mayor impacto económico u operativo.
 
