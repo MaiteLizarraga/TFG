@@ -53,4 +53,3 @@ La API de Odoo estaba operativa en el entorno del TFG en el momento de la prueba
 
 - [[API JSON-2 de Odoo]]
 - [[API JSON-2 de Odoo]]
-- [[Modelos de compras - purchase.order]]
