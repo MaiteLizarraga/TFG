@@ -218,13 +218,13 @@ La investigación no debe presentar una hipótesis como si fuera un dato confirm
 
 ### 6.5. Consolidación transversal
 
-El orquestador integra los resultados de los agentes para construir una visión transversal de la incidencia.
+El orquestador, implementado sobre LangGraph y apoyado en un LLM para las tareas que requieran interpretación y razonamiento, integra los resultados de los agentes para construir una visión transversal de la incidencia. LangGraph gestiona el estado y el flujo de ejecución; la lógica del orquestador utiliza el LLM para interpretar y relacionar los hallazgos.
 
 Debe relacionar la información de Compras, Inventario, Fabricación y Ventas cuando corresponda, evitando duplicidades y conservando la procedencia de las evidencias.
 
 La consolidación debe permitir reconstruir, por ejemplo, cómo una reducción de disponibilidad de una materia prima puede afectar a las existencias utilizables, a las órdenes de fabricación que necesitan ese componente y a los pedidos de clientes que dependen de los productos terminados.
 
-El orquestador puede detectar lagunas o contradicciones y solicitar nuevas investigaciones antes de cerrar el análisis.
+El orquestador puede identificar lagunas o contradicciones en los resultados y solicitar nuevas investigaciones a los agentes antes de cerrar el análisis.
 
 ### 6.6. Estimación de consecuencias mediante Jev Score
 
