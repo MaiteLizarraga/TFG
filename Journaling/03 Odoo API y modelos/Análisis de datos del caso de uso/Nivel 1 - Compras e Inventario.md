@@ -30,7 +30,7 @@ La tabla concreta, para cada dato o referencia del escenario, qué información 
 | 2 | **Materia prima:** TFG-MP-001 — salmón fresco. | Variante y plantilla del producto, unidad de medida y configuración de seguimiento por lotes. Modelos candidatos: `product.product` y `product.template`; validar los campos reales. | Compras e Inventario: identificación del producto comprado y control de sus existencias. | Producto con la línea del pedido, los movimientos de entrada, las existencias y los lotes correspondientes. | Registro del producto, unidad de medida y referencias a los movimientos y lotes relacionados. | Confirmar que la incidencia afecta al salmón fresco y no a otro producto. | IDs internos de plantilla y variante, referencia lógica, unidad y relaciones comprobadas. | Evaluar la identificación del producto afectado y la consistencia de sus relaciones. | No dar por supuesta la correspondencia entre plantilla y variante; verificarla en Odoo 19. |
 | 3 | **Pedido de compra:** TFG-PO-001 — 3.000 kg de salmón, equivalentes a un día de consumo de referencia. | Pedido, proveedor, estado, línea, producto, cantidad pedida, cantidades recibidas y pendientes, fecha inicialmente prevista y datos disponibles sobre la planificación. Modelos candidatos: `purchase.order` y `purchase.order.line`. | Compras: consulta del pedido y de sus líneas; seguimiento de la entrega pendiente. | Pedido con proveedor, línea de salmón y recepción o movimiento de entrada asociado. | Pedido y línea; cantidades; estado; fecha inicialmente prevista; comunicación del retraso y nueva fecha registrada como dato de incidencia si no existe un campo adecuado en Odoo. | Identificar el retraso de un día comunicado por el proveedor y delimitar el suministro afectado. No afirmar que la nueva fecha está registrada en Odoo si procede de una comunicación externa. | IDs internos del pedido y de la línea, cantidades y fechas existentes, fecha comunicada, duración del retraso y vínculo comprobado con la recepción. | Comprobar que el sistema reconstruye el contexto de aprovisionamiento y distingue los datos de Odoo de la información externa de la incidencia. | La nueva fecha comunicada puede no estar almacenada en Odoo. Su representación técnica se validará; el manifiesto conservará el dato externo cuando corresponda. |
 | 4 | **Recepción y movimientos de entrada** asociados a TFG-PO-001. | Recepción, estado, movimientos, producto, cantidades y ubicaciones de origen/destino que resulten relevantes. Modelos candidatos: `stock.picking` y `stock.move`; validar las relaciones con la compra. | Inventario: seguimiento de la recepción pendiente y de los movimientos de entrada. | Pedido y línea de compra con la recepción y los movimientos realmente generados por Odoo. | Registros de recepción y movimientos; estados y cantidades; vínculos con el pedido y la línea. | Explicar qué recepción corresponde al suministro retrasado y qué cantidad está pendiente de entrada. | IDs internos de recepción y movimientos, estados, cantidades y relaciones verificadas después de aplicar el trigger. | Evaluar la trazabilidad entre Compras e Inventario sin inventar vínculos. | La estructura concreta dependerá del flujo efectivamente generado en Odoo; no presuponer relaciones directas que no se hayan comprobado. |
-| 5 | **Existencias y lotes de salmón.** | Cantidad física, reservada y utilizable por ubicación; lotes, cantidades y fechas de caducidad. Modelos candidatos: `stock.quant` y `stock.lot`; comprobar los campos y reglas de disponibilidad. | Inventario: consulta de existencias, trazabilidad por lotes y cálculo de disponibilidad utilizable. | Producto con quants, ubicaciones y lotes; movimientos que expliquen entradas y salidas relevantes. | Cantidades por ubicación y lote, reservas, caducidades y cálculo reproducible del stock utilizable. | Concluir que, pese al retraso, el stock utilizable sigue siendo suficiente para las necesidades operativas previstas. No presentar como real una ruptura de stock que no se ha producido. | Estado real de existencias tras el trigger: cantidades físicas, reservadas y utilizables, ubicaciones, lotes y fechas de caducidad. | Comprobar que el sistema distingue entre retraso de suministro, stock físico y disponibilidad efectiva. | No escribir directamente en `stock.quant`; la generación y modificación de existencias debe seguir los flujos estándar de Odoo. |
+| 5 | **Existencias y lotes de salmón.** | Existencias físicas, reservadas y disponibles por ubicación y lote; clasificación de ubicaciones y fechas relevantes de caducidad. Modelos candidatos: `stock.quant`, `stock.lot`, `stock.location` y `stock.move.line`; reutilizar `product.product` y `stock.move` de los apartados anteriores. | Inventario: consulta de existencias, disponibilidad por ubicación, seguimiento por lotes y trazabilidad de movimientos. | Variante con quants; quants con ubicaciones y lotes; lotes con producto y quants; líneas de movimiento con movimiento, producto, lote, recepción y ubicaciones. | Quants por ubicación y lote, reservas, fechas de caducidad/retirada y líneas de movimiento que permitan explicar la trazabilidad relevante. | Concluir que, pese al retraso, el stock utilizable sigue siendo suficiente para las necesidades operativas previstas. No presentar como real una ruptura de stock que no se ha producido. | Estado de existencias tras el trigger: cantidades físicas, reservadas y disponibles, ubicaciones internas, lotes y fechas relevantes. | Comprobar que el sistema distingue entre stock físico, stock reservado y stock utilizable, y que no considera disponible el producto situado en ubicaciones no utilizables o en lotes no aptos. | No escribir directamente en `stock.quant`; la generación y modificación de existencias debe seguir los flujos estándar de Odoo. |
 | 6 | **Proveedor alternativo y TFG-PO-002.** | No se requiere recuperar información de este proveedor ni de una oferta/pedido alternativo en este nivel. | Fuera del alcance del nivel 1. | No aplica. | No aplica. | No proponer todavía una alternativa de suministro; esta complejidad se incorpora en el nivel 5. | Confirmación de que TFG-PROV-002 y TFG-PO-002 no forman parte del conjunto de registros de análisis de este nivel. | Comprobar que el análisis respeta el alcance incremental de los niveles. | El proveedor alternativo y TFG-PO-002 se reservan para el nivel 5. |
 
 
@@ -497,7 +497,155 @@ Este recorrido permitirá explicar qué recepción corresponde al suministro afe
 | Efecto del retraso | Determinar cómo se refleja la nueva fecha comunicada en la planificación, sin modificar artificialmente el estado ni las existencias. |
 | Registro real | Consultar los modelos mediante JSON-2 y validar los campos y relaciones con los registros reales de Odoo 19. |
 
-En el nivel 1 no ampliaremos el análisis a `stock.move.line`, al detalle de operaciones por lote ni a la trazabilidad de caducidades. Esos datos se incorporarán cuando sean necesarios para aumentar la complejidad del escenario. Aquí basta con identificar la recepción y los movimientos asociados al pedido, comprobar su estado y cantidades, y determinar qué suministro sigue pendiente de entrada.
+En este apartado nos limitamos a la cabecera de la recepción y a sus movimientos agregados. El detalle de las operaciones por lote, las ubicaciones efectivas y las fechas de caducidad se aborda en el apartado 5, porque es necesario para determinar qué existencias pueden considerarse utilizables.
+
+
+### 5. Existencias y lotes de salmón
+
+**Modelos**
+
+Para determinar qué cantidad de salmón puede utilizarse realmente debemos consultar las existencias detalladas por producto, ubicación y lote. Los modelos principales son:
+
+- `stock.quant` representa las existencias de una variante en una ubicación y, cuando corresponde, en un lote concreto. Es la fuente principal para recuperar las cantidades físicas y reservadas.
+- `stock.lot` representa los lotes del producto y permite consultar su identificación y las fechas relacionadas con su caducidad y retirada.
+- `stock.location` permite interpretar dónde se encuentra cada cantidad y distinguir las ubicaciones internas de las ubicaciones de proveedor, cliente, inventario o tránsito, entre otras.
+- `stock.move.line` contiene el detalle de las operaciones de movimiento, incluida la información del lote y las ubicaciones de origen y destino. Permite reconstruir la trazabilidad que no aparece en el movimiento agregado.
+
+Reutilizaremos `product.product` para identificar la variante concreta de salmón y `stock.move` y `stock.picking` para enlazar las líneas de movimiento con los movimientos y recepciones analizados en el apartado 4.
+
+**Campos de `stock.quant`**
+
+Este modelo será el punto de partida para calcular las existencias por ubicación y lote.
+
+| Campo | Para qué sirve en esta investigación |
+|---|---|
+| `id` | Identificar el registro de existencias. |
+| `product_id` | Identificar la variante de salmón a la que corresponde el quant. |
+| `location_id` | Identificar la ubicación en la que se encuentra la cantidad. |
+| `lot_id` | Identificar el lote al que corresponde la cantidad, si está informada esta relación. |
+| `quantity` | Consultar la cantidad física registrada en esa combinación de producto, ubicación y lote. |
+| `reserved_quantity` | Consultar la cantidad reservada y, por tanto, no libre para nuevas necesidades. |
+| `available_quantity` | Consultar la cantidad disponible calculada por Odoo. La contrastaremos con la cantidad física y las reservas. |
+| `company_id` | Identificar la compañía a la que corresponden las existencias. |
+| `expiration_date` | Consultar la fecha de caducidad asociada al quant, cuando esté informada. |
+| `removal_date` | Consultar la fecha de retirada asociada al quant, cuando esté informada. |
+
+La cantidad física y la reservada deben analizarse conjuntamente. Como comprobación, contrastaremos `available_quantity` con la diferencia entre `quantity` y `reserved_quantity`, teniendo en cuenta el contexto y las reglas de cálculo de Odoo. No sumaremos indiscriminadamente todos los quants: primero filtraremos el producto, la compañía y las ubicaciones pertinentes.
+
+**Campos de `stock.lot`**
+
+Este modelo permite identificar los lotes de salmón y determinar si sus fechas permiten considerar utilizables las cantidades asociadas.
+
+| Campo | Para qué sirve en esta investigación |
+|---|---|
+| `id` | Identificar el lote mediante el ID interno de Odoo. |
+| `name` | Consultar el nombre o código del lote. |
+| `ref` | Consultar una referencia adicional del lote, si está informada. |
+| `product_id` | Comprobar que el lote corresponde a la variante de salmón del escenario. |
+| `company_id` | Identificar la compañía asociada al lote. |
+| `quant_ids` | Recuperar los registros de existencias asociados al lote. |
+| `expiration_date` | Consultar la fecha de caducidad del lote. |
+| `use_date` | Consultar la fecha límite de uso configurada para el lote. |
+| `removal_date` | Consultar la fecha a partir de la cual debe retirarse el lote según la configuración aplicable. |
+| `alert_date` | Consultar la fecha de aviso asociada al lote. |
+| `product_qty` | Consultar la cantidad agregada del lote expuesta por Odoo. La utilizaremos como dato complementario, no como sustituto del detalle de los quants. |
+
+Las fechas no son intercambiables: tendremos que interpretar `expiration_date`, `use_date` y `removal_date` de acuerdo con la configuración de caducidad del producto y las reglas de inventario. La fecha de aviso (`alert_date`) sirve como señal preventiva, pero no determina por sí sola que el producto haya dejado de ser utilizable.
+
+**Campos de `stock.location`**
+
+Necesitamos conocer la naturaleza de cada ubicación antes de sumar sus existencias.
+
+| Campo | Para qué sirve en esta investigación |
+|---|---|
+| `id` | Identificar la ubicación. |
+| `name` | Consultar el nombre de la ubicación. |
+| `complete_name` | Consultar su ruta jerárquica completa dentro de la estructura de ubicaciones. |
+| `usage` | Identificar el tipo de ubicación, por ejemplo interna, proveedor, cliente, inventario o tránsito. |
+| `location_id` | Recuperar la ubicación padre y reconstruir la jerarquía. |
+| `warehouse_id` | Identificar el almacén asociado, cuando esté informado. |
+| `company_id` | Comprobar la compañía asociada a la ubicación. |
+| `quant_ids` | Acceder a los quants asociados a la ubicación. |
+
+Para calcular las existencias utilizables no basta con que una cantidad esté registrada en Odoo: debemos comprobar que se encuentra en una ubicación que forme parte del stock operativo. No consideraremos automáticamente como disponible el producto situado en ubicaciones de proveedor, cliente, inventario o tránsito. La clasificación concreta se realizará a partir del valor real de `usage` y de la estructura de ubicaciones del almacén.
+
+**Campos de `stock.move.line`**
+
+Este modelo permite bajar del movimiento agregado al detalle de las operaciones por lote y ubicación.
+
+| Campo | Para qué sirve en esta investigación |
+|---|---|
+| `id` | Identificar la línea de movimiento. |
+| `move_id` | Recuperar el movimiento agregado al que pertenece la línea. |
+| `picking_id` | Recuperar la recepción u operación de inventario asociada, si está informada. |
+| `product_id` | Identificar la variante de salmón afectada. |
+| `lot_id` | Identificar el lote utilizado en la operación. |
+| `quantity` | Consultar la cantidad registrada en la línea, interpretándola junto con su unidad y estado. |
+| `quantity_product_uom` | Consultar la cantidad expresada en la unidad de medida del producto. |
+| `product_uom_id` | Identificar la unidad de medida de la línea. |
+| `location_id` | Identificar la ubicación de origen. |
+| `location_dest_id` | Identificar la ubicación de destino. |
+| `state` | Comprobar el estado de la línea y distinguir operaciones realizadas de operaciones pendientes o canceladas. |
+| `expiration_date` | Consultar la fecha de caducidad asociada a la línea, cuando esté informada. |
+| `removal_date` | Consultar la fecha de retirada asociada a la línea, cuando esté informada. |
+
+No utilizaremos todas las líneas históricas sin filtrar. Nos centraremos en las correspondientes al producto de este escenario y en los movimientos relevantes para explicar las entradas y salidas que afectan a sus existencias. Para reconstruir el stock actual, la referencia principal seguirá siendo `stock.quant`; las líneas de movimiento aportarán trazabilidad y contexto.
+
+**Relaciones**
+
+| Relación | Modelo relacionado | Relevancia para la investigación |
+|---|---|---|
+| `product.product.stock_quant_ids` | `stock.quant` | **Directa.** Permite acceder a las existencias asociadas a la variante. |
+| `stock.quant.product_id` | `product.product` | **Directa.** Identifica el producto de cada quant. |
+| `stock.quant.location_id` | `stock.location` | **Directa.** Permite conocer dónde se encuentra cada cantidad. |
+| `stock.quant.lot_id` | `stock.lot` | **Directa, si está informada.** Permite asociar las existencias a un lote concreto. |
+| `stock.lot.product_id` | `product.product` | **Directa.** Comprueba a qué variante pertenece el lote. |
+| `stock.lot.quant_ids` | `stock.quant` | **Directa.** Permite recuperar las existencias asociadas al lote. |
+| `stock.location.quant_ids` | `stock.quant` | **Directa.** Permite recuperar las existencias de una ubicación. |
+| `stock.move.move_line_ids` | `stock.move.line` | **Directa.** Permite acceder al detalle de las operaciones del movimiento agregado. |
+| `stock.move.line.move_id` | `stock.move` | **Directa.** Permite volver desde la línea al movimiento agregado. |
+| `stock.move.line.product_id` | `product.product` | **Directa.** Identifica el producto de la operación. |
+| `stock.move.line.lot_id` | `stock.lot` | **Directa, si está informada.** Identifica el lote afectado por la operación. |
+| `stock.move.line.picking_id` | `stock.picking` | **Directa, si está informada.** Permite enlazar la línea con la recepción u operación de inventario. |
+| `stock.move.line.location_id` y `stock.move.line.location_dest_id` | `stock.location` | **Directa.** Permiten reconstruir el recorrido de la cantidad. |
+| `stock.move.line.product_uom_id` | `uom.uom` | **Directa.** Permite interpretar la cantidad registrada en la línea. |
+
+La consulta principal seguirá este recorrido: variante de salmón `product.product` → existencias `stock.quant` → ubicación `stock.location` y lote `stock.lot`. Para explicar cómo se han generado o desplazado esas existencias, podremos recorrer además `stock.move` → `stock.move.line` → lote y ubicaciones.
+
+**Cómo utilizaremos esta información**
+
+La investigación seguirá estos pasos:
+
+1. Recuperar la variante concreta de salmón identificada en el apartado 2 y utilizar su ID interno para consultar `stock.quant`.
+2. Recuperar los quants de esa variante, incluyendo ubicación, lote, cantidad física, cantidad reservada y cantidad disponible.
+3. Consultar las ubicaciones relacionadas y clasificar cada una mediante `usage`. Separar las existencias situadas en ubicaciones internas de las que se encuentren en ubicaciones externas o virtuales.
+4. Recuperar los lotes asociados a los quants y comprobar que pertenecen a la variante de salmón. Consultar sus fechas de caducidad, uso, retirada y aviso.
+5. Contrastar las fechas de los lotes con la fecha de referencia de la investigación y con las reglas de caducidad configuradas para el producto. No consideraremos utilizable una cantidad si las reglas aplicables indican que debe retirarse o que ya ha caducado.
+6. Consultar las líneas de movimiento relevantes para reconstruir, cuando sea necesario, qué operaciones han incorporado o retirado cantidades de cada lote y entre qué ubicaciones.
+7. Calcular el stock utilizable sin duplicar cantidades: partir de los quants de ubicaciones internas, descontar las reservas y excluir las cantidades que no sean utilizables por su ubicación o por las fechas y reglas aplicables.
+8. Comparar el resultado con las necesidades operativas previstas para determinar si el stock existente permite absorber el retraso de un día en la entrega.
+
+Los indicadores agregados de `product.product` (`qty_available`, `free_qty` y `virtual_available`) pueden servir como contraste, pero no sustituyen este análisis por ubicación y lote. En particular, la disponibilidad virtual puede incorporar entradas previstas; no debemos confundirla con el stock físico que ya se encuentra en el almacén.
+
+El trigger del escenario no elimina existencias ni modifica los quants. El análisis debe reflejar el inventario real después de introducir el retraso en la planificación del suministro. La conclusión esperada para este nivel es que, aunque la entrega se retrasa un día, las existencias utilizables siguen cubriendo las necesidades operativas previstas.
+
+**Qué queda pendiente**
+
+| Elemento | Conclusión |
+|---|---|
+| Variante de salmón | Reutilizar el ID interno confirmado en el apartado 2 y comprobar que es el producto de los quants y lotes recuperados. |
+| Existencias físicas | Recuperar los quants de la variante y consultar `quantity` por ubicación y lote. |
+| Reservas | Recuperar `reserved_quantity` y contrastarla con `available_quantity`. |
+| Disponibilidad | Verificar el cálculo de disponibilidad por quant y evitar sumar cantidades de ubicaciones que no formen parte del stock operativo. |
+| Ubicaciones | Recuperar `usage`, `complete_name` y almacén para clasificar correctamente las existencias. |
+| Lotes | Recuperar los lotes asociados y comprobar su relación con la variante de salmón. |
+| Caducidad y retirada | Consultar `expiration_date`, `use_date`, `removal_date` y `alert_date`; confirmar qué reglas se aplican al producto. |
+| Trazabilidad | Recuperar las líneas de movimiento relevantes y contrastar sus lotes, cantidades, estados y ubicaciones con los movimientos del apartado 4. |
+| Unidad de medida | Comprobar que las cantidades de quants y movimientos se expresan en unidades compatibles antes de agregarlas o compararlas. |
+| Cobertura operativa | Calcular el stock utilizable y compararlo con las necesidades previstas durante el retraso de un día. |
+| Registro real | Consultar los modelos mediante JSON-2 y validar los valores y relaciones con los registros reales de Odoo 19. |
+
+En este nivel no necesitamos analizar reglas de reabastecimiento, rutas logísticas ni alternativas de suministro. El objetivo se limita a demostrar, con datos de inventario y trazabilidad por lotes, que el retraso comunicado no deja al proceso sin salmón utilizable.
 
 ## Trigger y condiciones de entrada
 
