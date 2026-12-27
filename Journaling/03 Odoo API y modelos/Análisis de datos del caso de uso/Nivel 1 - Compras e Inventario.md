@@ -599,24 +599,44 @@ No utilizaremos todas las líneas históricas sin filtrar. Nos centraremos en la
 
 **Relaciones**
 
-| Relación | Modelo relacionado | Relevancia para la investigación |
-|---|---|---|
-| `product.product.stock_quant_ids` | `stock.quant` | **Directa.** Permite acceder a las existencias asociadas a la variante. |
-| `stock.quant.product_id` | `product.product` | **Directa.** Identifica el producto de cada quant. |
-| `stock.quant.location_id` | `stock.location` | **Directa.** Permite conocer dónde se encuentra cada cantidad. |
-| `stock.quant.lot_id` | `stock.lot` | **Directa, si está informada.** Permite asociar las existencias a un lote concreto. |
-| `stock.lot.product_id` | `product.product` | **Directa.** Comprueba a qué variante pertenece el lote. |
-| `stock.lot.quant_ids` | `stock.quant` | **Directa.** Permite recuperar las existencias asociadas al lote. |
-| `stock.location.quant_ids` | `stock.quant` | **Directa.** Permite recuperar las existencias de una ubicación. |
-| `stock.move.move_line_ids` | `stock.move.line` | **Directa.** Permite acceder al detalle de las operaciones del movimiento agregado. |
-| `stock.move.line.move_id` | `stock.move` | **Directa.** Permite volver desde la línea al movimiento agregado. |
-| `stock.move.line.product_id` | `product.product` | **Directa.** Identifica el producto de la operación. |
-| `stock.move.line.lot_id` | `stock.lot` | **Directa, si está informada.** Identifica el lote afectado por la operación. |
-| `stock.move.line.picking_id` | `stock.picking` | **Directa, si está informada.** Permite enlazar la línea con la recepción u operación de inventario. |
-| `stock.move.line.location_id` y `stock.move.line.location_dest_id` | `stock.location` | **Directa.** Permiten reconstruir el recorrido de la cantidad. |
-| `stock.move.line.product_uom_id` | `uom.uom` | **Directa.** Permite interpretar la cantidad registrada en la línea. |
+La siguiente tabla recoge las relaciones comprobadas en los inventarios de Odoo 19 que hemos consultado. Se incluyen las relaciones necesarias para conectar las existencias con el producto, la ubicación y el lote, así como las que permiten reconstruir la trazabilidad mediante las líneas de movimiento. No se presuponen campos inversos que no aparezcan en esos inventarios.
 
-La consulta principal seguirá este recorrido: variante de salmón `product.product` → existencias `stock.quant` → ubicación `stock.location` y lote `stock.lot`. Para explicar cómo se han generado o desplazado esas existencias, podremos recorrer además `stock.move` → `stock.move.line` → lote y ubicaciones.
+| Modelo y campo | Modelo relacionado | Campo inverso (cuando consta) | Relevancia para la investigación |
+|---|---|---|---|
+| `stock.quant.product_id` | `product.product` | — | **Esencial.** Identifica la variante a la que corresponden las existencias. |
+| `stock.quant.location_id` | `stock.location` | `stock.location.quant_ids` | **Esencial.** Identifica dónde se encuentra cada cantidad y permite acceder a los quants desde la ubicación. |
+| `stock.quant.lot_id` | `stock.lot` | `stock.lot.quant_ids` | **Esencial, si está informado.** Asocia cada quant con su lote. |
+| `stock.quant.product_uom_id` | `uom.uom` | — | Complementaria. Permite interpretar la cantidad en su unidad de medida. |
+| `stock.quant.company_id` | `res.company` | — | Complementaria. Permite comprobar la compañía de las existencias. |
+| `stock.quant.warehouse_id` | `stock.warehouse` | — | Complementaria. Permite identificar el almacén asociado, cuando esté informado. |
+| `stock.quant.owner_id` | `res.partner` | — | Condicional. Solo es necesaria si debemos distinguir existencias propias de existencias cuyo propietario es un tercero. |
+| `stock.quant.package_id` | `stock.package` | — | Condicional. Solo es necesaria si la identificación del paquete afecta al análisis. |
+| `stock.lot.product_id` | `product.product` | — | **Esencial.** Comprueba que el lote corresponde a la variante de salmón. |
+| `stock.lot.quant_ids` | `stock.quant` | `stock.quant.lot_id` | **Esencial.** Permite recuperar las existencias asociadas al lote. |
+| `stock.lot.location_id` | `stock.location` | — | Complementaria. Permite consultar la ubicación asociada al lote, si está informada; no sustituye la ubicación de cada quant. |
+| `stock.lot.product_uom_id` | `uom.uom` | — | Complementaria. Permite consultar la unidad asociada al lote. |
+| `stock.lot.company_id` | `res.company` | — | Complementaria. Permite comprobar la compañía del lote. |
+| `stock.location.quant_ids` | `stock.quant` | `stock.quant.location_id` | **Esencial.** Permite recuperar las existencias de una ubicación. |
+| `stock.location.location_id` | `stock.location` | — | **Esencial.** Identifica la ubicación padre y permite reconstruir la jerarquía. |
+| `stock.location.child_ids` | `stock.location` | `stock.location.location_id` | **Esencial.** Permite recorrer las ubicaciones descendientes. |
+| `stock.location.incoming_move_line_ids` | `stock.move.line` | `stock.move.line.location_dest_id` | Complementaria. Recupera las líneas cuyo destino es la ubicación. |
+| `stock.location.outgoing_move_line_ids` | `stock.move.line` | `stock.move.line.location_id` | Complementaria. Recupera las líneas cuyo origen es la ubicación. |
+| `stock.location.warehouse_id` | `stock.warehouse` | — | Complementaria. Permite identificar el almacén asociado, cuando esté informado. |
+| `stock.location.company_id` | `res.company` | — | Complementaria. Permite comprobar la compañía de la ubicación. |
+| `stock.move.line.move_id` | `stock.move` | `stock.move.move_line_ids` | **Esencial.** Enlaza la línea detallada con el movimiento agregado. |
+| `stock.move.line.product_id` | `product.product` | — | **Esencial.** Identifica el producto de la operación. |
+| `stock.move.line.lot_id` | `stock.lot` | — | **Esencial, si está informado.** Identifica el lote afectado por la operación. |
+| `stock.move.line.location_id` | `stock.location` | `stock.location.outgoing_move_line_ids` | **Esencial.** Identifica la ubicación de origen. |
+| `stock.move.line.location_dest_id` | `stock.location` | `stock.location.incoming_move_line_ids` | **Esencial.** Identifica la ubicación de destino. |
+| `stock.move.line.picking_id` | `stock.picking` | — | Complementaria. Enlaza la línea con la transferencia o recepción, cuando esté informada. |
+| `stock.move.line.product_uom_id` | `uom.uom` | — | Complementaria. Permite interpretar la cantidad registrada en la línea. |
+| `stock.move.line.company_id` | `res.company` | — | Complementaria. Permite comprobar la compañía de la operación. |
+
+La relación `stock.location.child_ids` utiliza como inversa `stock.location.location_id`; por tanto, la jerarquía puede recorrerse desde la ubicación padre o desde cada ubicación hija. Para las líneas de movimiento, las relaciones inversas `incoming_move_line_ids` y `outgoing_move_line_ids` permiten recuperar, respectivamente, las operaciones que tienen esa ubicación como destino u origen.
+
+No incluimos `stock.location.child_internal_location_ids`: para este análisis podemos reconstruir la jerarquía mediante `location_id` y `child_ids`, y clasificar las ubicaciones con el campo `usage`. Tampoco incluimos relaciones de reglas de ubicación, estrategias de retirada, categorías de almacenamiento o cuentas de valoración, porque no son necesarias para determinar el stock utilizable en este nivel. Las relaciones de propietario y paquete de `stock.quant` quedan condicionadas a que esos datos afecten a la interpretación de las existencias.
+
+La consulta principal seguirá este recorrido: variante de salmón `product.product` → `stock.quant` → ubicación `stock.location` y lote `stock.lot`. Para explicar cómo se han generado o desplazado esas existencias, podremos recorrer además `stock.move` → `stock.move.line` → lote y ubicaciones. En esta última parte utilizaremos las relaciones confirmadas `stock.move.move_line_ids` y `stock.move.line.move_id`.
 
 **Cómo utilizaremos esta información**
 
