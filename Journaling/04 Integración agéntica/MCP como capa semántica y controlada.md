@@ -41,7 +41,7 @@ LangGraph Orchestrator
       ├── ManufacturingAgent ┤
       └── SalesAgent ────────┘
                  │
-           Clientes MCP
+       Cliente MCP de LangGraph
                  │
           Streamable HTTP
                  │
@@ -82,9 +82,10 @@ La versión concreta del SDK deberá fijarse después de comprobar su compatibil
 Se utilizará **Streamable HTTP** como transporte inicial.
 
 - El servidor MCP se ejecutará como un proceso independiente del orquestador.
-- Los agentes accederán a él mediante clientes MCP integrados en el flujo de LangGraph.
-- El endpoint HTTP permitirá que varios clientes utilicen el mismo servidor.
-- El despliegue podrá realizarse en un contenedor Docker independiente.
+- LangGraph actuará como cliente MCP y se comunicará con el servidor mediante Streamable HTTP.
+- LangGraph gestionará el acceso a las herramientas MCP y proporcionará a cada agente únicamente el subconjunto autorizado para su ámbito.
+- Los agentes no establecerán conexiones MCP independientes: invocarán las herramientas que LangGraph les haya puesto a disposición, y LangGraph gestionará esas invocaciones a través de su integración cliente MCP.
+- El servidor podrá atender a varios clientes y se desplegará en un contenedor Docker independiente.
 
 El transporte `stdio` es una alternativa válida para pruebas locales o para escenarios en los que el cliente inicia el servidor como subproceso, pero no será el transporte de referencia de la arquitectura desplegada.
 
@@ -178,7 +179,9 @@ El usuario técnico deberá disponer únicamente de los permisos de lectura nece
 
 ## 8. Integración con LangGraph
 
-Los agentes utilizarán clientes MCP para descubrir y consumir las herramientas del servidor. Se aprovechará el soporte de integración MCP disponible en el ecosistema LangChain/LangGraph para adaptar las herramientas MCP al formato de herramientas utilizado por los agentes.
+LangGraph utilizará un cliente MCP para conectarse al servidor y descubrir o cargar las herramientas disponibles. Se aprovechará el soporte de integración MCP del ecosistema LangChain/LangGraph para adaptar esas herramientas al formato utilizado por los agentes.
+
+La conexión MCP la gestiona LangGraph; no se establece una conexión independiente entre cada agente y el servidor. LangGraph controla qué herramientas se incorporan al conjunto disponible para cada agente y canaliza sus invocaciones a través de la integración cliente MCP. Por tanto, los agentes deciden qué herramienta utilizar y con qué parámetros, pero no gestionan directamente el transporte ni la conexión con el servidor MCP.
 
 No se desarrollará inicialmente un adaptador propio entre MCP y LangGraph si la integración disponible cubre las necesidades del proyecto.
 
