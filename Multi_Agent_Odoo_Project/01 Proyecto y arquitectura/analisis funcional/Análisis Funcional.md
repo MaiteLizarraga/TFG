@@ -134,7 +134,7 @@ Un agente puede necesitar información relacionada con otras áreas para complet
 
 Jev se utiliza como mecanismo de clasificación y estimación estructurada, no como agente de investigación ni como coordinador.
 
-- **Jev Choice:** realiza una clasificación preliminar de la incidencia en uno de los cinco niveles de complejidad definidos. Su resultado aporta contexto inicial, pero no determina por sí solo qué agentes deben intervenir ni sustituye el routing del orquestador.
+- **Jev Choice:** realiza obligatoriamente la clasificación inicial de la incidencia en uno de los cinco niveles de complejidad definidos. Es el primer paso que ejecuta el orquestador tras recibir el evento, antes de iniciar cualquier otra actividad de investigación. El nivel asignado condiciona el alcance de la investigación y la intervención de los agentes; no sustituye la coordinación del orquestador.
 - **Jev Score:** estima probabilidades asociadas a consecuencias concretas después de recopilar información. Por ejemplo, la probabilidad de que una orden de fabricación se interrumpa o de que un pedido de venta incumpla su fecha comprometida.
 
 Las estimaciones de Score son probabilísticas, no hechos confirmados ni decisiones. Deben interpretarse junto con las evidencias y limitaciones de la investigación.
@@ -175,17 +175,14 @@ Para el escenario de la POC se presupone que cada incidencia genera un único ev
  
 ### 6.2. Caracterización inicial y clasificación
 
-El orquestador interpreta la información recibida y establece una caracterización inicial. Jev Choice puede clasificar preliminarmente la incidencia en uno de los cinco niveles.
+El orquestador recibe el evento y, como primera actuación, ejecuta obligatoriamente Jev Choice para clasificar la incidencia en uno de los cinco niveles de complejidad definidos. No se realizará ninguna otra actividad de investigación antes de obtener esta clasificación.
 
-La clasificación realizada por Jev Choice al inicio de la investigación determina el nivel de complejidad con el que trabajará el sistema durante su ejecución. Este nivel condiciona el alcance de las consultas, las áreas funcionales que se investigan y la coordinación de los agentes. Si durante el proceso aparecen indicios de que la incidencia podría tener un alcance mayor del previsto, el sistema deberá reflejar esta circunstancia en sus hallazgos y conclusiones. Queda pendiente decidir si, en esos casos, se permitirá reevaluar el nivel de complejidad o si se mantendrá necesariamente el asignado al inicio.
+El nivel asignado determina el perfil de complejidad con el que trabajará el sistema y condiciona el alcance de las consultas, las áreas funcionales que se investigan y la coordinación de los agentes. En principio, el nivel inicial se mantiene durante toda la investigación y no se contempla asignar un nivel final de complejidad al cierre. No obstante, queda abierta la decisión de permitir una reevaluación del nivel durante la investigación.
 
-La complejidad de investigación debe mantenerse conceptualmente separada de la gravedad o del impacto operativo. Una investigación que requiere relacionar muchas áreas no tiene por qué corresponder siempre a la incidencia de mayor impacto económico u operativo.
+La complejidad de investigación se mantiene separada de la gravedad, la urgencia y el impacto operativo. El sistema no aplicará una escala independiente para valorar estas dimensiones: su valoración corresponde a la persona que revise el resultado mediante el Human in the Loop (HITL).
 
-**Preguntas abiertas:**
-- ¿La clasificación de Choice será siempre obligatoria o podrá omitirse cuando el evento ya aporte suficiente información?
-- ¿Se permitirá revisar la clasificación inicial durante la investigación? ¿Se conservará la clasificación inicial y la final?
-- ¿Se asignará un nivel final de complejidad al cerrar la investigación o los niveles serán únicamente perfiles experimentales?
-- ¿Se definirá una escala separada para gravedad, urgencia o impacto operativo? Actualmente no está cerrada.
+**Pregunta abierta:**
+- ¿Se permitirá reevaluar el nivel de complejidad asignado inicialmente durante la investigación o se mantendrá necesariamente hasta el cierre?
 
 ### 6.3. Planificación de la investigación
 
@@ -504,7 +501,7 @@ Los siguientes requisitos expresan el comportamiento que deberá satisfacer la P
 | RF-01 | El sistema deberá recibir una notificación o solicitud que permita iniciar una investigación de incidencia. | Obligatorio |
 | RF-02 | El sistema deberá identificar y mantener un identificador para cada investigación. | Obligatorio |
 | RF-03 | El sistema deberá caracterizar la incidencia a partir del contexto disponible. | Obligatorio |
-| RF-04 | El sistema deberá poder clasificar preliminarmente la complejidad mediante los cinco niveles definidos. | Previsto |
+| RF-04 | El orquestador deberá ejecutar obligatoriamente Jev Choice como primer paso de la investigación para asignar uno de los cinco niveles de complejidad definidos. | Obligatorio |
 | RF-05 | El orquestador deberá determinar qué áreas funcionales y agentes deben intervenir. | Obligatorio |
 | RF-06 | El orquestador deberá coordinar a los agentes y recibir sus resultados, sin comunicación directa entre agentes. | Obligatorio |
 | RF-07 | Cada agente deberá investigar su ámbito funcional y devolver resultados estructurados. | Obligatorio |
