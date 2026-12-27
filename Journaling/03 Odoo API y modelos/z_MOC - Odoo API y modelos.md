@@ -18,7 +18,6 @@ tags:
 - [[Primera consulta a la API JSON-2]]
 
 ## Modelos y estructura de Odoo
-- [[Modelos de compras - purchase.order]]
 - [[Dependencias de módulos Odoo y datos de negocio]]
 - [[Análisis de datos del caso de uso/Inventario del esquema de Odoo]]
 
@@ -30,9 +29,8 @@ tags:
 - [[Análisis de datos del caso de uso/Nivel 5 - Alternativas de suministro]]
 
 ## Datos de prueba
-- [[Caso de Uso a Implementar]]
 - [[Carga de datos dummy]]
-
+- [[Caso de Uso a Implementar]]
 ## Modelos de interés
 - `res.partner`
 - `product.template` y `product.product`
