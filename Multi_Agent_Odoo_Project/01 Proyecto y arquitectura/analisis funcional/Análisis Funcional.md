@@ -152,16 +152,27 @@ Sus resultados se presentan como perspectivas complementarias y diferenciadas de
 
 ### 6.1. Inicio de la investigación
 
-La investigación se inicia a partir de una incidencia detectada o comunicada. ==🟡El diseño actual contempla que Odoo pueda activar el flujo mediante una regla de automatización y una notificación al sistema externo[^2].==
+La investigación se inicia automáticamente cuando una incidencia genera un evento en Odoo que activa una regla de automatización (*Automation Rule*). Esta regla envía una petición HTTP mediante un webhook al servicio FastAPI, que recibe el evento e inicializa la ejecución del grafo de LangGraph, responsable de coordinar la investigación.
 
-La información inicial debe permitir identificar, al menos, que existe una incidencia que requiere investigación. El sistema deberá asociarla a un identificador y conservar el contexto de inicio.
+El alcance de la POC contempla el inicio automático a partir de eventos de Odoo. No se prevé un mecanismo adicional de inicio manual.
 
-**Preguntas abiertas:**
-- ¿El inicio de la POC será exclusivamente automático mediante un evento de Odoo, o también se permitirá iniciar una investigación manualmente?
-- ¿Qué datos mínimos incluirá el evento inicial: producto, proveedor, pedido, tipo de incidencia, fecha, descripción, registro de origen u otros?
-- ¿Se investigará una incidencia por evento o será necesario agrupar varios eventos relacionados?
-- ¿Cómo se tratarán las notificaciones duplicadas o los eventos repetidos de una misma incidencia?
+Cada evento dará lugar a una investigación independiente: **un evento equivale a una incidencia**. No se contempla agrupar varios eventos en una misma investigación.
 
+El evento inicial debe incluir la información necesaria para identificar su origen y permitir que el sistema recupere el contexto de la incidencia. Como mínimo, se propone transmitir:
+
+- **Identificador del evento:** referencia única para relacionar la notificación con la ejecución.
+- **Tipo de evento:** código o descripción del evento que ha activado la regla.
+- **Fecha y hora:** momento en que se ha producido o detectado el evento.
+- **Registro de origen:** modelo de Odoo e identificador del registro que ha desencadenado la notificación.
+- **Referencias relacionadas:** identificadores de otros registros directamente vinculados a la incidencia, únicamente cuando sean necesarios para localizar su contexto inicial.
+- **Descripción o motivo:** información breve sobre la incidencia, cuando no pueda deducirse directamente del tipo de evento y del registro de origen.
+
+El evento no necesita transportar todos los datos de negocio (por ejemplo, la ficha completa del producto, los datos del proveedor o el detalle del pedido). Es suficiente con transmitir las referencias necesarias para que el sistema multiagente consulte la información actualizada mediante la API JSON-2 de Odoo. Así se evita duplicar información del ERP en el mensaje inicial.
+
+La composición definitiva del payload dependerá del trigger concreto y del modelo de Odoo sobre el que se configure la regla de automatización. Por tanto, los campos anteriores constituyen el contenido funcional mínimo propuesto, no un contrato técnico cerrado.
+
+Para el escenario de la POC se presupone que cada incidencia genera un único evento de inicio. No se contempla implementar un mecanismo específico de agrupación ni de tratamiento de notificaciones duplicadas o repetidas.
+ 
 ### 6.2. Caracterización inicial y clasificación
 
 El orquestador interpreta la información recibida y establece una caracterización inicial. Jev Choice puede clasificar preliminarmente la incidencia en uno de los cinco niveles.
