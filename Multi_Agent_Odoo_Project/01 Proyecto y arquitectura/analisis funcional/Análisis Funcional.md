@@ -306,11 +306,11 @@ Las tres perspectivas principales deben mantenerse diferenciadas: recomendacione
 
 La persona usuaria podrá revisar la información y decidir qué hacer. En esta POC, la aceptación de una propuesta no desencadena una operación automática en Odoo.
 
-**Preguntas abiertas:**
-- ¿La interfaz permitirá registrar la decisión humana (aceptada, rechazada, modificada, pendiente) o solo mostrará el análisis?
-- ¿Se recogerá una justificación o comentario de la persona usuaria?
-- ¿Se necesitarán perfiles de usuario o permisos diferenciados para consultar investigaciones?
-- ¿Qué información se mostrará inicialmente y qué detalle quedará disponible bajo demanda?
+En el alcance actual, la interfaz tendrá una función de consulta y presentación. La persona usuaria podrá revisar el análisis completo y decidir cómo actuar, pero no se registrará su decisión ni se recogerán comentarios o justificaciones. Tampoco habrá un mecanismo de interacción o retroalimentación entre la persona usuaria y el orquestador.
+
+La POC no contempla autenticación, inicio de sesión, perfiles de usuario ni permisos diferenciados. Se mostrarán los resultados y la información recuperada que estén disponibles, incluyendo la recomendación del orquestador, el veredicto del LLM-as-a-Judge y el resultado de la optimización matemática, además de las evidencias y el resto de contenidos de la investigación.
+
+El registro de decisiones humanas, la recogida de comentarios y la incorporación de mecanismos de interacción, así como la gestión de usuarios y permisos, quedan fuera del alcance inicial y se consideran posibles evoluciones futuras.
 
 ## 7. Escenario funcional de referencia
 
