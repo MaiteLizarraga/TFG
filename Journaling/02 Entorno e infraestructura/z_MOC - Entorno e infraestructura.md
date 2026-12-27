@@ -17,4 +17,3 @@ tags:
 
 ## Configuración funcional
 - [[Instalación de los módulos funcionales]]
-- [[Carga de datos dummy]]
