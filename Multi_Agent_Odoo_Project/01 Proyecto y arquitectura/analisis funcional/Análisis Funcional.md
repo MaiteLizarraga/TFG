@@ -336,9 +336,9 @@ Estos datos describen el escenario de referencia conocido. La configuración exa
 
 La documentación de datos del escenario describe una situación inicial estable, con existencias suficientes para dos días de consumo de los ingredientes. La incidencia desencadenante es un **retraso en la entrega de salmón fresco por parte del proveedor principal, Atlántico Fresh Foods, S.L.**, que reduce la disponibilidad de suministro prevista. Por tanto, el retraso del proveedor y la reducción de disponibilidad no son incidencias distintas: la segunda es la consecuencia del primero.
 
-En el nivel 1, el proveedor comunica un retraso de un día respecto a la fecha de entrega prevista del pedido TFG-PO-001. Tras aplicar el trigger, todavía queda suficiente salmón utilizable para cubrir las necesidades operativas previstas. El sistema debe identificar la incidencia, reconstruir su relación con Compras e Inventario y concluir que todavía no existe impacto sobre fabricación ni ventas. La duración y el alcance del retraso en los niveles siguientes se definirán como parámetros del mismo trigger reutilizable al concretar cada variante experimental; no se implementará un trigger distinto por nivel.
+==🟢En el nivel 1,== el proveedor comunica un retraso de un día respecto a la fecha de entrega prevista del pedido TFG-PO-001. Tras aplicar el trigger, todavía queda suficiente salmón utilizable para cubrir las necesidades operativas previstas. El sistema debe identificar la incidencia, reconstruir su relación con Compras e Inventario y concluir que todavía no existe impacto sobre fabricación ni ventas. ==🔵La duración y el alcance del retraso en los niveles siguientes se definirán como parámetros del mismo trigger reutilizable al concretar cada variante experimental; no se implementará un trigger distinto por nivel.==
 
-La nueva fecha comunicada por el proveedor no se considerará automáticamente registrada en Odoo: se comprobará si puede representarse mediante los campos y flujos disponibles o si debe conservarse como información externa asociada a la incidencia.
+==🔵La nueva fecha comunicada por el proveedor no se considerará automáticamente registrada en Odoo: se comprobará si puede representarse mediante los campos y flujos disponibles o si debe conservarse como información externa asociada a la incidencia.==
 
 ### 7.3. Niveles de complejidad
 
@@ -444,86 +444,86 @@ La investigación necesita relacionar información de diferentes entidades del E
 
 La disponibilidad concreta de cada dato depende de la configuración de Odoo y de los datos sintéticos preparados para la POC. El análisis funcional no presupone que cualquier campo o relación esté disponible sin validación.
 
-### 8.1. Calidad y suficiencia de la información
+### ==🔵8.1. Calidad y suficiencia de la información==
 
-El sistema debe contemplar que los datos consultados puedan ser incompletos, contradictorios, desactualizados o insuficientes para alcanzar una conclusión.
+==🔵El sistema debe contemplar que los datos consultados puedan ser incompletos, contradictorios, desactualizados o insuficientes para alcanzar una conclusión.==
 
-En esos casos deberá:
+==🔵En esos casos deberá:==
 
-- Indicar qué información falta.
-- Identificar las conclusiones que no pueden confirmarse.
-- Diferenciar los hechos observados de las inferencias.
-- Evitar completar datos ausentes mediante suposiciones presentadas como hechos.
-- Explicitar las limitaciones que afecten a las propuestas.
+- ==🔵Indicar qué información falta.==
+- ==🔵Identificar las conclusiones que no pueden confirmarse.==
+- ==🔵Diferenciar los hechos observados de las inferencias.==
+- ==🔵Evitar completar datos ausentes mediante suposiciones presentadas como hechos.==
+- ==🔵Explicitar las limitaciones que afecten a las propuestas.==
 
-**Preguntas abiertas:**
-- ¿Qué criterio funcional determinará que una fuente de información es suficientemente fiable o actual?
-- ¿Cómo se resolverán discrepancias entre documentos o estados relacionados?
-- ¿Qué antigüedad máxima se considerará aceptable para determinados datos?
-- ¿Se permitirá concluir una investigación con información incompleta, siempre que se identifiquen sus limitaciones?
+==🔵**Preguntas abiertas:**==
+- ==🔵¿Qué criterio funcional determinará que una fuente de información es suficientemente fiable o actual?==
+- ==🔵¿Cómo se resolverán discrepancias entre documentos o estados relacionados?==
+- ==🔵¿Qué antigüedad máxima se considerará aceptable para determinados datos?==
+- ==🔵¿Se permitirá concluir una investigación con información incompleta, siempre que se identifiquen sus limitaciones?==
 
-## 9. Resultado funcional: IncidentAnalysis
+## ==🔵9. Resultado funcional: IncidentAnalysis==
 
-El resultado consolidado de la investigación se denomina `IncidentAnalysis`. Funcionalmente representa el expediente estructurado de una investigación y debe permitir comprender qué ha ocurrido, qué información se ha consultado, qué relaciones se han identificado y qué propuestas se derivan de los hallazgos.
+==🔵El resultado consolidado de la investigación se denomina `IncidentAnalysis`. Funcionalmente representa el expediente estructurado de una investigación y debe permitir comprender qué ha ocurrido, qué información se ha consultado, qué relaciones se han identificado y qué propuestas se derivan de los hallazgos.==
 
-Como mínimo, debe contemplar los siguientes contenidos funcionales:
+==🔵Como mínimo, debe contemplar los siguientes contenidos funcionales:==
 
-1. **Identificación:** identificador de la investigación y referencia a la incidencia de origen.
-2. **Caracterización:** descripción de la incidencia, clasificación preliminar y contexto conocido.
-3. **Alcance:** áreas, procesos y registros afectados o potencialmente afectados.
-4. **Investigación:** consultas realizadas y agentes que han contribuido, con sus resultados.
-5. **Evidencias:** datos recuperados, registros de origen y relación con los hallazgos.
-6. **Hechos e inferencias:** separación explícita entre información observada, hipótesis y conclusiones derivadas.
-7. **Relaciones:** dependencias reconstruidas entre proveedores, compras, inventario, fabricación, productos y ventas.
-8. **Consecuencias:** impactos confirmados o potenciales, con sus condiciones e incertidumbres.
-9. **Estimaciones:** preguntas y resultados probabilísticos de Jev Score, claramente identificados como estimaciones.
-10. **Propuestas:** alternativas recomendadas, justificación, consecuencias, restricciones y datos pendientes.
-11. **Limitaciones:** información ausente, contradicciones, supuestos y aspectos no verificables.
-12. **Evaluaciones:** resultados del LLM-as-a-Judge y del optimizador, almacenados o presentados de forma diferenciada respecto al análisis original.
-13. **Estado:** situación de la investigación y resultado de su revisión, si se decide registrar la decisión humana.
+1. ==🔵**Identificación:** identificador de la investigación y referencia a la incidencia de origen.==
+2. ==🔵**Caracterización:** descripción de la incidencia, clasificación preliminar y contexto conocido.==
+3. ==🔵**Alcance:** áreas, procesos y registros afectados o potencialmente afectados.==
+4. ==🔵**Investigación:** consultas realizadas y agentes que han contribuido, con sus resultados.==
+5. ==🔵**Evidencias:** datos recuperados, registros de origen y relación con los hallazgos.==
+6. ==🔵**Hechos e inferencias:** separación explícita entre información observada, hipótesis y conclusiones derivadas.==
+7. ==🔵**Relaciones:** dependencias reconstruidas entre proveedores, compras, inventario, fabricación, productos y ventas.==
+8. ==🔵**Consecuencias:** impactos confirmados o potenciales, con sus condiciones e incertidumbres.==
+9. ==🔵**Estimaciones:** preguntas y resultados probabilísticos de Jev Score, claramente identificados como estimaciones.==
+10. ==🔵**Propuestas:** alternativas recomendadas, justificación, consecuencias, restricciones y datos pendientes.==
+11. ==🔵**Limitaciones:** información ausente, contradicciones, supuestos y aspectos no verificables.==
+12. ==🔵**Evaluaciones:** resultados del LLM-as-a-Judge y del optimizador, almacenados o presentados de forma diferenciada respecto al análisis original.==
+13. ==🔵**Estado:** situación de la investigación y resultado de su revisión, si se decide registrar la decisión humana.==
 
-Esta lista define el contenido funcional esperado, no el esquema técnico definitivo ni la decisión de persistencia.
+==🔵Esta lista define el contenido funcional esperado, no el esquema técnico definitivo ni la decisión de persistencia.==
 
-No se contempla almacenar cadenas de pensamiento (*Chain of Thought*) de los modelos. La trazabilidad funcional se basa en consultas, evidencias, resultados, procedencia y justificaciones explícitas.
+==🔵No se contempla almacenar cadenas de pensamiento (*Chain of Thought*) de los modelos. La trazabilidad funcional se basa en consultas, evidencias, resultados, procedencia y justificaciones explícitas.==
 
-**Preguntas abiertas:**
-- ¿Qué estados funcionales tendrá una investigación (por ejemplo, recibida, en curso, pendiente de información, completada, fallida, revisada)?
-- ¿Se permitirá reabrir una investigación ya completada cuando cambien los datos?
-- ¿Las evaluaciones se incorporarán al mismo expediente o se mantendrán como resultados asociados e independientes?
-- ¿La decisión humana se registrará dentro de `IncidentAnalysis` o en un objeto separado?
-- ¿Qué nivel de detalle de consultas y evidencias necesita conservarse para que la investigación sea auditable?
+==🔵**Preguntas abiertas:**==
+- ==🔵¿Qué estados funcionales tendrá una investigación (por ejemplo, recibida, en curso, pendiente de información, completada, fallida, revisada)?==
+- ==🔵¿Se permitirá reabrir una investigación ya completada cuando cambien los datos?==
+- ==🔵¿Las evaluaciones se incorporarán al mismo expediente o se mantendrán como resultados asociados e independientes?==
+- ==🔵¿La decisión humana se registrará dentro de `IncidentAnalysis` o en un objeto separado?==
+- ==🔵¿Qué nivel de detalle de consultas y evidencias necesita conservarse para que la investigación sea auditable?==
 
-## 10. Requisitos funcionales
+## ==🟠10. Requisitos funcionales==
 
-Los siguientes requisitos expresan el comportamiento que deberá satisfacer la POC. Se podrán refinar durante el análisis detallado y convertir posteriormente en casos de prueba.
+==🟠Los siguientes requisitos expresan el comportamiento que deberá satisfacer la POC. Se podrán refinar durante el análisis detallado y convertir posteriormente en casos de prueba.==
 
-| ID | Requisito funcional | Prioridad |
+| ==🟠ID== | ==🟠Requisito funcional== | ==🟠Prioridad== |
 |---|---|---|
-| RF-01 | El sistema deberá recibir una notificación o solicitud que permita iniciar una investigación de incidencia. | Obligatorio |
-| RF-02 | El sistema deberá identificar y mantener un identificador para cada investigación. | Obligatorio |
-| RF-03 | El sistema deberá caracterizar la incidencia a partir del contexto disponible. | Obligatorio |
-| RF-04 | El orquestador deberá ejecutar obligatoriamente Jev Choice como primer paso de la investigación para asignar uno de los cinco niveles de complejidad definidos. | Obligatorio |
-| RF-05 | El orquestador deberá determinar qué áreas funcionales y agentes deben intervenir. | Obligatorio |
-| RF-06 | El orquestador deberá coordinar a los agentes y recibir sus resultados, sin comunicación directa entre agentes. | Obligatorio |
-| RF-07 | Cada agente deberá investigar su ámbito funcional y devolver resultados estructurados. | Obligatorio |
-| RF-08 | El sistema deberá consultar información de Compras, Inventario, Fabricación y Ventas cuando sea relevante para la incidencia. | Obligatorio |
-| RF-09 | El sistema deberá relacionar registros y procesos de distintas áreas para reconstruir las dependencias de la incidencia. | Obligatorio |
-| RF-10 | El sistema deberá identificar y conservar evidencias que respalden los hallazgos. | Obligatorio |
-| RF-11 | El sistema deberá diferenciar hechos observados, inferencias, hipótesis e información pendiente. | Obligatorio |
-| RF-12 | El sistema deberá identificar contradicciones, datos ausentes o insuficientes que limiten la investigación. | Obligatorio |
-| RF-13 | El orquestador deberá poder solicitar investigaciones adicionales cuando los resultados sean insuficientes o aparezcan nuevas dependencias. | Previsto |
-| RF-14 | El sistema deberá elaborar conclusiones sobre el alcance y las posibles consecuencias de la incidencia. | Obligatorio |
-| RF-15 | El sistema deberá generar propuestas de actuación fundamentadas en las evidencias disponibles. | Obligatorio |
-| RF-16 | El sistema deberá permitir incorporar estimaciones probabilísticas de Jev Score sobre consecuencias concretas. | Previsto |
-| RF-17 | El sistema deberá consolidar los resultados en un objeto funcional `IncidentAnalysis`. | Obligatorio |
-| RF-18 | El sistema deberá evaluar la calidad semántica del análisis consolidado mediante un LLM-as-a-Judge independiente. | Obligatorio |
-| RF-19 | El sistema deberá evaluar mediante optimización matemática las propuestas que puedan formalizarse bajo las condiciones del escenario. | Obligatorio |
-| RF-20 | El sistema deberá distinguir las recomendaciones originales de los resultados de los evaluadores. | Obligatorio |
-| RF-21 | El sistema deberá presentar el análisis, las evidencias, las propuestas y las evaluaciones para revisión humana. | Obligatorio |
-| RF-22 | El sistema no deberá ejecutar modificaciones ni transacciones en Odoo en el alcance inicial. | Obligatorio |
-| RF-23 | El sistema deberá mantener la procedencia de las evidencias y la justificación de las conclusiones. | Obligatorio |
-| RF-24 | El sistema deberá indicar cuándo una propuesta no puede evaluarse mediante el modelo matemático, sin clasificarla por ello como inviable. | Obligatorio |
-| RF-25 | El sistema deberá poder completar la investigación en los cinco niveles del escenario experimental, dentro de las condiciones de datos definidas. | Obligatorio |
+| ==🟠RF-01== | ==🟠El sistema deberá recibir una notificación o solicitud que permita iniciar una investigación de incidencia.== | ==🟠Obligatorio== |
+| ==🟠RF-02== | ==🟠El sistema deberá identificar y mantener un identificador para cada investigación.== | ==🟠Obligatorio== |
+| ==🟠RF-03== | ==🟠El sistema deberá caracterizar la incidencia a partir del contexto disponible.== | ==🟠Obligatorio== |
+| ==🟠RF-04== | ==🟠El orquestador deberá ejecutar obligatoriamente Jev Choice como primer paso de la investigación para asignar uno de los cinco niveles de complejidad definidos.== | ==🟠Obligatorio== |
+| ==🟠RF-05== | ==🟠El orquestador deberá determinar qué áreas funcionales y agentes deben intervenir.== | ==🟠Obligatorio== |
+| ==🟠RF-06== | ==🟠El orquestador deberá coordinar a los agentes y recibir sus resultados, sin comunicación directa entre agentes.== | ==🟠Obligatorio== |
+| ==🟠RF-07== | ==🟠Cada agente deberá investigar su ámbito funcional y devolver resultados estructurados.== | ==🟠Obligatorio== |
+| ==🟠RF-08== | ==🟠El sistema deberá consultar información de Compras, Inventario, Fabricación y Ventas cuando sea relevante para la incidencia.== | ==🟠Obligatorio== |
+| ==🟠RF-09== | ==🟠El sistema deberá relacionar registros y procesos de distintas áreas para reconstruir las dependencias de la incidencia.== | ==🟠Obligatorio== |
+| ==🟠RF-10== | ==🟠El sistema deberá identificar y conservar evidencias que respalden los hallazgos.== | ==🟠Obligatorio== |
+| ==🟠RF-11== | ==🟠El sistema deberá diferenciar hechos observados, inferencias, hipótesis e información pendiente.== | ==🟠Obligatorio== |
+| ==🟠RF-12== | ==🟠El sistema deberá identificar contradicciones, datos ausentes o insuficientes que limiten la investigación.== | ==🟠Obligatorio== |
+| ==🟠RF-13== | ==🟠El orquestador deberá poder solicitar investigaciones adicionales cuando los resultados sean insuficientes o aparezcan nuevas dependencias.== | ==🟠Previsto== |
+| ==🟠RF-14== | ==🟠El sistema deberá elaborar conclusiones sobre el alcance y las posibles consecuencias de la incidencia.== | ==🟠Obligatorio== |
+| ==🟠RF-15== | ==🟠El sistema deberá generar propuestas de actuación fundamentadas en las evidencias disponibles.== | ==🟠Obligatorio== |
+| ==🟠RF-16== | ==🟠El sistema deberá permitir incorporar estimaciones probabilísticas de Jev Score sobre consecuencias concretas.== | ==🟠Previsto== |
+| ==🟠RF-17== | ==🟠El sistema deberá consolidar los resultados en un objeto funcional `IncidentAnalysis`.== | ==🟠Obligatorio== |
+| ==🟠RF-18== | ==🟠El sistema deberá evaluar la calidad semántica del análisis consolidado mediante un LLM-as-a-Judge independiente.== | ==🟠Obligatorio== |
+| ==🟠RF-19== | ==🟠El sistema deberá evaluar mediante optimización matemática las propuestas que puedan formalizarse bajo las condiciones del escenario.== | ==🟠Obligatorio== |
+| ==🟠RF-20== | ==🟠El sistema deberá distinguir las recomendaciones originales de los resultados de los evaluadores.== | ==🟠Obligatorio== |
+| ==🟠RF-21== | ==🟠El sistema deberá presentar el análisis, las evidencias, las propuestas y las evaluaciones para revisión humana.== | ==🟠Obligatorio== |
+| ==🟠RF-22== | ==🟠El sistema no deberá ejecutar modificaciones ni transacciones en Odoo en el alcance inicial.== | ==🟠Obligatorio== |
+| ==🟠RF-23== | ==🟠El sistema deberá mantener la procedencia de las evidencias y la justificación de las conclusiones.== | ==🟠Obligatorio== |
+| ==🟠RF-24== | ==🟠El sistema deberá indicar cuándo una propuesta no puede evaluarse mediante el modelo matemático, sin clasificarla por ello como inviable.== | ==🟠Obligatorio== |
+| ==🟠RF-25== | ==🟠El sistema deberá poder completar la investigación en los cinco niveles del escenario experimental, dentro de las condiciones de datos definidas.== | ==🟠Obligatorio== |
 
 ## 11. Reglas de negocio y criterios funcionales
 
@@ -561,7 +561,7 @@ La evaluación funcional se realizará sobre los cinco niveles de complejidad de
 
 Se utilizarán referencias conocidas (*ground truth*) y recorridos de investigación esperados (*reference paths*) para contrastar el comportamiento observado. La especificación detallada de los registros y condiciones de cada experimento se mantendrá en la documentación de datos de prueba.
 
-La evaluación combinará:
+==🟡La evaluación combinará[^3]:==
 
 - **Comprobación funcional:** si el flujo se inicia y finaliza, si intervienen las áreas pertinentes y si se obtienen los resultados esperados.
 - **Análisis de la investigación:** consultas realizadas, evidencias recuperadas, relaciones identificadas, omisiones, errores y necesidad de nuevas iteraciones.
@@ -583,7 +583,7 @@ Aunque el detalle corresponde al análisis técnico, el comportamiento funcional
 - **Supervisión humana:** las decisiones con impacto operativo permanecen bajo responsabilidad humana.
 - **Consistencia:** las conclusiones deben mantener coherencia con los registros y las relaciones de negocio consultadas.
 
-Los niveles concretos de servicio, rendimiento, disponibilidad, retención y seguridad se definirán en el análisis técnico, si resultan necesarios para la POC.
+Los niveles concretos de servicio, rendimiento, disponibilidad, retención y seguridad se definirán en el análisis técnico, ==🔴si resultan necesarios para la POC.==
 
 ## 14. Exclusiones y posibles evoluciones
 
@@ -704,3 +704,5 @@ Las decisiones técnicas no deben alterar los requisitos funcionales sin documen
 [^1]: Cambiar por Laya u alternativa Open Source
 
 [^2]: Más específico: Trigger(s)
+
+[^3]: Añadir referencias al Ground Truth y al Reference Path

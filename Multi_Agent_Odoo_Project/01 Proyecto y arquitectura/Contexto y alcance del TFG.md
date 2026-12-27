@@ -9,9 +9,9 @@ tags:
   - supply-chain/incidencias
 ---
 
-# Contexto, alcance y ERP del TFG
+# ==🔴Contexto, alcance y ERP del TFG[^1]==
 
-## 1. Contexto y objetivo del proyecto
+## ==🔴1. Contexto y objetivo del== proyecto
 
 El proyecto consiste en desarrollar una prueba de concepto (POC) de **IA agéntica para la investigación y gestión de incidencias transversales de Supply Chain**, utilizando un ERP real como sistema de información empresarial.
 
@@ -117,3 +117,5 @@ Por tanto, las descripciones de componentes y flujos de este documento expresan 
 - [[API JSON-2 de Odoo]] — interfaz externa utilizada para la integración.
 - [[Separación entre API, ORM y PostgreSQL]] — separación de responsabilidades y acceso a datos.
 - [[Roadmap de integración]] — fases previstas de implementación.
+
+[^1]: El contenido de este md ya está incluido en el analisis funcional md. Verificar y eliminar.
