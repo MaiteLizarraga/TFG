@@ -240,6 +240,43 @@ purchase.order ── purchase.order.line
 
 El esquema representa dependencias funcionales, no todas las relaciones técnicas de Odoo. Las relaciones efectivas se verificarán en los registros y movimientos creados por el ERP.
 
+### Detalle del modelo de pedido de compra
+
+El pedido de compra se representa mediante `purchase.order`; sus líneas se almacenan como registros independientes en `purchase.order.line`. La relación se establece mediante el campo `order_id` de las líneas.
+
+Relación conceptual:
+
+```text
+purchase.order
+      │
+      │ order_id
+      ▼
+purchase.order.line
+      │
+      │ product_id
+      ▼
+product.product
+```
+
+Durante la exploración de `purchase.order` en Odoo 19 se revisaron, entre otros, los campos siguientes:
+
+- `amount_tax`, `amount_total`, `amount_untaxed`
+- `company_id`, `currency_id`, `partner_id`
+- `date_approve`, `date_order`, `date_planned`, `effective_date`
+- `dest_address_id`, `incoming_picking_count`, `incoterm_id`
+
+También se inspeccionaron propiedades de los campos, como etiqueta, tipo, ayuda, requerido, solo lectura, almacenado, indexado, copiado, modelo relacionado, comportamiento al borrar y dominio.
+
+Para consultar las líneas del pedido `P00011` (ID interno `11`) se preparó una petición a `purchase.order.line/search_read` con el dominio:
+
+```json
+[
+  ["order_id", "=", 11]
+]
+```
+
+Los campos previstos para esa consulta fueron `id`, `order_id`, `product_id`, `name`, `product_qty`, `price_unit`, `price_subtotal` y `price_total`. Esta documentación recoge la preparación de la consulta; no acredita por sí sola que se ejecutara ni que devolviera esos campos correctamente. Antes de reutilizarla debe comprobarse el esquema real mediante `fields_get`.
+
 ## 6. Balance de cantidades y construcción del conjunto de datos
 
 ### 6.1. Balance diario
@@ -428,7 +465,6 @@ Este documento define el diseño funcional y las entidades sintéticas de refere
 - [[Carga de datos dummy]]
 - [[API JSON-2 de Odoo]]
 - [[Primera consulta a la API JSON-2]]
-- [[Modelos de compras - purchase.order]]
 - [[Dependencias de módulos Odoo y datos de negocio]]
 - [[ORM de Odoo y PostgreSQL]]
 - [[Escenarios de evaluación - cinco niveles de complejidad]]
