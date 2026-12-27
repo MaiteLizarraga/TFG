@@ -186,7 +186,7 @@ La complejidad de investigación se mantiene separada de la gravedad, la urgenci
 
 ### 6.3. Planificación de la investigación
 
-A partir de la información inicial, de la clasificación preliminar y de las reglas funcionales, el orquestador determina qué áreas deben intervenir y qué información necesita obtener.
+Una vez obtenida la clasificación de complejidad, el orquestador planifica la investigación. Para ello, utiliza el nivel asignado y la información disponible sobre la incidencia para determinar qué agentes deben intervenir y qué objetivos de investigación debe encomendarles. LangGraph proporciona los mecanismos para implementar y controlar este flujo de trabajo, pero los criterios de selección de agentes y planificación de las consultas deberán definirse como parte de la lógica del orquestador.
 
 Puede activar uno o varios agentes, de forma secuencial o paralela según las dependencias de la investigación. Cada tarea debe tener un objetivo delimitado y contexto suficiente.
 
@@ -197,6 +197,7 @@ El orquestador mantiene la responsabilidad de coordinar las investigaciones y de
 - ¿Qué investigaciones podrán ejecutarse en paralelo y cuáles dependerán de resultados previos?
 - ¿Qué condiciones permitirán considerar que la investigación dispone de información suficiente?
 - ¿Se establecerá un límite funcional de iteraciones o consultas por investigación?
+- ¿La selección de agentes y la planificación de las consultas se implementarán mediante decisiones de un LLM, reglas deterministas o una combinación de ambas? Esta decisión se concretará en el análisis técnico.
 
 ### 6.4. Consulta y análisis por áreas
 
