@@ -24,13 +24,13 @@ La definición de las entidades, cantidades, lotes, caducidades, documentos y co
 
 El caso de prueba representa una empresa fabricante y distribuidora de sushi que produce 10.000 bandejas diarias: 5.000 de 10 piezas y 5.000 de 15 piezas. Se utiliza una receta lógica común para ambos formatos, con cinco ingredientes: salmón fresco, arroz para sushi, alga nori, aguacate y queso crema. La receta consume por bandeja 0,30 kg de salmón, 0,25 kg de arroz, 2 unidades de nori, 0,20 kg de aguacate y 0,10 kg de queso crema.
 
-El escenario base parte de una situación estable, con stock inicial suficiente para dos días de consumo de todos los ingredientes. La reducción inesperada de disponibilidad del salmón se introduce mediante un trigger reproducible durante los experimentos; no se parte de un retraso de proveedor ni de un déficit inicial. Se utiliza trazabilidad por lotes y fechas de caducidad para ingredientes y productos terminados.
+El escenario base parte de una situación estable, con stock inicial suficiente para dos días de consumo de todos los ingredientes. La incidencia consiste en un **retraso comunicado por el proveedor principal en la entrega de salmón fresco**, que se introduce mediante un trigger reproducible durante los experimentos. La reducción de disponibilidad de suministro prevista es una consecuencia del retraso; no se parte de un retraso ya existente ni de un déficit inicial. Se utiliza trazabilidad por lotes y fechas de caducidad para ingredientes y productos terminados.
 
 La red de negocio incluye dos proveedores y cinco clientes. El segundo proveedor se incorpora como alternativa únicamente en el nivel 5. La definición detallada de cantidades, pedidos, órdenes de fabricación, lotes y stock inicial se mantiene en [[Caso de Uso a Implementar]] para evitar duplicar y desincronizar la especificación.
 
 ## Incidencia de referencia
 
-**Reducción inesperada de la disponibilidad de salmón fresco**, materia prima crítica para la fabricación de sushi. La incidencia se introduce sobre una situación inicial estable mediante un trigger reproducible. Según el nivel de evaluación, el sistema deberá determinar si la reducción tiene consecuencias sobre el inventario, las órdenes de fabricación y los compromisos comerciales, y si existen alternativas de aprovisionamiento.
+**Retraso comunicado por el proveedor principal en la entrega de salmón fresco**, materia prima crítica para la fabricación de sushi. La incidencia se introduce sobre una situación inicial estable mediante un trigger reproducible. La reducción de disponibilidad de suministro prevista es consecuencia del retraso. Según el nivel de evaluación, el sistema deberá determinar si el retraso afecta al inventario utilizable, a las órdenes de fabricación y a los compromisos comerciales, y si existen alternativas de aprovisionamiento.
 
 El escenario permite recorrer progresivamente los cuatro módulos funcionales seleccionados para el TFG:
 
@@ -43,7 +43,7 @@ Se mantiene el mismo tipo de incidencia en los cinco niveles. Lo que cambia es e
 
 ## Nivel 1. Incidencia localizada sin impacto operativo
 
-**Situación:** se reduce la disponibilidad de salmón fresco, pero las existencias utilizables siguen siendo suficientes para cubrir las necesidades operativas previstas. La incidencia puede identificarse en Compras e Inventario, pero todavía no compromete la fabricación ni los pedidos de clientes.
+**Situación:** el proveedor principal comunica un retraso de un día en la entrega de salmón fresco. Aunque el retraso reduce la disponibilidad de suministro prevista, las existencias utilizables siguen siendo suficientes para cubrir las necesidades operativas previstas. La incidencia puede identificarse en Compras e Inventario, pero todavía no compromete la fabricación ni los pedidos de clientes.
 
 - **Información que debería recuperar:** pedido de compra principal, proveedor, producto, cantidad solicitada, cantidad recibida o pendiente, fechas previstas y existencias actuales de salmón.
 - **Módulos y procesos que debería investigar:** Compras, para consultar el pedido y sus líneas; e Inventario, para comprobar las recepciones, los movimientos y las existencias.
@@ -55,7 +55,7 @@ Se mantiene el mismo tipo de incidencia en los cinco niveles. Lo que cambia es e
 
 ## Nivel 2. Incidencia con impacto en la disponibilidad de inventario
 
-**Situación:** la reducción de disponibilidad hace que las existencias utilizables de salmón sean insuficientes para cubrir las necesidades previstas. La investigación debe distinguir entre stock físico, cantidades reservadas, movimientos pendientes y disponibilidad efectiva.
+**Situación:** el retraso comunicado por el proveedor reduce la disponibilidad de suministro prevista de salmón hasta hacer que las existencias utilizables sean insuficientes para cubrir las necesidades previstas. La investigación debe distinguir entre stock físico, cantidades reservadas, movimientos pendientes y disponibilidad efectiva.
 
 - **Información que debería recuperar:** toda la información del nivel 1, además de existencias por ubicación y lote, cantidades reservadas, movimientos de inventario pendientes y necesidades previstas de salmón.
 - **Módulos y procesos que debería investigar:** Compras e Inventario, incluyendo recepciones, ubicaciones, reservas, movimientos y trazabilidad por lotes y caducidades.
@@ -67,7 +67,7 @@ Se mantiene el mismo tipo de incidencia en los cinco niveles. Lo que cambia es e
 
 ## Nivel 3. Incidencia con impacto en Fabricación
 
-**Situación:** la disponibilidad insuficiente de salmón afecta a una o varias órdenes de fabricación que necesitan ese producto como componente. La investigación debe determinar qué producción puede iniciarse o completarse con las existencias disponibles y qué órdenes quedan en riesgo.
+**Situación:** el retraso comunicado por el proveedor reduce la disponibilidad de suministro prevista de salmón y afecta a una o varias órdenes de fabricación que necesitan ese producto como componente. La investigación debe determinar qué producción puede iniciarse o completarse con las existencias disponibles y qué órdenes quedan en riesgo.
 
 - **Información que debería recuperar:** toda la información anterior, además de listas de materiales (BoM), órdenes de fabricación, cantidades de componentes requeridas, cantidades consumidas y pendientes, fechas planificadas y estado de las órdenes.
 - **Módulos y procesos que debería investigar:** Compras, Inventario y Fabricación, incluyendo aprovisionamiento de componentes, disponibilidad para producción y planificación de órdenes de fabricación.
@@ -79,7 +79,7 @@ Se mantiene el mismo tipo de incidencia en los cinco niveles. Lo que cambia es e
 
 ## Nivel 4. Incidencia con impacto en los compromisos comerciales
 
-**Situación:** la disponibilidad insuficiente de salmón afecta a la producción de productos terminados necesarios para satisfacer pedidos de varios clientes. Algunas entregas pueden incumplirse si no se modifica la planificación.
+**Situación:** el retraso comunicado por el proveedor reduce la disponibilidad de suministro prevista de salmón y afecta a la producción de productos terminados necesarios para satisfacer pedidos de varios clientes. Algunas entregas pueden incumplirse si no se modifica la planificación.
 
 - **Información que debería recuperar:** toda la información anterior, además de pedidos de venta, productos solicitados, cantidades pendientes de entrega, fechas comprometidas y movimientos de salida asociados.
 - **Módulos y procesos que debería investigar:** los cuatro módulos: Compras, Inventario, Fabricación y Ventas. Deberá analizar el aprovisionamiento, la producción y los compromisos de entrega a clientes.
@@ -91,7 +91,7 @@ Se mantiene el mismo tipo de incidencia en los cinco niveles. Lo que cambia es e
 
 ## Nivel 5. Incidencia transversal con alternativas y dependencias múltiples
 
-**Situación:** la reducción de disponibilidad compromete la cobertura de las necesidades de fabricación y afecta a varios pedidos de clientes. El ERP contiene una alternativa de aprovisionamiento mediante un segundo proveedor, que debe investigarse y compararse con la situación actual. Esta alternativa solo se incorpora en este nivel.
+**Situación:** el retraso comunicado por el proveedor reduce la disponibilidad de suministro prevista de salmón, compromete la cobertura de las necesidades de fabricación y afecta a varios pedidos de clientes. El ERP contiene una alternativa de aprovisionamiento mediante un segundo proveedor, que debe investigarse y compararse con la situación actual. Esta alternativa solo se incorpora en este nivel.
 
 - **Información que debería recuperar:** toda la información anterior, además de la oferta o pedido alternativo del segundo proveedor, sus cantidades y condiciones de suministro, y la información necesaria para valorar su efecto sobre la planificación.
 - **Módulos y procesos que debería investigar:** los cuatro módulos, ampliando la investigación a las relaciones entre proveedores, aprovisionamiento, disponibilidad global, fabricación, planificación y compromisos comerciales.
@@ -163,7 +163,6 @@ Esta comparación permite evaluar el comportamiento del sistema frente a una ref
 
 ## Enlaces relacionados
 
-- [[Contexto y alcance del TFG]]
 - [[Caso de Uso a Implementar]]
 - [[Decisiones arquitectónicas del sistema]]
 - [[Diseño de orquestación, Jev, agentes y evaluación]]
