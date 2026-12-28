@@ -606,53 +606,54 @@ Esta sección reúne las cuestiones que deben resolverse antes de cerrar el aná
 
 ### 15.1. Incidencia y escenario
 
-1. **Incidencia desencadenante:** ¿la incidencia definitiva será una reducción inesperada de disponibilidad de salmón, un retraso/incumplimiento de proveedor o una combinación explícita?
-2. **Trigger:** ¿qué hecho concreto inicia la investigación y qué registro de Odoo permite detectarlo?
-3. **Evento y alcance:** ¿se investigará un único producto y una única incidencia por ejecución o pueden agruparse varias referencias?
-4. **Niveles:** ¿los cinco niveles son perfiles experimentales preconfigurados o el sistema debe inferir el nivel a partir de cualquier incidencia recibida?
-5. **Clasificación:** ¿cómo se resuelve una investigación que presenta características de varios niveles?
+La incidencia desencadenante queda definida como un **retraso comunicado por el proveedor principal en la entrega de salmón fresco**. La reducción de disponibilidad de suministro prevista es una consecuencia del retraso, no una incidencia independiente. El escenario base parte de existencias suficientes y el retraso se introduce mediante un trigger reproducible.
+
+1. **Trigger:** ¿qué hecho concreto inicia la investigación y qué registro de Odoo permite detectarlo?
+2. **Evento y alcance:** ¿se investigará un único producto y una única incidencia por ejecución o pueden agruparse varias referencias?
+3. **Niveles:** ¿los cinco niveles son perfiles experimentales preconfigurados o el sistema debe inferir el nivel a partir de cualquier incidencia recibida?
+4. **Clasificación:** ¿cómo se resuelve una investigación que presenta características de varios niveles?
 
 ### 15.2. Usuario y supervisión
 
-6. ¿Quién es el usuario funcional principal de la POC?
-7. ¿La investigación podrá iniciarse manualmente además de mediante el evento de Odoo?
-8. ¿La persona usuaria podrá registrar la aceptación, el rechazo o la modificación de una propuesta?
-9. ¿Se conservará la justificación de la decisión humana?
-10. ¿La interfaz tendrá distintos perfiles de acceso o un único perfil de demostración?
+5. ¿Quién es el usuario funcional principal de la POC?
+6. ¿La investigación podrá iniciarse manualmente además de mediante el evento de Odoo?
+7. ¿La persona usuaria podrá registrar la aceptación, el rechazo o la modificación de una propuesta?
+8. ¿Se conservará la justificación de la decisión humana?
+9. ¿La interfaz tendrá distintos perfiles de acceso o un único perfil de demostración?
 
 ### 15.3. Coordinación y cierre
 
-11. ¿Qué reglas funcionales activarán a cada agente?
-12. ¿Qué condiciones permiten declarar que la investigación está completa?
-13. ¿Cuándo debe solicitarse una investigación adicional?
-14. ¿Qué límites de iteraciones o consultas se consideran aceptables?
-15. ¿Qué ocurre si un agente no puede completar su investigación o devuelve resultados contradictorios?
+10. ¿Qué reglas funcionales activarán a cada agente?
+11. ¿Qué condiciones permiten declarar que la investigación está completa?
+12. ¿Cuándo debe solicitarse una investigación adicional?
+13. ¿Qué límites de iteraciones o consultas se consideran aceptables?
+14. ¿Qué ocurre si un agente no puede completar su investigación o devuelve resultados contradictorios?
 
 ### 15.4. Información y evidencias
 
-16. ¿Qué campos y relaciones son imprescindibles para cada nivel, más allá de las categorías de información ya identificadas?
-17. ¿Qué criterio se utilizará para determinar que una evidencia es suficiente y pertinente?
-18. ¿Cómo se resolverán discrepancias entre datos de distintos documentos o procesos?
-19. ¿Qué información se considera sensible y debe excluirse de la presentación o de los registros de ejecución?
-20. ¿Qué datos de procedencia deben mostrarse al usuario: modelo, identificador del registro, campo, fecha de consulta, estado u otros?
+15. ¿Qué campos y relaciones son imprescindibles para cada nivel, más allá de las categorías de información ya identificadas?
+16. ¿Qué criterio se utilizará para determinar que una evidencia es suficiente y pertinente?
+17. ¿Cómo se resolverán discrepancias entre datos de distintos documentos o procesos?
+18. ¿Qué información se considera sensible y debe excluirse de la presentación o de los registros de ejecución?
+19. ¿Qué datos de procedencia deben mostrarse al usuario: modelo, identificador del registro, campo, fecha de consulta, estado u otros?
 
 ### 15.5. Propuestas y evaluadores
 
-21. ¿Qué tipos de propuestas se considerarán aceptables en cada nivel?
-22. ¿Qué condiciones mínimas debe cumplir una propuesta para pasar al optimizador?
-23. ¿Qué objetivos y prioridades del modelo de optimización se consideran definitivos para el escenario?
-24. ¿Qué consecuencias se preguntarán a Jev Score en cada nivel?
-25. ¿Cómo se presentarán las estimaciones probabilísticas cuando exista incertidumbre elevada?
-26. ¿La puntuación del LLM-as-a-Judge se mostrará únicamente como apoyo o se establecerán umbrales descriptivos (por ejemplo, resultado insuficiente, aceptable o alto)?
-27. ¿Cómo se resolverán discrepancias entre la recomendación del orquestador, el juez y el optimizador?
+20. ¿Qué tipos de propuestas se considerarán aceptables en cada nivel?
+21. ¿Qué condiciones mínimas debe cumplir una propuesta para pasar al optimizador?
+22. ¿Qué objetivos y prioridades del modelo de optimización se consideran definitivos para el escenario?
+23. ¿Qué consecuencias se preguntarán a Jev Score en cada nivel?
+24. ¿Cómo se presentarán las estimaciones probabilísticas cuando exista incertidumbre elevada?
+25. ¿La puntuación del LLM-as-a-Judge se mostrará únicamente como apoyo o se establecerán umbrales descriptivos (por ejemplo, resultado insuficiente, aceptable o alto)?
+26. ¿Cómo se resolverán discrepancias entre la recomendación del orquestador, el juez y el optimizador?
 
 ### 15.6. Ciclo de vida y conservación
 
-28. ¿Qué estados funcionales tendrá una investigación?
-29. ¿Se podrá reabrir una investigación si cambian las condiciones del ERP?
-30. ¿Durante cuánto tiempo deben conservarse las investigaciones y sus evidencias?
-31. ¿La decisión humana formará parte de `IncidentAnalysis` o se registrará como información asociada?
-32. ¿Qué versión del análisis se conservará si una investigación se ejecuta de nuevo?
+27. ¿Qué estados funcionales tendrá una investigación?
+28. ¿Se podrá reabrir una investigación si cambian las condiciones del ERP?
+29. ¿Durante cuánto tiempo deben conservarse las investigaciones y sus evidencias?
+30. ¿La decisión humana formará parte de `IncidentAnalysis` o se registrará como información asociada?
+31. ¿Qué versión del análisis se conservará si una investigación se ejecuta de nuevo?
 
 ## 16. Criterios de aceptación funcional
 
