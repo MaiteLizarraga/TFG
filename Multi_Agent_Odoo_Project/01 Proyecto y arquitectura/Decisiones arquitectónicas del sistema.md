@@ -89,7 +89,6 @@ El funcionamiento detallado del grafo y las responsabilidades de sus nodos se do
 
 ## 4. Documentación relacionada
 
-- [[Contexto y alcance del TFG]] — objetivo, ERP, módulos y límites funcionales.
 - [[Diseño de orquestación, Jev, agentes y evaluación]] — diseño general de la solución.
 - [[Funcionamiento del orquestador con LangGraph]] — funcionamiento detallado del grafo.
 - [[Escenarios de evaluación - cinco niveles de complejidad]] — escenarios de referencia.
