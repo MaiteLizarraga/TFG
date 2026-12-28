@@ -693,7 +693,6 @@ Las decisiones técnicas no deben alterar los requisitos funcionales sin documen
 
 ## 18. Documentación relacionada
 
-- [[Contexto y alcance del TFG]]
 - [[Decisiones arquitectónicas del sistema]]
 - [[Diseño de orquestación, Jev, agentes y evaluación]]
 - [[Escenarios de evaluación - cinco niveles de complejidad]]
