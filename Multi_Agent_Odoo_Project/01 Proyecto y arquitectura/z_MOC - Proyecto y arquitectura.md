@@ -12,7 +12,6 @@ tags:
 Este índice reúne la documentación principal del contexto, las decisiones de diseño, la arquitectura, la implementación conceptual y la evaluación del TFG.
 
 ## Contexto y alcance
-- [[Contexto y alcance del TFG]] — objetivo, Odoo 19 Community, módulos funcionales y límites del proyecto.
 
 ## Decisiones y arquitectura
 - [[Decisiones arquitectónicas del sistema]] — decisiones registradas y arquitectura objetivo.
