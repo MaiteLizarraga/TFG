@@ -156,9 +156,8 @@ flowchart LR
 
 El diagrama representa el flujo acordado hasta ahora. Debe actualizarse cuando se resuelvan, al menos, estas cuestiones del [[Análisis Funcional]]:
 
-1. Naturaleza exacta de la incidencia desencadenante: reducción de disponibilidad de salmón, retraso/incumplimiento del proveedor o combinación.
-2. Inicio automático mediante evento de Odoo, inicio manual o ambos.
-3. Criterios para activar agentes, repetir investigaciones y declarar la investigación completa.
-4. Tratamiento de la clasificación de complejidad cuando el análisis revele un alcance distinto del inicial.
-5. Registro de la decisión y comentarios de la persona usuaria.
+1. Inicio automático mediante evento de Odoo, inicio manual o ambos.
+2. Criterios para activar agentes, repetir investigaciones y declarar la investigación completa.
+3. Tratamiento de la clasificación de complejidad cuando el análisis revele un alcance distinto del inicial.
+4. Registro de la decisión y comentarios de la persona usuaria.
 
