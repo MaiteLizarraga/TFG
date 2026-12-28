@@ -59,7 +59,7 @@ Se mantiene el mismo tipo de incidencia en los cinco niveles. Lo que cambia es e
 
 - **Información que debería recuperar:** toda la información del nivel 1, además de existencias por ubicación y lote, cantidades reservadas, movimientos de inventario pendientes y necesidades previstas de salmón.
 - **Módulos y procesos que debería investigar:** Compras e Inventario, incluyendo recepciones, ubicaciones, reservas, movimientos y trazabilidad por lotes y caducidades.
-- **Relaciones que debería identificar:** relación entre la reducción introducida por el trigger, el stock físico, las cantidades reservadas y la disponibilidad efectiva para los procesos posteriores.
+- **Relaciones que debería identificar:** relación entre el retraso comunicado por el proveedor, el stock físico, las cantidades reservadas y la disponibilidad efectiva para los procesos posteriores.
 - **Evidencias que debería obtener:** cantidades físicas y disponibles, reservas existentes, movimientos pendientes, lotes afectados y diferencia entre la demanda prevista y el stock utilizable.
 - **Conclusión o propuesta aceptable:** determinar si existe una ruptura de stock real o potencial y cuantificar el déficit. Puede identificar medidas de gestión de inventario, pero no debe dar por confirmada una alternativa de suministro que no forme parte de los datos disponibles para este nivel.
 
@@ -128,7 +128,7 @@ La estrategia de datos identifica, entre otros, el pedido de compra principal `T
 
 Las alternativas del nivel 5 deben estar representadas en los datos de Odoo. La evaluación debe medir si el sistema recupera y utiliza correctamente la información disponible, no si inventa proveedores, materiales sustitutivos o condiciones de suministro.
 
-La reducción de disponibilidad introducida por el trigger, su volumen y el mecanismo de inventario utilizado deben quedar registrados para cada variante experimental. De este modo, el ground truth puede identificar qué registros y cantidades deberían cambiar y cuáles deben permanecer estables.
+El retraso comunicado por el proveedor, su duración y el efecto sobre la disponibilidad de suministro deben quedar registrados para cada variante experimental. De este modo, el ground truth puede identificar qué registros y cantidades deberían cambiar y cuáles deben permanecer estables.
 
 ## Relación con la evaluación del sistema
 
