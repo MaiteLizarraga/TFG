@@ -152,7 +152,6 @@ OR-Tools/Pyomo, LiteLLM, Pandas, Plotly, Jaeger y mypy quedan como elecciones co
 
 ## 12. Documentación relacionada
 
-- [[Contexto y alcance del TFG]]
 - [[Decisiones arquitectónicas del sistema]]
 - [[Diseño de orquestación, Jev, agentes y evaluación]]
 - [[Plataformas para desplegar y consumir modelos LLM]]
