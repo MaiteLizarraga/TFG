@@ -640,10 +640,11 @@ Esta sección reúne las cuestiones que deben resolverse antes de cerrar el aná
 
 ### 19.3. Incidencia y escenario
 
-15. La documentación de datos concreta una reducción reproducible de disponibilidad de salmón fresco, mientras que algunas descripciones genéricas hablan de retraso o incumplimiento del proveedor. ¿La incidencia será exclusivamente la reducción de disponibilidad, un retraso de suministro o una combinación explícita?
-16. ¿Qué registro y cambio concreto representarán el trigger experimental?
-17. ¿Qué información del evento permitirá identificar producto, registros afectados y contexto inicial?
-18. ¿Cómo se garantizará que los cinco niveles se ejecutan sobre una configuración reproducible y comparable?
+La incidencia desencadenante queda definida como un **retraso comunicado por el proveedor principal en la entrega de salmón fresco**. La reducción de disponibilidad de suministro prevista es una consecuencia del retraso, no una incidencia independiente. El escenario base parte de existencias suficientes y el trigger introduce el retraso de forma reproducible.
+
+15. ¿Qué registro y cambio concreto representarán el trigger experimental?
+16. ¿Qué información del evento permitirá identificar producto, registros afectados y contexto inicial?
+17. ¿Cómo se garantizará que los cinco niveles se ejecutan sobre una configuración reproducible y comparable?
 
 ### 19.4. API JSON-2 y OdooAPIClient
 
